@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-11-11T17:08:11.192898+00:00",
+  "pipeline_version": "1.0.0",
+  "phase5_version": "1.0",
+  "seed": 20261111,
+  "bootstrap_replicates": 200,
+  "inputs": [
+    {
+      "name": "DMS_ProteinGym_substitutions.zip",
+      "path": "./data/downloads/DMS_ProteinGym_substitutions.zip",
+      "bytes": 43021128,
+      "sha256": "3a83766254ac9ac9984ec25cb73c6e010ea4418f5e35f143933e6b6e6473b921"
+    },
+    {
+      "name": "DMS_ProteinGym_indels.zip",
+      "path": "./data/downloads/DMS_ProteinGym_indels.zip",
+      "bytes": 6709750,
+      "sha256": "5c5c7446a8c8f89534dfa87e546d2f9c00590d19aa5ce4c01d271abc7c962f74"
+    },
+    {
+      "name": "substitutions_raw_DMS.zip",
+      "path": "./data/downloads/substitutions_raw_DMS.zip",
+      "bytes": 42202336,
+      "sha256": "dc68a14bae10fbac8ad01d5ab3a7297452614dc39544252a1f1596876d4a29af"
+    },
+    {
+      "name": "DMS_substitutions.csv",
+      "path": "./data/downloads/DMS_substitutions.csv",
+      "bytes": 208734,
+      "sha256": "a8f498011532a74aa9fe556a50555a75e928c5837d19c06a87592ae04049b308"
+    },
+    {
+      "name": "DMS_indels.csv",
+      "path": "./data/downloads/DMS_indels.csv",
+      "bytes": 44542,
+      "sha256": "09534e16eeeb80ce22243f6cada151db654c7330117f2a97980f6707da87c7cd"
+    }
+  ]
+}

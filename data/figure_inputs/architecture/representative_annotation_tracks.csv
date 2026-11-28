@@ -1,0 +1,1995 @@
+label,start,end,category,source
+TTN,1,5,Unclassified,Reviewed human coordinate partition
+TTN,6,96,Ig-like,Reviewed human coordinate partition
+TTN,97,103,Unclassified,Reviewed human coordinate partition
+TTN,104,192,Ig-like,Reviewed human coordinate partition
+TTN,193,243,Unclassified,Reviewed human coordinate partition
+TTN,244,313,Disordered,Reviewed human coordinate partition
+TTN,314,332,Unclassified,Reviewed human coordinate partition
+TTN,333,356,Disordered,Reviewed human coordinate partition
+TTN,357,416,Unclassified,Reviewed human coordinate partition
+TTN,417,462,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,463,465,Unclassified,Reviewed human coordinate partition
+TTN,466,511,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,512,554,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,555,600,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,601,646,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,647,691,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,692,740,Repeat · Z-repeat,Reviewed human coordinate partition
+TTN,741,858,Unclassified,Reviewed human coordinate partition
+TTN,859,886,Disordered,Reviewed human coordinate partition
+TTN,887,942,Unclassified,Reviewed human coordinate partition
+TTN,943,1031,Ig-like,Reviewed human coordinate partition
+TTN,1032,1081,Unclassified,Reviewed human coordinate partition
+TTN,1082,1172,Ig-like,Reviewed human coordinate partition
+TTN,1173,1290,Unclassified,Reviewed human coordinate partition
+TTN,1291,1382,Ig-like,Reviewed human coordinate partition
+TTN,1383,1407,Unclassified,Reviewed human coordinate partition
+TTN,1408,1443,Disordered,Reviewed human coordinate partition
+TTN,1444,1456,Unclassified,Reviewed human coordinate partition
+TTN,1457,1546,Ig-like,Reviewed human coordinate partition
+TTN,1547,1555,Unclassified,Reviewed human coordinate partition
+TTN,1556,1646,Ig-like,Reviewed human coordinate partition
+TTN,1647,1702,Unclassified,Reviewed human coordinate partition
+TTN,1703,1793,Ig-like,Reviewed human coordinate partition
+TTN,1794,1840,Unclassified,Reviewed human coordinate partition
+TTN,1841,1928,Ig-like,Reviewed human coordinate partition
+TTN,1929,2024,Unclassified,Reviewed human coordinate partition
+TTN,2025,2052,Coiled coil,Reviewed human coordinate partition
+TTN,2053,2077,Unclassified,Reviewed human coordinate partition
+TTN,2078,2167,Ig-like,Reviewed human coordinate partition
+TTN,2168,2170,Unclassified,Reviewed human coordinate partition
+TTN,2171,2262,Ig-like,Reviewed human coordinate partition
+TTN,2263,2263,Unclassified,Reviewed human coordinate partition
+TTN,2264,2354,Ig-like,Reviewed human coordinate partition
+TTN,2355,2429,Unclassified,Reviewed human coordinate partition
+TTN,2430,2529,Ig-like,Reviewed human coordinate partition
+TTN,2530,2619,Unclassified,Reviewed human coordinate partition
+TTN,2620,2703,Ig-like,Reviewed human coordinate partition
+TTN,2704,2879,Unclassified,Reviewed human coordinate partition
+TTN,2880,2965,Ig-like,Reviewed human coordinate partition
+TTN,2966,2967,Unclassified,Reviewed human coordinate partition
+TTN,2968,3050,Ig-like,Reviewed human coordinate partition
+TTN,3051,3057,Unclassified,Reviewed human coordinate partition
+TTN,3058,3141,Ig-like,Reviewed human coordinate partition
+TTN,3142,3238,Unclassified,Reviewed human coordinate partition
+TTN,3239,3327,Ig-like,Reviewed human coordinate partition
+TTN,3328,3343,Unclassified,Reviewed human coordinate partition
+TTN,3344,3432,Ig-like,Reviewed human coordinate partition
+TTN,3433,3461,Unclassified,Reviewed human coordinate partition
+TTN,3462,3487,Coiled coil,Reviewed human coordinate partition
+TTN,3488,3502,Unclassified,Reviewed human coordinate partition
+TTN,3503,3586,Ig-like,Reviewed human coordinate partition
+TTN,3587,3620,Unclassified,Reviewed human coordinate partition
+TTN,3621,3712,Ig-like,Reviewed human coordinate partition
+TTN,3713,4240,Unclassified,Reviewed human coordinate partition
+TTN,4241,4272,Disordered,Reviewed human coordinate partition
+TTN,4273,4288,Unclassified,Reviewed human coordinate partition
+TTN,4289,4376,Ig-like,Reviewed human coordinate partition
+TTN,4377,4382,Unclassified,Reviewed human coordinate partition
+TTN,4383,4471,Ig-like,Reviewed human coordinate partition
+TTN,4472,4477,Unclassified,Reviewed human coordinate partition
+TTN,4478,4566,Ig-like,Reviewed human coordinate partition
+TTN,4567,4570,Unclassified,Reviewed human coordinate partition
+TTN,4571,4659,Ig-like,Reviewed human coordinate partition
+TTN,4660,4663,Unclassified,Reviewed human coordinate partition
+TTN,4664,4753,Ig-like,Reviewed human coordinate partition
+TTN,4754,4757,Unclassified,Reviewed human coordinate partition
+TTN,4758,4846,Ig-like,Reviewed human coordinate partition
+TTN,4847,4850,Unclassified,Reviewed human coordinate partition
+TTN,4851,4936,Ig-like,Reviewed human coordinate partition
+TTN,4937,4942,Unclassified,Reviewed human coordinate partition
+TTN,4943,5032,Ig-like,Reviewed human coordinate partition
+TTN,5033,5039,Unclassified,Reviewed human coordinate partition
+TTN,5040,5128,Ig-like,Reviewed human coordinate partition
+TTN,5129,5132,Unclassified,Reviewed human coordinate partition
+TTN,5133,5221,Ig-like,Reviewed human coordinate partition
+TTN,5222,5224,Unclassified,Reviewed human coordinate partition
+TTN,5225,5314,Ig-like,Reviewed human coordinate partition
+TTN,5315,5319,Unclassified,Reviewed human coordinate partition
+TTN,5320,5408,Ig-like,Reviewed human coordinate partition
+TTN,5409,5412,Unclassified,Reviewed human coordinate partition
+TTN,5413,5501,Ig-like,Reviewed human coordinate partition
+TTN,5502,5504,Unclassified,Reviewed human coordinate partition
+TTN,5505,5594,Ig-like,Reviewed human coordinate partition
+TTN,5595,5601,Unclassified,Reviewed human coordinate partition
+TTN,5602,5690,Ig-like,Reviewed human coordinate partition
+TTN,5691,5694,Unclassified,Reviewed human coordinate partition
+TTN,5695,5783,Ig-like,Reviewed human coordinate partition
+TTN,5784,5787,Unclassified,Reviewed human coordinate partition
+TTN,5788,5877,Ig-like,Reviewed human coordinate partition
+TTN,5878,5881,Unclassified,Reviewed human coordinate partition
+TTN,5882,5970,Ig-like,Reviewed human coordinate partition
+TTN,5971,5974,Unclassified,Reviewed human coordinate partition
+TTN,5975,6063,Ig-like,Reviewed human coordinate partition
+TTN,6064,6066,Unclassified,Reviewed human coordinate partition
+TTN,6067,6156,Ig-like,Reviewed human coordinate partition
+TTN,6157,6163,Unclassified,Reviewed human coordinate partition
+TTN,6164,6252,Ig-like,Reviewed human coordinate partition
+TTN,6253,6256,Unclassified,Reviewed human coordinate partition
+TTN,6257,6347,Ig-like,Reviewed human coordinate partition
+TTN,6348,6349,Unclassified,Reviewed human coordinate partition
+TTN,6350,6440,Ig-like,Reviewed human coordinate partition
+TTN,6441,6443,Unclassified,Reviewed human coordinate partition
+TTN,6444,6534,Ig-like,Reviewed human coordinate partition
+TTN,6535,6536,Unclassified,Reviewed human coordinate partition
+TTN,6537,6626,Ig-like,Reviewed human coordinate partition
+TTN,6627,6629,Unclassified,Reviewed human coordinate partition
+TTN,6630,6721,Ig-like,Reviewed human coordinate partition
+TTN,6722,6726,Unclassified,Reviewed human coordinate partition
+TTN,6727,6815,Ig-like,Reviewed human coordinate partition
+TTN,6816,6819,Unclassified,Reviewed human coordinate partition
+TTN,6820,6908,Ig-like,Reviewed human coordinate partition
+TTN,6909,6911,Unclassified,Reviewed human coordinate partition
+TTN,6912,7001,Ig-like,Reviewed human coordinate partition
+TTN,7002,7004,Unclassified,Reviewed human coordinate partition
+TTN,7005,7093,Ig-like,Reviewed human coordinate partition
+TTN,7094,7101,Unclassified,Reviewed human coordinate partition
+TTN,7102,7190,Ig-like,Reviewed human coordinate partition
+TTN,7191,7197,Unclassified,Reviewed human coordinate partition
+TTN,7198,7286,Ig-like,Reviewed human coordinate partition
+TTN,7287,7290,Unclassified,Reviewed human coordinate partition
+TTN,7291,7380,Ig-like,Reviewed human coordinate partition
+TTN,7381,7384,Unclassified,Reviewed human coordinate partition
+TTN,7385,7473,Ig-like,Reviewed human coordinate partition
+TTN,7474,7477,Unclassified,Reviewed human coordinate partition
+TTN,7478,7567,Ig-like,Reviewed human coordinate partition
+TTN,7568,7570,Unclassified,Reviewed human coordinate partition
+TTN,7571,7662,Ig-like,Reviewed human coordinate partition
+TTN,7663,7667,Unclassified,Reviewed human coordinate partition
+TTN,7668,7756,Ig-like,Reviewed human coordinate partition
+TTN,7757,7760,Unclassified,Reviewed human coordinate partition
+TTN,7761,7849,Ig-like,Reviewed human coordinate partition
+TTN,7850,7852,Unclassified,Reviewed human coordinate partition
+TTN,7853,7942,Ig-like,Reviewed human coordinate partition
+TTN,7943,7945,Unclassified,Reviewed human coordinate partition
+TTN,7946,8035,Ig-like,Reviewed human coordinate partition
+TTN,8036,8041,Unclassified,Reviewed human coordinate partition
+TTN,8042,8133,Ig-like,Reviewed human coordinate partition
+TTN,8134,8137,Unclassified,Reviewed human coordinate partition
+TTN,8138,8229,Ig-like,Reviewed human coordinate partition
+TTN,8230,8231,Unclassified,Reviewed human coordinate partition
+TTN,8232,8321,Ig-like,Reviewed human coordinate partition
+TTN,8322,8325,Unclassified,Reviewed human coordinate partition
+TTN,8326,8414,Ig-like,Reviewed human coordinate partition
+TTN,8415,8418,Unclassified,Reviewed human coordinate partition
+TTN,8419,8508,Ig-like,Reviewed human coordinate partition
+TTN,8509,8511,Unclassified,Reviewed human coordinate partition
+TTN,8512,8603,Ig-like,Reviewed human coordinate partition
+TTN,8604,8608,Unclassified,Reviewed human coordinate partition
+TTN,8609,8697,Ig-like,Reviewed human coordinate partition
+TTN,8698,8701,Unclassified,Reviewed human coordinate partition
+TTN,8702,8790,Ig-like,Reviewed human coordinate partition
+TTN,8791,8793,Unclassified,Reviewed human coordinate partition
+TTN,8794,8883,Ig-like,Reviewed human coordinate partition
+TTN,8884,8887,Unclassified,Reviewed human coordinate partition
+TTN,8888,8976,Ig-like,Reviewed human coordinate partition
+TTN,8977,8983,Unclassified,Reviewed human coordinate partition
+TTN,8984,9074,Ig-like,Reviewed human coordinate partition
+TTN,9075,9078,Unclassified,Reviewed human coordinate partition
+TTN,9079,9168,Ig-like,Reviewed human coordinate partition
+TTN,9169,9175,Unclassified,Reviewed human coordinate partition
+TTN,9176,9265,Ig-like,Reviewed human coordinate partition
+TTN,9266,9271,Unclassified,Reviewed human coordinate partition
+TTN,9272,9361,Ig-like,Reviewed human coordinate partition
+TTN,9362,9365,Unclassified,Reviewed human coordinate partition
+TTN,9366,9470,Ig-like,Reviewed human coordinate partition
+TTN,9471,9533,Unclassified,Reviewed human coordinate partition
+TTN,9534,9577,Coiled coil,Reviewed human coordinate partition
+TTN,9578,9659,Unclassified,Reviewed human coordinate partition
+TTN,9660,9755,Ig-like,Reviewed human coordinate partition
+TTN,9756,9759,Unclassified,Reviewed human coordinate partition
+TTN,9760,9851,Ig-like,Reviewed human coordinate partition
+TTN,9852,9919,Unclassified,Reviewed human coordinate partition
+TTN,9920,9945,Disordered,Reviewed human coordinate partition
+TTN,9946,10038,Unclassified,Reviewed human coordinate partition
+TTN,10039,10070,Disordered,Reviewed human coordinate partition
+TTN,10071,10086,Unclassified,Reviewed human coordinate partition
+TTN,10087,10109,Disordered,Reviewed human coordinate partition
+TTN,10110,10206,Unclassified,Reviewed human coordinate partition
+TTN,10207,10215,Disordered,Reviewed human coordinate partition
+TTN,10216,10242,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10243,10243,Disordered,Reviewed human coordinate partition
+TTN,10244,10270,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10271,10271,Disordered,Reviewed human coordinate partition
+TTN,10272,10298,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10299,10299,Unclassified,Reviewed human coordinate partition
+TTN,10300,10326,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10327,10353,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10354,10354,Disordered,Reviewed human coordinate partition
+TTN,10355,10381,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10382,10411,Unclassified,Reviewed human coordinate partition
+TTN,10412,10457,Disordered,Reviewed human coordinate partition
+TTN,10458,10498,Unclassified,Reviewed human coordinate partition
+TTN,10499,10507,Disordered,Reviewed human coordinate partition
+TTN,10508,10534,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10535,10535,Disordered,Reviewed human coordinate partition
+TTN,10536,10562,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10563,10566,Disordered,Reviewed human coordinate partition
+TTN,10567,10582,Unclassified,Reviewed human coordinate partition
+TTN,10583,10591,Disordered,Reviewed human coordinate partition
+TTN,10592,10618,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10619,10660,Unclassified,Reviewed human coordinate partition
+TTN,10661,10743,Disordered,Reviewed human coordinate partition
+TTN,10744,10877,Unclassified,Reviewed human coordinate partition
+TTN,10878,10904,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10905,10905,Disordered,Reviewed human coordinate partition
+TTN,10906,10930,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10931,10931,Disordered,Reviewed human coordinate partition
+TTN,10932,10958,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10959,10959,Disordered,Reviewed human coordinate partition
+TTN,10960,10986,Repeat · PEVK,Reviewed human coordinate partition
+TTN,10987,11014,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11015,11102,Disordered,Reviewed human coordinate partition
+TTN,11103,11157,Unclassified,Reviewed human coordinate partition
+TTN,11158,11193,Disordered,Reviewed human coordinate partition
+TTN,11194,11361,Unclassified,Reviewed human coordinate partition
+TTN,11362,11362,Disordered,Reviewed human coordinate partition
+TTN,11363,11396,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11397,11421,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11422,11452,Disordered,Reviewed human coordinate partition
+TTN,11453,11479,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11480,11480,Disordered,Reviewed human coordinate partition
+TTN,11481,11507,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11508,11508,Disordered,Reviewed human coordinate partition
+TTN,11509,11535,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11536,11536,Disordered,Reviewed human coordinate partition
+TTN,11537,11563,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11564,11564,Disordered,Reviewed human coordinate partition
+TTN,11565,11591,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11592,11636,Disordered,Reviewed human coordinate partition
+TTN,11637,11656,Unclassified,Reviewed human coordinate partition
+TTN,11657,11683,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11684,11702,Disordered,Reviewed human coordinate partition
+TTN,11703,11729,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11730,11744,Disordered,Reviewed human coordinate partition
+TTN,11745,11771,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11772,11774,Disordered,Reviewed human coordinate partition
+TTN,11775,11801,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11802,11835,Disordered,Reviewed human coordinate partition
+TTN,11836,11862,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11863,11863,Disordered,Reviewed human coordinate partition
+TTN,11864,11890,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11891,11892,Disordered,Reviewed human coordinate partition
+TTN,11893,11919,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11920,11928,Disordered,Reviewed human coordinate partition
+TTN,11929,11955,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11956,11965,Disordered,Reviewed human coordinate partition
+TTN,11966,11992,Repeat · PEVK,Reviewed human coordinate partition
+TTN,11993,11995,Disordered,Reviewed human coordinate partition
+TTN,11996,12022,Repeat · PEVK,Reviewed human coordinate partition
+TTN,12023,12032,Disordered,Reviewed human coordinate partition
+TTN,12033,12040,Unclassified,Reviewed human coordinate partition
+TTN,12041,12133,Ig-like,Reviewed human coordinate partition
+TTN,12134,12137,Unclassified,Reviewed human coordinate partition
+TTN,12138,12222,Ig-like,Reviewed human coordinate partition
+TTN,12223,12232,Unclassified,Reviewed human coordinate partition
+TTN,12233,12318,Ig-like,Reviewed human coordinate partition
+TTN,12319,12498,Unclassified,Reviewed human coordinate partition
+TTN,12499,12584,Ig-like,Reviewed human coordinate partition
+TTN,12585,12589,Unclassified,Reviewed human coordinate partition
+TTN,12590,12672,Ig-like,Reviewed human coordinate partition
+TTN,12673,12765,Unclassified,Reviewed human coordinate partition
+TTN,12766,12850,Ig-like,Reviewed human coordinate partition
+TTN,12851,12944,Unclassified,Reviewed human coordinate partition
+TTN,12945,13032,Ig-like,Reviewed human coordinate partition
+TTN,13033,13119,Unclassified,Reviewed human coordinate partition
+TTN,13120,13206,Ig-like,Reviewed human coordinate partition
+TTN,13207,13209,Unclassified,Reviewed human coordinate partition
+TTN,13210,13295,Ig-like,Reviewed human coordinate partition
+TTN,13296,13298,Unclassified,Reviewed human coordinate partition
+TTN,13299,13384,Ig-like,Reviewed human coordinate partition
+TTN,13385,13387,Unclassified,Reviewed human coordinate partition
+TTN,13388,13478,Ig-like,Reviewed human coordinate partition
+TTN,13479,13562,Ig-like,Reviewed human coordinate partition
+TTN,13563,13564,Unclassified,Reviewed human coordinate partition
+TTN,13565,13655,Ig-like,Reviewed human coordinate partition
+TTN,13656,13658,Unclassified,Reviewed human coordinate partition
+TTN,13659,13748,Ig-like,Reviewed human coordinate partition
+TTN,13749,13833,Ig-like,Reviewed human coordinate partition
+TTN,13834,13926,Unclassified,Reviewed human coordinate partition
+TTN,13927,14012,Ig-like,Reviewed human coordinate partition
+TTN,14013,14018,Unclassified,Reviewed human coordinate partition
+TTN,14019,14114,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14115,14119,Unclassified,Reviewed human coordinate partition
+TTN,14120,14215,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14216,14220,Disordered,Reviewed human coordinate partition
+TTN,14221,14316,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14317,14416,Unclassified,Reviewed human coordinate partition
+TTN,14417,14513,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14514,14516,Unclassified,Reviewed human coordinate partition
+TTN,14517,14614,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14615,14708,Ig-like,Reviewed human coordinate partition
+TTN,14709,14712,Unclassified,Reviewed human coordinate partition
+TTN,14713,14806,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14807,14811,Unclassified,Reviewed human coordinate partition
+TTN,14812,14907,Fibronectin type-III,Reviewed human coordinate partition
+TTN,14908,14912,Disordered,Reviewed human coordinate partition
+TTN,14913,15007,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15008,15009,Unclassified,Reviewed human coordinate partition
+TTN,15010,15107,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15108,15112,Unclassified,Reviewed human coordinate partition
+TTN,15113,15207,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15208,15213,Unclassified,Reviewed human coordinate partition
+TTN,15214,15310,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15311,15313,Unclassified,Reviewed human coordinate partition
+TTN,15314,15402,Ig-like,Reviewed human coordinate partition
+TTN,15403,15408,Unclassified,Reviewed human coordinate partition
+TTN,15409,15503,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15504,15508,Unclassified,Reviewed human coordinate partition
+TTN,15509,15604,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15605,15607,Unclassified,Reviewed human coordinate partition
+TTN,15608,15724,Ig-like,Reviewed human coordinate partition
+TTN,15725,15730,Unclassified,Reviewed human coordinate partition
+TTN,15731,15826,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15827,15831,Unclassified,Reviewed human coordinate partition
+TTN,15832,15926,Fibronectin type-III,Reviewed human coordinate partition
+TTN,15927,15928,Disordered,Reviewed human coordinate partition
+TTN,15929,16025,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16026,16028,Unclassified,Reviewed human coordinate partition
+TTN,16029,16119,Ig-like,Reviewed human coordinate partition
+TTN,16120,16125,Unclassified,Reviewed human coordinate partition
+TTN,16126,16218,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16219,16223,Unclassified,Reviewed human coordinate partition
+TTN,16224,16318,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16319,16321,Unclassified,Reviewed human coordinate partition
+TTN,16322,16420,Ig-like,Reviewed human coordinate partition
+TTN,16421,16426,Unclassified,Reviewed human coordinate partition
+TTN,16427,16522,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16523,16527,Unclassified,Reviewed human coordinate partition
+TTN,16528,16628,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16629,16633,Disordered,Reviewed human coordinate partition
+TTN,16634,16734,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16735,16840,Unclassified,Reviewed human coordinate partition
+TTN,16841,16934,Fibronectin type-III,Reviewed human coordinate partition
+TTN,16935,16940,Unclassified,Reviewed human coordinate partition
+TTN,16941,17041,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17042,17043,Unclassified,Reviewed human coordinate partition
+TTN,17044,17139,Ig-like,Reviewed human coordinate partition
+TTN,17140,17146,Unclassified,Reviewed human coordinate partition
+TTN,17147,17240,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17241,17245,Unclassified,Reviewed human coordinate partition
+TTN,17246,17345,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17346,17347,Unclassified,Reviewed human coordinate partition
+TTN,17348,17445,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17446,17448,Unclassified,Reviewed human coordinate partition
+TTN,17449,17536,Ig-like,Reviewed human coordinate partition
+TTN,17537,17544,Unclassified,Reviewed human coordinate partition
+TTN,17545,17640,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17641,17645,Unclassified,Reviewed human coordinate partition
+TTN,17646,17741,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17742,17744,Unclassified,Reviewed human coordinate partition
+TTN,17745,17834,Ig-like,Reviewed human coordinate partition
+TTN,17835,17841,Unclassified,Reviewed human coordinate partition
+TTN,17842,17935,Fibronectin type-III,Reviewed human coordinate partition
+TTN,17936,17940,Unclassified,Reviewed human coordinate partition
+TTN,17941,18036,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18037,18041,Unclassified,Reviewed human coordinate partition
+TTN,18042,18139,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18140,18142,Unclassified,Reviewed human coordinate partition
+TTN,18143,18228,Ig-like,Reviewed human coordinate partition
+TTN,18229,18238,Unclassified,Reviewed human coordinate partition
+TTN,18239,18333,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18334,18338,Unclassified,Reviewed human coordinate partition
+TTN,18339,18431,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18432,18434,Unclassified,Reviewed human coordinate partition
+TTN,18435,18526,Ig-like,Reviewed human coordinate partition
+TTN,18527,18532,Unclassified,Reviewed human coordinate partition
+TTN,18533,18632,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18633,18727,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18728,18732,Disordered,Reviewed human coordinate partition
+TTN,18733,18829,Fibronectin type-III,Reviewed human coordinate partition
+TTN,18830,18832,Unclassified,Reviewed human coordinate partition
+TTN,18833,18924,Ig-like,Reviewed human coordinate partition
+TTN,18925,18930,Unclassified,Reviewed human coordinate partition
+TTN,18931,19025,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19026,19029,Unclassified,Reviewed human coordinate partition
+TTN,19030,19124,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19125,19127,Unclassified,Reviewed human coordinate partition
+TTN,19128,19219,Ig-like,Reviewed human coordinate partition
+TTN,19220,19225,Unclassified,Reviewed human coordinate partition
+TTN,19226,19321,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19322,19324,Disordered,Reviewed human coordinate partition
+TTN,19325,19420,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19421,19425,Unclassified,Reviewed human coordinate partition
+TTN,19426,19527,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19528,19530,Unclassified,Reviewed human coordinate partition
+TTN,19531,19617,Ig-like,Reviewed human coordinate partition
+TTN,19618,19627,Unclassified,Reviewed human coordinate partition
+TTN,19628,19722,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19723,19727,Unclassified,Reviewed human coordinate partition
+TTN,19728,19823,Fibronectin type-III,Reviewed human coordinate partition
+TTN,19824,19825,Unclassified,Reviewed human coordinate partition
+TTN,19826,19914,Ig-like,Reviewed human coordinate partition
+TTN,19915,19920,Unclassified,Reviewed human coordinate partition
+TTN,19921,20017,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20018,20116,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20117,20118,Unclassified,Reviewed human coordinate partition
+TTN,20119,20217,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20218,20219,Unclassified,Reviewed human coordinate partition
+TTN,20220,20311,Ig-like,Reviewed human coordinate partition
+TTN,20312,20317,Unclassified,Reviewed human coordinate partition
+TTN,20318,20411,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20412,20416,Unclassified,Reviewed human coordinate partition
+TTN,20417,20512,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20513,20517,Unclassified,Reviewed human coordinate partition
+TTN,20518,20613,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20614,20715,Unclassified,Reviewed human coordinate partition
+TTN,20716,20813,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20814,20908,Fibronectin type-III,Reviewed human coordinate partition
+TTN,20909,21005,Unclassified,Reviewed human coordinate partition
+TTN,21006,21101,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21102,21104,Unclassified,Reviewed human coordinate partition
+TTN,21105,21200,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21201,21202,Unclassified,Reviewed human coordinate partition
+TTN,21203,21299,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21300,21302,Unclassified,Reviewed human coordinate partition
+TTN,21303,21395,Ig-like,Reviewed human coordinate partition
+TTN,21396,21401,Unclassified,Reviewed human coordinate partition
+TTN,21402,21495,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21496,21500,Unclassified,Reviewed human coordinate partition
+TTN,21501,21596,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21597,21601,Unclassified,Reviewed human coordinate partition
+TTN,21602,21697,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21698,21700,Unclassified,Reviewed human coordinate partition
+TTN,21701,21793,Ig-like,Reviewed human coordinate partition
+TTN,21794,21796,Unclassified,Reviewed human coordinate partition
+TTN,21797,21891,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21892,21893,Unclassified,Reviewed human coordinate partition
+TTN,21894,21986,Fibronectin type-III,Reviewed human coordinate partition
+TTN,21987,21989,Unclassified,Reviewed human coordinate partition
+TTN,21990,22083,Ig-like,Reviewed human coordinate partition
+TTN,22084,22087,Unclassified,Reviewed human coordinate partition
+TTN,22088,22182,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22183,22187,Unclassified,Reviewed human coordinate partition
+TTN,22188,22283,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22284,22285,Unclassified,Reviewed human coordinate partition
+TTN,22286,22382,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22383,22385,Unclassified,Reviewed human coordinate partition
+TTN,22386,22477,Ig-like,Reviewed human coordinate partition
+TTN,22478,22483,Unclassified,Reviewed human coordinate partition
+TTN,22484,22578,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22579,22583,Unclassified,Reviewed human coordinate partition
+TTN,22584,22679,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22680,22684,Unclassified,Reviewed human coordinate partition
+TTN,22685,22781,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22782,22784,Unclassified,Reviewed human coordinate partition
+TTN,22785,22874,Ig-like,Reviewed human coordinate partition
+TTN,22875,22880,Unclassified,Reviewed human coordinate partition
+TTN,22881,22976,Fibronectin type-III,Reviewed human coordinate partition
+TTN,22977,22977,Unclassified,Reviewed human coordinate partition
+TTN,22978,23071,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23072,23074,Unclassified,Reviewed human coordinate partition
+TTN,23075,23163,Ig-like,Reviewed human coordinate partition
+TTN,23164,23169,Unclassified,Reviewed human coordinate partition
+TTN,23170,23264,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23265,23269,Unclassified,Reviewed human coordinate partition
+TTN,23270,23364,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23365,23367,Unclassified,Reviewed human coordinate partition
+TTN,23368,23463,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23464,23467,Unclassified,Reviewed human coordinate partition
+TTN,23468,23555,Ig-like,Reviewed human coordinate partition
+TTN,23556,23565,Unclassified,Reviewed human coordinate partition
+TTN,23566,23660,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23661,23665,Unclassified,Reviewed human coordinate partition
+TTN,23666,23761,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23762,23766,Unclassified,Reviewed human coordinate partition
+TTN,23767,23863,Fibronectin type-III,Reviewed human coordinate partition
+TTN,23864,23866,Unclassified,Reviewed human coordinate partition
+TTN,23867,23954,Ig-like,Reviewed human coordinate partition
+TTN,23955,23962,Unclassified,Reviewed human coordinate partition
+TTN,23963,24057,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24058,24059,Unclassified,Reviewed human coordinate partition
+TTN,24060,24153,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24154,24156,Unclassified,Reviewed human coordinate partition
+TTN,24157,24241,Ig-like,Reviewed human coordinate partition
+TTN,24242,24251,Unclassified,Reviewed human coordinate partition
+TTN,24252,24346,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24347,24351,Unclassified,Reviewed human coordinate partition
+TTN,24352,24446,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24447,24449,Unclassified,Reviewed human coordinate partition
+TTN,24450,24546,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24547,24549,Unclassified,Reviewed human coordinate partition
+TTN,24550,24641,Ig-like,Reviewed human coordinate partition
+TTN,24642,24647,Unclassified,Reviewed human coordinate partition
+TTN,24648,24742,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24743,24747,Unclassified,Reviewed human coordinate partition
+TTN,24748,24843,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24844,24848,Unclassified,Reviewed human coordinate partition
+TTN,24849,24945,Fibronectin type-III,Reviewed human coordinate partition
+TTN,24946,24948,Unclassified,Reviewed human coordinate partition
+TTN,24949,25038,Ig-like,Reviewed human coordinate partition
+TTN,25039,25044,Unclassified,Reviewed human coordinate partition
+TTN,25045,25139,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25140,25141,Unclassified,Reviewed human coordinate partition
+TTN,25142,25235,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25236,25238,Unclassified,Reviewed human coordinate partition
+TTN,25239,25325,Ig-like,Reviewed human coordinate partition
+TTN,25326,25334,Unclassified,Reviewed human coordinate partition
+TTN,25335,25428,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25429,25433,Unclassified,Reviewed human coordinate partition
+TTN,25434,25529,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25530,25531,Unclassified,Reviewed human coordinate partition
+TTN,25532,25627,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25628,25631,Unclassified,Reviewed human coordinate partition
+TTN,25632,25722,Ig-like,Reviewed human coordinate partition
+TTN,25723,25730,Unclassified,Reviewed human coordinate partition
+TTN,25731,25825,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25826,25830,Unclassified,Reviewed human coordinate partition
+TTN,25831,25926,Fibronectin type-III,Reviewed human coordinate partition
+TTN,25927,25931,Unclassified,Reviewed human coordinate partition
+TTN,25932,26028,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26029,26031,Unclassified,Reviewed human coordinate partition
+TTN,26032,26121,Ig-like,Reviewed human coordinate partition
+TTN,26122,26127,Unclassified,Reviewed human coordinate partition
+TTN,26128,26222,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26223,26224,Unclassified,Reviewed human coordinate partition
+TTN,26225,26318,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26319,26321,Unclassified,Reviewed human coordinate partition
+TTN,26322,26410,Ig-like,Reviewed human coordinate partition
+TTN,26411,26416,Unclassified,Reviewed human coordinate partition
+TTN,26417,26510,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26511,26515,Unclassified,Reviewed human coordinate partition
+TTN,26516,26611,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26612,26613,Unclassified,Reviewed human coordinate partition
+TTN,26614,26710,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26711,26713,Unclassified,Reviewed human coordinate partition
+TTN,26714,26801,Ig-like,Reviewed human coordinate partition
+TTN,26802,26811,Unclassified,Reviewed human coordinate partition
+TTN,26812,26906,Fibronectin type-III,Reviewed human coordinate partition
+TTN,26907,26911,Unclassified,Reviewed human coordinate partition
+TTN,26912,27007,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27008,27012,Unclassified,Reviewed human coordinate partition
+TTN,27013,27107,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27108,27110,Disordered,Reviewed human coordinate partition
+TTN,27111,27204,Unclassified,Reviewed human coordinate partition
+TTN,27205,27296,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27297,27301,Unclassified,Reviewed human coordinate partition
+TTN,27302,27392,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27393,27498,Unclassified,Reviewed human coordinate partition
+TTN,27499,27593,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27594,27598,Unclassified,Reviewed human coordinate partition
+TTN,27599,27694,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27695,27696,Unclassified,Reviewed human coordinate partition
+TTN,27697,27793,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27794,27796,Unclassified,Reviewed human coordinate partition
+TTN,27797,27888,Ig-like,Reviewed human coordinate partition
+TTN,27889,27894,Unclassified,Reviewed human coordinate partition
+TTN,27895,27989,Fibronectin type-III,Reviewed human coordinate partition
+TTN,27990,27994,Unclassified,Reviewed human coordinate partition
+TTN,27995,28090,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28091,28095,Unclassified,Reviewed human coordinate partition
+TTN,28096,28192,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28193,28195,Unclassified,Reviewed human coordinate partition
+TTN,28196,28286,Ig-like,Reviewed human coordinate partition
+TTN,28287,28294,Unclassified,Reviewed human coordinate partition
+TTN,28295,28389,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28390,28391,Unclassified,Reviewed human coordinate partition
+TTN,28392,28484,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28485,28487,Unclassified,Reviewed human coordinate partition
+TTN,28488,28577,Ig-like,Reviewed human coordinate partition
+TTN,28578,28582,Unclassified,Reviewed human coordinate partition
+TTN,28583,28680,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28681,28685,Unclassified,Reviewed human coordinate partition
+TTN,28686,28781,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28782,28783,Unclassified,Reviewed human coordinate partition
+TTN,28784,28879,Fibronectin type-III,Reviewed human coordinate partition
+TTN,28880,28881,Unclassified,Reviewed human coordinate partition
+TTN,28882,28974,Ig-like,Reviewed human coordinate partition
+TTN,28975,28978,Unclassified,Reviewed human coordinate partition
+TTN,28979,29071,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29072,29080,Unclassified,Reviewed human coordinate partition
+TTN,29081,29177,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29178,29179,Unclassified,Reviewed human coordinate partition
+TTN,29180,29278,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29279,29281,Unclassified,Reviewed human coordinate partition
+TTN,29282,29367,Ig-like,Reviewed human coordinate partition
+TTN,29368,29377,Unclassified,Reviewed human coordinate partition
+TTN,29378,29473,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29474,29474,Unclassified,Reviewed human coordinate partition
+TTN,29475,29568,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29569,29669,Unclassified,Reviewed human coordinate partition
+TTN,29670,29764,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29765,29769,Unclassified,Reviewed human coordinate partition
+TTN,29770,29865,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29866,29867,Unclassified,Reviewed human coordinate partition
+TTN,29868,29967,Fibronectin type-III,Reviewed human coordinate partition
+TTN,29968,29970,Unclassified,Reviewed human coordinate partition
+TTN,29971,30059,Ig-like,Reviewed human coordinate partition
+TTN,30060,30069,Unclassified,Reviewed human coordinate partition
+TTN,30070,30163,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30164,30168,Unclassified,Reviewed human coordinate partition
+TTN,30169,30265,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30266,30270,Unclassified,Reviewed human coordinate partition
+TTN,30271,30367,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30368,30370,Unclassified,Reviewed human coordinate partition
+TTN,30371,30460,Ig-like,Reviewed human coordinate partition
+TTN,30461,30466,Unclassified,Reviewed human coordinate partition
+TTN,30467,30561,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30562,30563,Unclassified,Reviewed human coordinate partition
+TTN,30564,30658,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30659,30662,Unclassified,Reviewed human coordinate partition
+TTN,30663,30754,Ig-like,Reviewed human coordinate partition
+TTN,30755,30760,Unclassified,Reviewed human coordinate partition
+TTN,30761,30855,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30856,30860,Unclassified,Reviewed human coordinate partition
+TTN,30861,30956,Fibronectin type-III,Reviewed human coordinate partition
+TTN,30957,30961,Unclassified,Reviewed human coordinate partition
+TTN,30962,31058,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31059,31060,Unclassified,Reviewed human coordinate partition
+TTN,31061,31150,Ig-like,Reviewed human coordinate partition
+TTN,31151,31157,Unclassified,Reviewed human coordinate partition
+TTN,31158,31254,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31255,31257,Disordered,Reviewed human coordinate partition
+TTN,31258,31354,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31355,31359,Unclassified,Reviewed human coordinate partition
+TTN,31360,31455,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31456,31459,Unclassified,Reviewed human coordinate partition
+TTN,31460,31548,Ig-like,Reviewed human coordinate partition
+TTN,31549,31652,Unclassified,Reviewed human coordinate partition
+TTN,31653,31748,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31749,31753,Unclassified,Reviewed human coordinate partition
+TTN,31754,31849,Fibronectin type-III,Reviewed human coordinate partition
+TTN,31850,31854,Unclassified,Reviewed human coordinate partition
+TTN,31855,31945,Ig-like,Reviewed human coordinate partition
+TTN,31946,31954,Unclassified,Reviewed human coordinate partition
+TTN,31955,32046,Ig-like,Reviewed human coordinate partition
+TTN,32047,32050,Unclassified,Reviewed human coordinate partition
+TTN,32051,32144,Fibronectin type-III,Reviewed human coordinate partition
+TTN,32145,32177,Unclassified,Reviewed human coordinate partition
+TTN,32178,32432,Protein kinase,Reviewed human coordinate partition
+TTN,32433,32495,Unclassified,Reviewed human coordinate partition
+TTN,32496,32584,Ig-like,Reviewed human coordinate partition
+TTN,32585,32616,Unclassified,Reviewed human coordinate partition
+TTN,32617,32710,Ig-like,Reviewed human coordinate partition
+TTN,32711,32721,Unclassified,Reviewed human coordinate partition
+TTN,32722,32811,Ig-like,Reviewed human coordinate partition
+TTN,32812,33212,Unclassified,Reviewed human coordinate partition
+TTN,33213,33256,Disordered,Reviewed human coordinate partition
+TTN,33257,33300,Unclassified,Reviewed human coordinate partition
+TTN,33301,33391,Ig-like,Reviewed human coordinate partition
+TTN,33392,33431,Unclassified,Reviewed human coordinate partition
+TTN,33432,33463,Disordered,Reviewed human coordinate partition
+TTN,33464,33487,Unclassified,Reviewed human coordinate partition
+TTN,33488,33576,Ig-like,Reviewed human coordinate partition
+TTN,33577,33583,Unclassified,Reviewed human coordinate partition
+TTN,33584,33638,Disordered,Reviewed human coordinate partition
+TTN,33639,33644,Unclassified,Reviewed human coordinate partition
+TTN,33645,33732,Ig-like,Reviewed human coordinate partition
+TTN,33733,33748,Unclassified,Reviewed human coordinate partition
+TTN,33749,33777,Disordered,Reviewed human coordinate partition
+TTN,33778,33778,Unclassified,Reviewed human coordinate partition
+TTN,33779,33867,Ig-like,Reviewed human coordinate partition
+TTN,33868,33962,Unclassified,Reviewed human coordinate partition
+TTN,33963,34052,Ig-like,Reviewed human coordinate partition
+TTN,34053,34060,Unclassified,Reviewed human coordinate partition
+TTN,34061,34149,Ig-like,Reviewed human coordinate partition
+TTN,34150,34255,Unclassified,Reviewed human coordinate partition
+TTN,34256,34344,Ig-like,Reviewed human coordinate partition
+TTN,34345,34350,Unclassified,Reviewed human coordinate partition
+NEB,1,33,Unclassified,Reviewed human coordinate partition
+NEB,34,73,Disordered,Reviewed human coordinate partition
+NEB,74,82,Unclassified,Reviewed human coordinate partition
+NEB,83,110,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,111,111,Unclassified,Reviewed human coordinate partition
+NEB,112,146,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,147,155,Unclassified,Reviewed human coordinate partition
+NEB,156,181,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,182,216,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,217,251,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,252,286,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,287,295,Unclassified,Reviewed human coordinate partition
+NEB,296,321,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,322,322,Unclassified,Reviewed human coordinate partition
+NEB,323,357,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,358,361,Unclassified,Reviewed human coordinate partition
+NEB,362,396,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,397,402,Unclassified,Reviewed human coordinate partition
+NEB,403,431,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,432,432,Unclassified,Reviewed human coordinate partition
+NEB,433,467,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,468,500,Unclassified,Reviewed human coordinate partition
+NEB,501,535,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,536,570,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,571,571,Unclassified,Reviewed human coordinate partition
+NEB,572,606,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,607,609,Unclassified,Reviewed human coordinate partition
+NEB,610,644,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,645,679,Unclassified,Reviewed human coordinate partition
+NEB,680,714,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,715,747,Unclassified,Reviewed human coordinate partition
+NEB,748,782,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,783,817,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,818,818,Unclassified,Reviewed human coordinate partition
+NEB,819,853,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,854,856,Unclassified,Reviewed human coordinate partition
+NEB,857,891,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,892,918,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,919,922,Unclassified,Reviewed human coordinate partition
+NEB,923,957,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,958,967,Unclassified,Reviewed human coordinate partition
+NEB,968,986,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,987,991,Unclassified,Reviewed human coordinate partition
+NEB,992,1026,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1027,1061,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1062,1062,Unclassified,Reviewed human coordinate partition
+NEB,1063,1097,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1098,1100,Unclassified,Reviewed human coordinate partition
+NEB,1101,1135,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1136,1166,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1167,1201,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1202,1211,Unclassified,Reviewed human coordinate partition
+NEB,1212,1230,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1231,1235,Unclassified,Reviewed human coordinate partition
+NEB,1236,1270,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1271,1305,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1306,1306,Unclassified,Reviewed human coordinate partition
+NEB,1307,1341,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1342,1344,Unclassified,Reviewed human coordinate partition
+NEB,1345,1379,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1380,1407,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1408,1410,Unclassified,Reviewed human coordinate partition
+NEB,1411,1445,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1446,1455,Unclassified,Reviewed human coordinate partition
+NEB,1456,1474,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1475,1479,Unclassified,Reviewed human coordinate partition
+NEB,1480,1514,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1515,1549,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1550,1550,Unclassified,Reviewed human coordinate partition
+NEB,1551,1585,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1586,1588,Unclassified,Reviewed human coordinate partition
+NEB,1589,1623,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1624,1654,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1655,1689,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1690,1696,Unclassified,Reviewed human coordinate partition
+NEB,1697,1725,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1726,1729,Unclassified,Reviewed human coordinate partition
+NEB,1730,1758,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1759,1793,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1794,1794,Unclassified,Reviewed human coordinate partition
+NEB,1795,1829,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1830,1832,Unclassified,Reviewed human coordinate partition
+NEB,1833,1867,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1868,1894,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1895,1898,Unclassified,Reviewed human coordinate partition
+NEB,1899,1933,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1934,1948,Unclassified,Reviewed human coordinate partition
+NEB,1949,1962,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,1963,1967,Unclassified,Reviewed human coordinate partition
+NEB,1968,2002,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2003,2037,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2038,2038,Unclassified,Reviewed human coordinate partition
+NEB,2039,2073,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2074,2076,Unclassified,Reviewed human coordinate partition
+NEB,2077,2111,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2112,2138,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2139,2142,Unclassified,Reviewed human coordinate partition
+NEB,2143,2177,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2178,2187,Unclassified,Reviewed human coordinate partition
+NEB,2188,2206,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2207,2211,Unclassified,Reviewed human coordinate partition
+NEB,2212,2246,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2247,2281,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2282,2282,Unclassified,Reviewed human coordinate partition
+NEB,2283,2317,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2318,2320,Unclassified,Reviewed human coordinate partition
+NEB,2321,2355,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2356,2382,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2383,2386,Unclassified,Reviewed human coordinate partition
+NEB,2387,2421,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2422,2435,Unclassified,Reviewed human coordinate partition
+NEB,2436,2449,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2450,2454,Unclassified,Reviewed human coordinate partition
+NEB,2455,2489,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2490,2524,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2525,2525,Unclassified,Reviewed human coordinate partition
+NEB,2526,2560,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2561,2563,Unclassified,Reviewed human coordinate partition
+NEB,2564,2598,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2599,2625,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2626,2629,Unclassified,Reviewed human coordinate partition
+NEB,2630,2664,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2665,2678,Unclassified,Reviewed human coordinate partition
+NEB,2679,2692,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2693,2697,Unclassified,Reviewed human coordinate partition
+NEB,2698,2732,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2733,2767,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2768,2768,Unclassified,Reviewed human coordinate partition
+NEB,2769,2803,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2804,2806,Unclassified,Reviewed human coordinate partition
+NEB,2807,2841,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2842,2868,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2869,2872,Unclassified,Reviewed human coordinate partition
+NEB,2873,2907,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2908,2916,Unclassified,Reviewed human coordinate partition
+NEB,2917,2935,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2936,2940,Unclassified,Reviewed human coordinate partition
+NEB,2941,2975,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,2976,3010,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3011,3011,Unclassified,Reviewed human coordinate partition
+NEB,3012,3046,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3047,3049,Unclassified,Reviewed human coordinate partition
+NEB,3050,3084,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3085,3111,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3112,3115,Unclassified,Reviewed human coordinate partition
+NEB,3116,3150,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3151,3157,Unclassified,Reviewed human coordinate partition
+NEB,3158,3178,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3179,3183,Unclassified,Reviewed human coordinate partition
+NEB,3184,3218,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3219,3253,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3254,3254,Unclassified,Reviewed human coordinate partition
+NEB,3255,3289,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3290,3292,Unclassified,Reviewed human coordinate partition
+NEB,3293,3327,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3328,3354,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3355,3358,Unclassified,Reviewed human coordinate partition
+NEB,3359,3393,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3394,3400,Unclassified,Reviewed human coordinate partition
+NEB,3401,3421,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3422,3426,Unclassified,Reviewed human coordinate partition
+NEB,3427,3461,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3462,3496,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3497,3497,Unclassified,Reviewed human coordinate partition
+NEB,3498,3532,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3533,3535,Unclassified,Reviewed human coordinate partition
+NEB,3536,3570,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3571,3597,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3598,3601,Unclassified,Reviewed human coordinate partition
+NEB,3602,3636,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3637,3642,Unclassified,Reviewed human coordinate partition
+NEB,3643,3664,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3665,3669,Unclassified,Reviewed human coordinate partition
+NEB,3670,3704,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3705,3739,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3740,3740,Unclassified,Reviewed human coordinate partition
+NEB,3741,3775,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3776,3778,Unclassified,Reviewed human coordinate partition
+NEB,3779,3813,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3814,3840,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3841,3844,Unclassified,Reviewed human coordinate partition
+NEB,3845,3879,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3880,3888,Unclassified,Reviewed human coordinate partition
+NEB,3889,3907,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3908,3912,Unclassified,Reviewed human coordinate partition
+NEB,3913,3947,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3948,3982,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,3983,3983,Unclassified,Reviewed human coordinate partition
+NEB,3984,4018,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4019,4021,Unclassified,Reviewed human coordinate partition
+NEB,4022,4056,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4057,4083,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4084,4087,Unclassified,Reviewed human coordinate partition
+NEB,4088,4122,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4123,4131,Unclassified,Reviewed human coordinate partition
+NEB,4132,4149,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4150,4155,Unclassified,Reviewed human coordinate partition
+NEB,4156,4190,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4191,4225,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4226,4226,Unclassified,Reviewed human coordinate partition
+NEB,4227,4261,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4262,4264,Unclassified,Reviewed human coordinate partition
+NEB,4265,4299,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4300,4326,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4327,4330,Unclassified,Reviewed human coordinate partition
+NEB,4331,4365,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4366,4374,Unclassified,Reviewed human coordinate partition
+NEB,4375,4392,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4393,4398,Unclassified,Reviewed human coordinate partition
+NEB,4399,4433,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4434,4468,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4469,4469,Unclassified,Reviewed human coordinate partition
+NEB,4470,4504,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4505,4507,Unclassified,Reviewed human coordinate partition
+NEB,4508,4542,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4543,4569,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4570,4573,Unclassified,Reviewed human coordinate partition
+NEB,4574,4608,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4609,4617,Unclassified,Reviewed human coordinate partition
+NEB,4618,4635,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4636,4641,Unclassified,Reviewed human coordinate partition
+NEB,4642,4676,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4677,4711,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4712,4712,Unclassified,Reviewed human coordinate partition
+NEB,4713,4747,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4748,4750,Unclassified,Reviewed human coordinate partition
+NEB,4751,4785,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4786,4812,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4813,4816,Unclassified,Reviewed human coordinate partition
+NEB,4817,4851,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4852,4860,Unclassified,Reviewed human coordinate partition
+NEB,4861,4878,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4879,4884,Unclassified,Reviewed human coordinate partition
+NEB,4885,4919,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4920,4954,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4955,4955,Unclassified,Reviewed human coordinate partition
+NEB,4956,4990,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,4991,4993,Unclassified,Reviewed human coordinate partition
+NEB,4994,5028,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5029,5055,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5056,5059,Unclassified,Reviewed human coordinate partition
+NEB,5060,5094,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5095,5103,Unclassified,Reviewed human coordinate partition
+NEB,5104,5121,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5122,5127,Unclassified,Reviewed human coordinate partition
+NEB,5128,5162,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5163,5197,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5198,5198,Unclassified,Reviewed human coordinate partition
+NEB,5199,5233,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5234,5236,Unclassified,Reviewed human coordinate partition
+NEB,5237,5271,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5272,5298,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5299,5302,Unclassified,Reviewed human coordinate partition
+NEB,5303,5337,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5338,5346,Unclassified,Reviewed human coordinate partition
+NEB,5347,5364,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5365,5370,Unclassified,Reviewed human coordinate partition
+NEB,5371,5405,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5406,5440,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5441,5441,Unclassified,Reviewed human coordinate partition
+NEB,5442,5476,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5477,5479,Unclassified,Reviewed human coordinate partition
+NEB,5480,5514,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5515,5541,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5542,5545,Unclassified,Reviewed human coordinate partition
+NEB,5546,5580,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5581,5587,Unclassified,Reviewed human coordinate partition
+NEB,5588,5607,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5608,5613,Unclassified,Reviewed human coordinate partition
+NEB,5614,5648,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5649,5683,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5684,5689,Unclassified,Reviewed human coordinate partition
+NEB,5690,5718,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5719,5721,Unclassified,Reviewed human coordinate partition
+NEB,5722,5756,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5757,5783,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5784,5787,Unclassified,Reviewed human coordinate partition
+NEB,5788,5822,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5823,5828,Unclassified,Reviewed human coordinate partition
+NEB,5829,5853,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5854,5855,Unclassified,Reviewed human coordinate partition
+NEB,5856,5890,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5891,5892,Unclassified,Reviewed human coordinate partition
+NEB,5893,5924,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5925,5925,Unclassified,Reviewed human coordinate partition
+NEB,5926,5960,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5961,5963,Unclassified,Reviewed human coordinate partition
+NEB,5964,5998,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,5999,6025,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6026,6029,Unclassified,Reviewed human coordinate partition
+NEB,6030,6064,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6065,6070,Unclassified,Reviewed human coordinate partition
+NEB,6071,6099,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6100,6134,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6135,6169,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6170,6170,Unclassified,Reviewed human coordinate partition
+NEB,6171,6205,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6206,6208,Unclassified,Reviewed human coordinate partition
+NEB,6209,6243,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6244,6274,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6275,6309,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6310,6315,Unclassified,Reviewed human coordinate partition
+NEB,6316,6344,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6345,6379,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6380,6414,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6415,6415,Unclassified,Reviewed human coordinate partition
+NEB,6416,6450,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6451,6457,Unclassified,Reviewed human coordinate partition
+NEB,6458,6488,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6489,6515,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6516,6531,Unclassified,Reviewed human coordinate partition
+NEB,6532,6554,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6555,6560,Unclassified,Reviewed human coordinate partition
+NEB,6561,6589,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6590,6624,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6625,6625,Unclassified,Reviewed human coordinate partition
+NEB,6626,6660,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6661,6695,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6696,6696,Unclassified,Reviewed human coordinate partition
+NEB,6697,6731,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6732,6766,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6767,6801,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6802,6807,Unclassified,Reviewed human coordinate partition
+NEB,6808,6836,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6837,6871,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6872,6906,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6907,6941,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6942,6976,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,6977,7011,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7012,7046,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7047,7052,Unclassified,Reviewed human coordinate partition
+NEB,7053,7081,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7082,7110,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7111,7124,Unclassified,Reviewed human coordinate partition
+NEB,7125,7151,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7152,7186,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7187,7187,Unclassified,Reviewed human coordinate partition
+NEB,7188,7222,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7223,7257,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7258,7292,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7293,7296,Unclassified,Reviewed human coordinate partition
+NEB,7297,7327,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7328,7362,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7363,7364,Unclassified,Reviewed human coordinate partition
+NEB,7365,7399,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7400,7401,Unclassified,Reviewed human coordinate partition
+NEB,7402,7433,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7434,7435,Unclassified,Reviewed human coordinate partition
+NEB,7436,7470,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7471,7478,Unclassified,Reviewed human coordinate partition
+NEB,7479,7505,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7506,7513,Unclassified,Reviewed human coordinate partition
+NEB,7514,7542,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7543,7577,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7578,7612,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7613,7618,Unclassified,Reviewed human coordinate partition
+NEB,7619,7647,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7648,7649,Unclassified,Reviewed human coordinate partition
+NEB,7650,7684,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7685,7686,Unclassified,Reviewed human coordinate partition
+NEB,7687,7721,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7722,7730,Unclassified,Reviewed human coordinate partition
+NEB,7731,7759,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7760,7794,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7795,7829,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7830,7864,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7865,7866,Unclassified,Reviewed human coordinate partition
+NEB,7867,7888,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7889,7891,Unclassified,Reviewed human coordinate partition
+NEB,7892,7921,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7922,7929,Unclassified,Reviewed human coordinate partition
+NEB,7930,7957,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7958,7960,Unclassified,Reviewed human coordinate partition
+NEB,7961,7988,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,7989,7991,Unclassified,Reviewed human coordinate partition
+NEB,7992,8013,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8014,8015,Unclassified,Reviewed human coordinate partition
+NEB,8016,8045,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8046,8053,Unclassified,Reviewed human coordinate partition
+NEB,8054,8075,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8076,8077,Unclassified,Reviewed human coordinate partition
+NEB,8078,8112,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8113,8115,Unclassified,Reviewed human coordinate partition
+NEB,8116,8143,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8144,8146,Unclassified,Reviewed human coordinate partition
+NEB,8147,8168,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8169,8170,Unclassified,Reviewed human coordinate partition
+NEB,8171,8205,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8206,8208,Unclassified,Reviewed human coordinate partition
+NEB,8209,8232,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8233,8267,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8268,8268,Unclassified,Reviewed human coordinate partition
+NEB,8269,8303,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8304,8330,Repeat · Nebulin,Reviewed human coordinate partition
+NEB,8331,8384,Unclassified,Reviewed human coordinate partition
+NEB,8385,8422,Disordered,Reviewed human coordinate partition
+NEB,8423,8438,Unclassified,Reviewed human coordinate partition
+NEB,8439,8463,Disordered,Reviewed human coordinate partition
+NEB,8464,8465,Unclassified,Reviewed human coordinate partition
+NEB,8466,8525,SH3,Reviewed human coordinate partition
+AHNAK,1,8,Unclassified,Reviewed human coordinate partition
+AHNAK,9,90,PDZ,Reviewed human coordinate partition
+AHNAK,91,313,Unclassified,Reviewed human coordinate partition
+AHNAK,314,347,Disordered,Reviewed human coordinate partition
+AHNAK,348,544,Unclassified,Reviewed human coordinate partition
+AHNAK,545,564,Disordered,Reviewed human coordinate partition
+AHNAK,565,969,Unclassified,Reviewed human coordinate partition
+AHNAK,970,993,Disordered,Reviewed human coordinate partition
+AHNAK,994,1413,Unclassified,Reviewed human coordinate partition
+AHNAK,1414,1438,Disordered,Reviewed human coordinate partition
+AHNAK,1439,1740,Unclassified,Reviewed human coordinate partition
+AHNAK,1741,1766,Disordered,Reviewed human coordinate partition
+AHNAK,1767,2409,Unclassified,Reviewed human coordinate partition
+AHNAK,2410,2439,Disordered,Reviewed human coordinate partition
+AHNAK,2440,2541,Unclassified,Reviewed human coordinate partition
+AHNAK,2542,2567,Disordered,Reviewed human coordinate partition
+AHNAK,2568,2609,Unclassified,Reviewed human coordinate partition
+AHNAK,2610,2633,Disordered,Reviewed human coordinate partition
+AHNAK,2634,2666,Unclassified,Reviewed human coordinate partition
+AHNAK,2667,2695,Disordered,Reviewed human coordinate partition
+AHNAK,2696,2852,Unclassified,Reviewed human coordinate partition
+AHNAK,2853,2882,Disordered,Reviewed human coordinate partition
+AHNAK,2883,2920,Unclassified,Reviewed human coordinate partition
+AHNAK,2921,2951,Disordered,Reviewed human coordinate partition
+AHNAK,2952,3121,Unclassified,Reviewed human coordinate partition
+AHNAK,3122,3145,Disordered,Reviewed human coordinate partition
+AHNAK,3146,3701,Unclassified,Reviewed human coordinate partition
+AHNAK,3702,3730,Disordered,Reviewed human coordinate partition
+AHNAK,3731,3762,Unclassified,Reviewed human coordinate partition
+AHNAK,3763,3799,Disordered,Reviewed human coordinate partition
+AHNAK,3800,4092,Unclassified,Reviewed human coordinate partition
+AHNAK,4093,4117,Disordered,Reviewed human coordinate partition
+AHNAK,4118,4146,Unclassified,Reviewed human coordinate partition
+AHNAK,4147,4169,Disordered,Reviewed human coordinate partition
+AHNAK,4170,4415,Unclassified,Reviewed human coordinate partition
+AHNAK,4416,4447,Disordered,Reviewed human coordinate partition
+AHNAK,4448,4487,Unclassified,Reviewed human coordinate partition
+AHNAK,4488,4508,Disordered,Reviewed human coordinate partition
+AHNAK,4509,4549,Unclassified,Reviewed human coordinate partition
+AHNAK,4550,4581,Disordered,Reviewed human coordinate partition
+AHNAK,4582,4610,Unclassified,Reviewed human coordinate partition
+AHNAK,4611,4631,Disordered,Reviewed human coordinate partition
+AHNAK,4632,4745,Unclassified,Reviewed human coordinate partition
+AHNAK,4746,4768,Disordered,Reviewed human coordinate partition
+AHNAK,4769,4879,Unclassified,Reviewed human coordinate partition
+AHNAK,4880,4904,Disordered,Reviewed human coordinate partition
+AHNAK,4905,5715,Unclassified,Reviewed human coordinate partition
+AHNAK,5716,5890,Disordered,Reviewed human coordinate partition
+Red-algal Midasin,693,737,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Red-algal Midasin,1026,1137,AAA_lid_5,Sequence-matched RefSeq feature
+Red-algal Midasin,1267,1404,AAA_5,Sequence-matched RefSeq feature
+Red-algal Midasin,1416,1509,AAA_lid_7,Sequence-matched RefSeq feature
+Red-algal Midasin,1676,1844,AAA_5,Sequence-matched RefSeq feature
+Red-algal Midasin,2017,2152,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Red-algal Midasin,2624,2676,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Red-algal Midasin,3710,4216,PksD,Sequence-matched RefSeq feature
+Red-algal Midasin,5091,5365,MDN1,Sequence-matched RefSeq feature
+Red-algal Midasin,5695,5964,vWFA,Sequence-matched RefSeq feature
+Lokiarchaeal LamG-like,3506,3567,Big_7,Sequence-matched RefSeq feature
+Lokiarchaeal LamG-like,4269,4422,Laminin_G_3,Sequence-matched RefSeq feature
+Lokiarchaeal LamG-like,4934,5081,Laminin_G_3,Sequence-matched RefSeq feature
+Clam Titin-like,475,693,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,700,922,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,1476,1692,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,1591,1795,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,1800,1988,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,2021,2235,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,2130,2343,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,2239,2450,SPEC,Sequence-matched RefSeq feature
+Clam Titin-like,2475,2564,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,2493,2497,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,2506,2510,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,2530,2534,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,2544,2549,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,2557,2560,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,2574,2663,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,2591,2595,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,2604,2608,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,2629,2633,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,2643,2648,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,2656,2659,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,2669,2758,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,2686,2690,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,2699,2703,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,2724,2728,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,2738,2743,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,2780,2870,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,2798,2802,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,2811,2815,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,2836,2840,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,2850,2855,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,2863,2866,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,2888,2977,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,2905,2909,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,2918,2922,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,2943,2947,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,2957,2962,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,2970,2973,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3002,3090,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,3019,3023,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3032,3036,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3056,3060,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3070,3075,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3083,3086,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3199,3289,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,3217,3221,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3230,3234,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3255,3259,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3269,3274,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3282,3285,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3295,3385,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,3313,3317,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3326,3330,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3351,3355,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3365,3370,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3378,3381,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3509,3598,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,3526,3530,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3539,3543,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3564,3568,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3578,3583,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3591,3594,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3630,3718,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,3647,3651,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3660,3664,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3687,3691,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3701,3706,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3714,3717,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3842,3932,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,3859,3863,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,3872,3876,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,3898,3902,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,3912,3917,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,3925,3928,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,3978,4068,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,3995,3999,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,4008,4012,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,4034,4038,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,4048,4053,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,4061,4064,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,4077,4166,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,4094,4098,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,4107,4111,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,4132,4136,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,4146,4151,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,4159,4162,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,4976,5066,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,4994,4998,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5009,5013,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5034,5038,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5048,5053,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5115,5204,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,5132,5136,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5145,5149,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5170,5174,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5184,5189,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5197,5200,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5340,5429,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,5357,5361,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5370,5374,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5395,5399,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5409,5414,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5422,5425,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5441,5530,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,5458,5462,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5471,5475,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5496,5500,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5510,5515,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5523,5526,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5550,5640,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,5567,5571,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5580,5584,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5606,5610,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5620,5625,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5633,5636,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5659,5749,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,5676,5680,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5689,5693,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5715,5719,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5729,5734,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5742,5745,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5771,5861,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,5789,5793,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5802,5807,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5828,5832,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5842,5847,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5855,5858,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,5901,5992,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,5919,5923,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,5932,5936,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,5957,5961,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,5971,5976,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,5985,5988,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,6022,6113,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,6039,6043,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,6052,6056,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,6077,6083,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,6093,6098,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,6106,6109,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,6451,6542,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,6468,6472,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,6481,6485,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,6508,6512,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,6522,6527,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,6535,6538,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,6632,6722,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,6650,6654,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,6663,6667,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,6688,6692,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,6702,6707,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,6715,6718,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,6778,6870,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,6796,6800,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,6809,6813,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,6836,6840,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,6850,6855,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,6863,6866,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,7476,8068,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,8065,8156,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,8082,8086,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,8095,8099,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,8122,8126,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,8136,8141,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,8149,8152,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,8155,8856,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,8718,9555,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,9572,9661,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,9589,9593,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,9602,9606,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,9627,9631,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,9641,9646,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,9654,9657,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,9879,10832,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,10824,11742,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,11883,11972,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,11900,11904,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,11913,11917,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,11938,11942,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,11952,11957,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,11965,11968,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,12035,12115,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,12053,12057,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,12066,12070,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,12091,12095,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,12105,12110,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,12334,12426,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,12351,12355,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,12364,12368,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,12391,12395,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,12405,12410,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,12418,12421,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,14378,15165,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,14966,15975,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,15551,16416,PTZ00121,Sequence-matched RefSeq feature
+Clam Titin-like,16471,16560,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,16488,16492,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,16501,16505,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,16526,16530,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,16540,16545,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,16553,16556,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,16570,16663,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,16587,16591,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,16600,16604,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,16629,16633,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,16643,16648,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,16656,16659,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,16927,17017,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,16944,16948,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,16957,16961,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,16983,16987,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,16997,17002,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,17010,17013,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,17093,17183,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,17110,17114,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,17123,17127,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,17149,17153,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,17163,17168,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,17176,17179,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,17891,17980,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,17908,17912,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,17921,17925,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,17946,17950,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,17960,17965,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,17973,17976,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,17987,18074,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18004,18008,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18016,18020,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18040,18044,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18054,18059,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18067,18070,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18079,18169,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18096,18100,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18109,18113,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18134,18138,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18148,18154,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18162,18165,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18201,18290,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18218,18222,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18231,18235,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18256,18260,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18270,18275,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18283,18286,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18304,18395,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18321,18325,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18334,18338,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18361,18365,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18375,18380,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18388,18391,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18404,18493,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18434,18438,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18459,18463,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18473,18478,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18486,18489,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18528,18617,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18546,18549,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18558,18562,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18583,18587,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18597,18602,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18624,18718,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18641,18645,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18654,18658,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18684,18688,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18698,18703,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18711,18714,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18725,18815,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18742,18746,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18755,18759,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18781,18785,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18795,18800,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18808,18811,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18821,18911,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18838,18842,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18851,18855,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18877,18881,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18891,18896,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,18904,18907,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,18916,19008,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,18933,18937,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,18946,18950,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,18974,18978,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,18988,18993,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19001,19004,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,19150,19231,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19164,19168,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19176,19180,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19201,19205,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19215,19219,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19224,19227,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,19237,19321,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19253,19257,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19266,19270,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19291,19295,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19315,19318,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,19327,19410,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19343,19347,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19355,19359,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19380,19384,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19394,19398,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19415,19500,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19515,19587,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19533,19537,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19558,19562,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19572,19577,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19594,19678,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19610,19614,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19623,19626,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19647,19651,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19690,19768,IG_like,Sequence-matched RefSeq feature
+Clam Titin-like,19701,19705,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19714,19717,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19738,19742,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19752,19757,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19774,19858,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19803,19806,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19827,19831,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19863,19947,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19880,19884,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19892,19896,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,19917,19921,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,19931,19935,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,19953,20037,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,19970,19974,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,19983,19986,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20007,20011,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20021,20025,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20043,20126,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,20059,20063,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,20071,20075,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20096,20100,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20110,20114,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20119,20122,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,20132,20216,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,20148,20152,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,20160,20164,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20185,20189,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20199,20204,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20209,20212,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,20222,20305,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,20238,20242,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,20250,20254,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20275,20279,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20289,20294,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20311,20397,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,20328,20332,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,20340,20344,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20365,20369,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20379,20384,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20388,20391,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,20410,20491,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,20419,20423,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,20432,20436,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,20457,20461,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,20471,20476,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,20484,20487,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,20495,20576,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,20540,20985,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,20907,21349,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,21401,21477,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,21405,21409,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,21418,21422,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,21443,21447,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,21457,21462,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,21458,21818,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,21470,21473,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,21784,21872,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,21885,21975,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,21946,22308,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,22188,22540,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,22593,22681,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,22700,22786,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,22792,23235,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,23194,23611,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,23519,23981,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,24038,24557,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,24470,24714,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,24723,24814,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,24827,24916,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,24844,24848,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,24857,24861,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,24882,24886,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,24896,24901,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,24909,24912,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,24938,25013,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,24941,24945,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,24954,24958,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,24979,24983,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,24993,24998,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,25006,25009,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,25017,25108,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,25151,25399,"Protein Kinases, catalytic domain",Sequence-matched RefSeq feature
+Clam Titin-like,25466,25555,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,25483,25487,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,25496,25500,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,25521,25525,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,25535,25540,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,25592,25681,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,25609,25613,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,25622,25626,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,25647,25651,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,25661,25666,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,25674,25677,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,25692,25781,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,25709,25713,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,25722,25726,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,25747,25751,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,25761,25766,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,25774,25777,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,25818,25907,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,25835,25839,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,25848,25852,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,25873,25877,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,25887,25892,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,25900,25903,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,25925,26015,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,25942,25946,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,25955,25959,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,25981,25985,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,25995,26000,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26008,26011,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26053,26143,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,26071,26075,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26084,26088,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26110,26113,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26123,26128,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26136,26139,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26253,26341,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,26270,26274,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26283,26287,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26308,26312,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26322,26327,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26335,26338,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26350,26441,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,26368,26372,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26380,26384,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26406,26410,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26420,26425,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26434,26437,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26452,26541,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,26469,26473,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26482,26486,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26507,26511,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26521,26526,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26534,26537,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26602,26691,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,26619,26623,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26632,26636,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26657,26661,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26671,26676,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26684,26687,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26725,26796,IG_like,Sequence-matched RefSeq feature
+Clam Titin-like,26726,26730,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26739,26743,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26763,26767,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26777,26782,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26807,26896,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,26824,26828,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26837,26841,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26862,26866,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26876,26881,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26889,26892,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,26906,26996,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,26923,26927,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,26936,26940,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,26962,26966,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,26976,26981,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,26989,26992,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,27012,27101,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,27029,27033,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,27042,27046,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,27067,27071,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,27081,27086,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,27094,27097,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,27658,27747,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,27675,27679,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,27688,27692,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,27713,27717,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,27727,27732,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,27740,27743,Ig strand G,Sequence-matched RefSeq feature
+Clam Titin-like,27784,27856,Ig,Sequence-matched RefSeq feature
+Clam Titin-like,27790,27794,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,27803,27807,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,27828,27832,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,27842,27847,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,27868,27959,FN3,Sequence-matched RefSeq feature
+Clam Titin-like,28030,28278,STKc_MLCK,Sequence-matched RefSeq feature
+Clam Titin-like,28487,28576,I-set,Sequence-matched RefSeq feature
+Clam Titin-like,28504,28508,Ig strand B,Sequence-matched RefSeq feature
+Clam Titin-like,28517,28521,Ig strand C,Sequence-matched RefSeq feature
+Clam Titin-like,28542,28546,Ig strand E,Sequence-matched RefSeq feature
+Clam Titin-like,28556,28561,Ig strand F,Sequence-matched RefSeq feature
+Clam Titin-like,28569,28572,Ig strand G,Sequence-matched RefSeq feature
+Grape Midasin,371,486,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Grape Midasin,520,635,AAA_lid_7,Sequence-matched RefSeq feature
+Grape Midasin,686,740,AAA_7,Sequence-matched RefSeq feature
+Grape Midasin,701,786,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Grape Midasin,848,938,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Grape Midasin,953,1054,AAA_lid_5,Sequence-matched RefSeq feature
+Grape Midasin,1104,1240,AAA_5,Sequence-matched RefSeq feature
+Grape Midasin,1252,1349,AAA_lid_7,Sequence-matched RefSeq feature
+Grape Midasin,1404,1627,P-loop containing Nucleoside Triphosphate Hydrolases,Sequence-matched RefSeq feature
+Grape Midasin,1813,1968,MoxR,Sequence-matched RefSeq feature
+Grape Midasin,1974,2073,AAA_lid_7,Sequence-matched RefSeq feature
+Grape Midasin,4615,5147,MDN1,Sequence-matched RefSeq feature
+Grape Midasin,5207,5466,vWFA,Sequence-matched RefSeq feature
+Mason bee Titin,416,600,SPEC,Sequence-matched RefSeq feature
+Mason bee Titin,1243,1442,SPEC,Sequence-matched RefSeq feature
+Mason bee Titin,1615,1753,SPEC,Sequence-matched RefSeq feature
+Mason bee Titin,1870,2180,SMC_prok_B,Sequence-matched RefSeq feature
+Mason bee Titin,2449,2538,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,2466,2470,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,2479,2483,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,2504,2508,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,2518,2523,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,2531,2534,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,2550,2639,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,2567,2571,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,2580,2584,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,2605,2609,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,2619,2624,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,2632,2635,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,2649,2738,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,2666,2670,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,2679,2683,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,2704,2708,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,2718,2723,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,2731,2734,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,2761,2844,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,2778,2782,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,2791,2795,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,2816,2820,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,2830,2835,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,2843,2846,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,2876,2966,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,2893,2897,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,2906,2910,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,2932,2936,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,2946,2951,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,2959,2962,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,2988,3076,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,3005,3009,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,3018,3022,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,3042,3046,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,3056,3061,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,3069,3072,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,3244,3333,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,3261,3265,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,3274,3278,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,3296,3303,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,3313,3318,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,3326,3329,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,3340,3430,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,3357,3361,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,3370,3374,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,3396,3400,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,3410,3415,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,3423,3426,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,4035,4435,PTZ00449,Sequence-matched RefSeq feature
+Mason bee Titin,5051,5140,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,5068,5072,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5081,5085,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5106,5110,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5120,5125,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5133,5136,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,5299,5386,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,5316,5320,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5329,5333,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5356,5360,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5370,5375,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5496,5585,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,5513,5517,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5526,5530,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5551,5555,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5565,5570,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5578,5581,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,5621,5711,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,5638,5642,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5651,5655,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5677,5681,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5691,5696,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5704,5707,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,5720,5810,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,5737,5741,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5750,5754,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5776,5780,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5790,5795,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5803,5806,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,5867,5958,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,5884,5888,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,5899,5903,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,5925,5928,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,5938,5943,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,5951,5954,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6000,6092,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,6018,6022,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6033,6037,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6058,6062,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6072,6077,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6085,6088,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6139,6231,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,6157,6161,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6172,6176,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6197,6201,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6211,6216,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6224,6227,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6273,6365,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,6291,6295,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6306,6310,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6332,6336,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6345,6350,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6358,6361,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6407,6495,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,6425,6429,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6440,6444,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6465,6469,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6479,6484,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6492,6495,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6541,6632,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,6558,6562,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6573,6577,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6599,6602,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6612,6617,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6625,6628,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6674,6765,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,6692,6696,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6707,6711,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6732,6736,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6746,6751,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6759,6762,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6808,6899,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,6825,6829,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6836,6844,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6865,6869,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,6879,6884,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,6892,6895,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,6941,7032,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,6958,6962,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,6973,6977,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,6998,7002,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7012,7017,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7025,7028,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7074,7166,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,7092,7096,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7107,7111,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7132,7136,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7146,7151,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7159,7162,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7208,7300,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,7226,7230,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7239,7245,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7266,7270,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7280,7285,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7293,7296,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7340,7432,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,7358,7362,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7371,7377,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7398,7402,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7412,7417,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7425,7428,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7473,7565,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,7491,7495,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7504,7510,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7531,7535,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7545,7550,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7558,7561,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7607,7699,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,7625,7629,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7640,7644,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7665,7669,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7679,7684,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7692,7695,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,7739,7831,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,7772,7776,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7797,7801,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7811,7816,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7873,7965,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,7891,7895,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,7906,7910,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,7931,7935,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,7945,7950,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,7958,7961,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8005,8095,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,8022,8026,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,8037,8041,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8062,8066,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8076,8081,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8089,8092,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8172,8232,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,8176,8180,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8201,8205,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8215,8220,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8229,8232,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8280,8371,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,8313,8317,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8338,8342,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8352,8357,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8381,8472,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,8399,8403,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,8414,8418,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8436,8443,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8453,8458,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8466,8469,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8514,8605,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,8532,8536,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,8547,8551,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8569,8573,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8586,8591,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8599,8602,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8652,8743,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,8685,8689,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8710,8714,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8724,8729,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8790,8881,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,8807,8811,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,8822,8826,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8847,8851,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8861,8866,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,8874,8877,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,8927,9017,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,8944,8948,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,8959,8963,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,8984,8988,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,8998,9003,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9011,9014,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9060,9149,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,9077,9081,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9092,9096,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9117,9121,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9131,9136,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9144,9147,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9203,9293,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,9221,9225,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9236,9240,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9258,9262,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9275,9280,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9288,9291,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9341,9429,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,9358,9362,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9371,9375,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9395,9399,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9409,9414,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9422,9425,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9664,9754,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,9681,9685,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9694,9698,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9719,9723,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9733,9738,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9746,9749,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9768,9857,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,9785,9789,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9798,9802,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9823,9827,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9837,9842,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9850,9853,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9878,9967,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,9895,9899,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,9908,9912,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,9933,9937,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,9947,9952,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,9960,9963,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,9979,10066,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,9993,9997,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,10007,10011,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,10032,10036,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,10046,10051,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,10059,10062,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,10143,10844,PTZ00121,Sequence-matched RefSeq feature
+Mason bee Titin,10650,11059,PspC_subgroup_1,Sequence-matched RefSeq feature
+Mason bee Titin,12336,12425,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,12353,12357,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12366,12370,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12391,12395,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12405,12410,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,12435,12526,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,12452,12456,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12465,12469,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12492,12496,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12506,12511,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,12519,12522,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,12541,12630,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,12558,12562,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12571,12575,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12596,12600,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12610,12615,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,12625,12628,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,12643,12729,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,12660,12664,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12673,12677,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12698,12702,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12712,12717,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,12725,12728,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,12746,12836,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,12763,12767,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12776,12780,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12802,12806,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12816,12821,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,12829,12832,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,12884,12970,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,12903,12907,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,12916,12920,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,12942,12946,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,12956,12961,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,13008,13099,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,13025,13029,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,13038,13042,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,13065,13069,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,13079,13084,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,13092,13095,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,16587,16739,PspC_subgroup_1,Sequence-matched RefSeq feature
+Mason bee Titin,19196,19248,SH3_p47phox_like,Sequence-matched RefSeq feature
+Mason bee Titin,19284,19374,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,19301,19305,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19314,19318,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19340,19344,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19354,19359,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19367,19370,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,19408,19501,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,19425,19429,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19438,19442,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19463,19471,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19481,19486,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19494,19497,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,19509,19595,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,19526,19530,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19539,19543,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19561,19565,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19575,19580,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19588,19591,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,19629,19719,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,19646,19650,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19659,19663,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19684,19688,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19699,19704,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19712,19715,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,19742,19804,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,19742,19746,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19753,19757,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19778,19782,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19792,19797,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19813,19898,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,19830,19834,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19842,19846,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19868,19872,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19882,19887,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19891,19894,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,19903,19987,I-set,Sequence-matched RefSeq feature
+Mason bee Titin,19920,19924,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,19932,19936,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,19957,19961,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,19971,19976,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,19980,19983,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,20093,20173,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,20101,20105,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,20114,20118,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,20139,20143,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,20153,20158,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,20154,20359,FN3,Sequence-matched RefSeq feature
+Mason bee Titin,20166,20169,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,20177,20268,FN3,Sequence-matched RefSeq feature
+Mason bee Titin,20389,20392,Ig strand B,Sequence-matched RefSeq feature
+Mason bee Titin,20391,20459,Ig,Sequence-matched RefSeq feature
+Mason bee Titin,20401,20405,Ig strand C,Sequence-matched RefSeq feature
+Mason bee Titin,20425,20429,Ig strand E,Sequence-matched RefSeq feature
+Mason bee Titin,20439,20444,Ig strand F,Sequence-matched RefSeq feature
+Mason bee Titin,20452,20455,Ig strand G,Sequence-matched RefSeq feature
+Mason bee Titin,20463,20555,FN3,Sequence-matched RefSeq feature
+Mason bee Titin,20533,20822,FN3,Sequence-matched RefSeq feature

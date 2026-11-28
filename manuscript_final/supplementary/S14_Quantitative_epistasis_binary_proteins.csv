@@ -1,0 +1,493 @@
+scope,metric,uniprot_id,value
+All,net_deficit_pp,A4_HUMAN,12.536567962896896
+All,net_deficit_pp,AMFR_HUMAN,-33.90394674274845
+All,net_deficit_pp,BBC1_YEAST,15.178571428571429
+All,net_deficit_pp,BCHB_CHLTE,11.669128508124077
+All,net_deficit_pp,CAPSD_AAV2S,11.584971845287548
+All,net_deficit_pp,CATR_CHLRE,-1.9891500904159132
+All,net_deficit_pp,CBPA2_HUMAN,-0.7032348804500703
+All,net_deficit_pp,CBX4_HUMAN,-7.318894697535474
+All,net_deficit_pp,CSN4_MOUSE,1.8022657054582905
+All,net_deficit_pp,CUE1_YEAST,-6.913996627318719
+All,net_deficit_pp,D7PM05_CLYGR,3.456971734790375
+All,net_deficit_pp,DLG4_HUMAN,4.770459081836328
+All,net_deficit_pp,DNJA1_HUMAN,25.145631067961165
+All,net_deficit_pp,DOCK1_MOUSE,-12.264723740133576
+All,net_deficit_pp,EPHB2_HUMAN,0.5547850208044383
+All,net_deficit_pp,F7YBW8_MESOW,11.022044088176353
+All,net_deficit_pp,FECA_ECOLI,-11.603053435114504
+All,net_deficit_pp,GCN4_YEAST,-75.0
+All,net_deficit_pp,GFP_AEQVI,1.8320227538899114
+All,net_deficit_pp,GRB2_HUMAN,9.860264677032916
+All,net_deficit_pp,HECD1_HUMAN,-2.28544776119403
+All,net_deficit_pp,HIS7_YEAST,0.08045052292839903
+All,net_deficit_pp,ISDH_STAAW,-7.530120481927711
+All,net_deficit_pp,MAFG_MOUSE,3.598200899550225
+All,net_deficit_pp,MBD11_ARATH,14.27027027027027
+All,net_deficit_pp,MYO3_YEAST,-1.9973368841544608
+All,net_deficit_pp,NKX31_HUMAN,-4.051012753188297
+All,net_deficit_pp,NUSA_ECOLI,8.448753462603879
+All,net_deficit_pp,NUSG_MYCTU,-11.0803324099723
+All,net_deficit_pp,OBSCN_HUMAN,2.119071644803229
+All,net_deficit_pp,ODP2_GEOSE,-5.764966740576496
+All,net_deficit_pp,PABP_YEAST,8.317294473467143
+All,net_deficit_pp,PHOT_CHLRE,4.545454545454546
+All,net_deficit_pp,PIN1_HUMAN,-7.758620689655173
+All,net_deficit_pp,PITX2_HUMAN,-27.177700348432055
+All,net_deficit_pp,POLG_PESV,2.8543783260764393
+All,net_deficit_pp,PR40A_HUMAN,-2.1151586368977675
+All,net_deficit_pp,PSAE_PICP2,-8.88888888888889
+All,net_deficit_pp,Q6WV12_9MAXI,-0.15270089711777057
+All,net_deficit_pp,Q8WTC7_9CNID,2.4302347070781742
+All,net_deficit_pp,RAD_ANTMA,-3.0303030303030303
+All,net_deficit_pp,RASK_HUMAN,9.187274905716738
+All,net_deficit_pp,RBP1_HUMAN,-26.89075630252101
+All,net_deficit_pp,RCD1_ARATH,-17.120622568093385
+All,net_deficit_pp,RCRO_LAMBD,-14.12742382271468
+All,net_deficit_pp,RD23A_HUMAN,-9.95475113122172
+All,net_deficit_pp,RFAH_ECOLI,-35.85434173669468
+All,net_deficit_pp,RL20_AQUAE,-1.1764705882352942
+All,net_deficit_pp,RPC1_BP434,-11.469534050179211
+All,net_deficit_pp,SAV1_MOUSE,-27.208480565371026
+All,net_deficit_pp,SDA_BACSU,6.663223140495868
+All,net_deficit_pp,SPA_STAAU,-1.4953271028037383
+All,net_deficit_pp,SPG1_STRSG,5.329743225163598
+All,net_deficit_pp,SPG2_STRSG,-5.32994923857868
+All,net_deficit_pp,SPTN1_CHICK,14.65183752417795
+All,net_deficit_pp,SR43C_ARATH,-18.876080691642652
+All,net_deficit_pp,SRBS1_HUMAN,-2.388059701492537
+All,net_deficit_pp,TCRG1_MOUSE,-6.2645011600928076
+All,net_deficit_pp,THO1_YEAST,-6.521739130434782
+All,net_deficit_pp,TNKS2_HUMAN,-32.96398891966759
+All,net_deficit_pp,UBE4B_HUMAN,-2.6582278481012658
+All,net_deficit_pp,UBR5_HUMAN,14.763231197771587
+All,net_deficit_pp,VILI_CHICK,-2.0689655172413794
+All,net_deficit_pp,YAIA_ECOLI,-0.4357298474945534
+All,net_deficit_pp,YAP1_HUMAN,-3.0337985926865843
+All,net_deficit_pp,YNZC_BACSU,0.7037747920665387
+All,conditional_gap_pp,A4_HUMAN,15.333775336609524
+All,conditional_gap_pp,AMFR_HUMAN,-28.288070477578326
+All,conditional_gap_pp,BBC1_YEAST,33.24343222455299
+All,conditional_gap_pp,BCHB_CHLTE,33.07763619508116
+All,conditional_gap_pp,CAPSD_AAV2S,20.200514580183597
+All,conditional_gap_pp,CATR_CHLRE,2.160243407707911
+All,conditional_gap_pp,CBPA2_HUMAN,-0.7451564828614009
+All,conditional_gap_pp,CBX4_HUMAN,13.7051900967448
+All,conditional_gap_pp,CSN4_MOUSE,54.52088312279504
+All,conditional_gap_pp,CUE1_YEAST,6.136705399863295
+All,conditional_gap_pp,D7PM05_CLYGR,2.5394229959179295
+All,conditional_gap_pp,DLG4_HUMAN,9.742989492366952
+All,conditional_gap_pp,DNJA1_HUMAN,72.10320459604908
+All,conditional_gap_pp,DOCK1_MOUSE,-2.970349768482408
+All,conditional_gap_pp,EPHB2_HUMAN,40.69699852039738
+All,conditional_gap_pp,FECA_ECOLI,-6.348904443091905
+All,conditional_gap_pp,GFP_AEQVI,1.6733297177320436
+All,conditional_gap_pp,GRB2_HUMAN,23.31191955987773
+All,conditional_gap_pp,HECD1_HUMAN,41.47009838910583
+All,conditional_gap_pp,HIS7_YEAST,-63.050785531603935
+All,conditional_gap_pp,ISDH_STAAW,7.767004915571666
+All,conditional_gap_pp,MAFG_MOUSE,73.04828047862102
+All,conditional_gap_pp,MBD11_ARATH,51.78722645629986
+All,conditional_gap_pp,MYO3_YEAST,7.982532924839853
+All,conditional_gap_pp,NKX31_HUMAN,34.321274477265185
+All,conditional_gap_pp,NUSA_ECOLI,40.62133449512383
+All,conditional_gap_pp,NUSG_MYCTU,-11.1731843575419
+All,conditional_gap_pp,OBSCN_HUMAN,46.23267199908912
+All,conditional_gap_pp,ODP2_GEOSE,-21.74925446300911
+All,conditional_gap_pp,PABP_YEAST,9.785891339155791
+All,conditional_gap_pp,PIN1_HUMAN,-8.035714285714286
+All,conditional_gap_pp,PITX2_HUMAN,-29.068322981366464
+All,conditional_gap_pp,POLG_PESV,32.53714191906755
+All,conditional_gap_pp,PR40A_HUMAN,65.25842696629213
+All,conditional_gap_pp,PSAE_PICP2,-8.96358543417367
+All,conditional_gap_pp,Q6WV12_9MAXI,15.208757651476699
+All,conditional_gap_pp,Q8WTC7_9CNID,0.1677696556168666
+All,conditional_gap_pp,RASK_HUMAN,13.812126604612645
+All,conditional_gap_pp,RBP1_HUMAN,-19.376899696048632
+All,conditional_gap_pp,RCD1_ARATH,15.616797900262466
+All,conditional_gap_pp,RCRO_LAMBD,-11.60575858250277
+All,conditional_gap_pp,RD23A_HUMAN,-1.5438596491228056
+All,conditional_gap_pp,RFAH_ECOLI,-36.887608069164266
+All,conditional_gap_pp,RL20_AQUAE,64.27145708582835
+All,conditional_gap_pp,SAV1_MOUSE,15.323383084577113
+All,conditional_gap_pp,SDA_BACSU,87.95592048401036
+All,conditional_gap_pp,SPA_STAAU,13.746682883679789
+All,conditional_gap_pp,SPG1_STRSG,0.4667320474199779
+All,conditional_gap_pp,SPG2_STRSG,94.40203562340967
+All,conditional_gap_pp,SPTN1_CHICK,28.463720269092963
+All,conditional_gap_pp,SR43C_ARATH,-11.12551027020022
+All,conditional_gap_pp,SRBS1_HUMAN,47.2972972972973
+All,conditional_gap_pp,TCRG1_MOUSE,-6.945424605975065
+All,conditional_gap_pp,THO1_YEAST,9.909909909909908
+All,conditional_gap_pp,UBE4B_HUMAN,29.207940123657668
+All,conditional_gap_pp,UBR5_HUMAN,60.36761668731929
+All,conditional_gap_pp,VILI_CHICK,31.01851851851852
+All,conditional_gap_pp,YAIA_ECOLI,21.76965573686634
+All,conditional_gap_pp,YAP1_HUMAN,-4.450654258836992
+All,conditional_gap_pp,YNZC_BACSU,58.10341732000719
+Exclude GFP,net_deficit_pp,A4_HUMAN,12.536567962896896
+Exclude GFP,net_deficit_pp,AMFR_HUMAN,-33.90394674274845
+Exclude GFP,net_deficit_pp,BBC1_YEAST,15.178571428571429
+Exclude GFP,net_deficit_pp,BCHB_CHLTE,11.669128508124077
+Exclude GFP,net_deficit_pp,CAPSD_AAV2S,11.584971845287548
+Exclude GFP,net_deficit_pp,CATR_CHLRE,-1.9891500904159132
+Exclude GFP,net_deficit_pp,CBPA2_HUMAN,-0.7032348804500703
+Exclude GFP,net_deficit_pp,CBX4_HUMAN,-7.318894697535474
+Exclude GFP,net_deficit_pp,CSN4_MOUSE,1.8022657054582905
+Exclude GFP,net_deficit_pp,CUE1_YEAST,-6.913996627318719
+Exclude GFP,net_deficit_pp,D7PM05_CLYGR,3.456971734790375
+Exclude GFP,net_deficit_pp,DLG4_HUMAN,4.770459081836328
+Exclude GFP,net_deficit_pp,DNJA1_HUMAN,25.145631067961165
+Exclude GFP,net_deficit_pp,DOCK1_MOUSE,-12.264723740133576
+Exclude GFP,net_deficit_pp,EPHB2_HUMAN,0.5547850208044383
+Exclude GFP,net_deficit_pp,F7YBW8_MESOW,11.022044088176353
+Exclude GFP,net_deficit_pp,FECA_ECOLI,-11.603053435114504
+Exclude GFP,net_deficit_pp,GCN4_YEAST,-75.0
+Exclude GFP,net_deficit_pp,GRB2_HUMAN,9.860264677032916
+Exclude GFP,net_deficit_pp,HECD1_HUMAN,-2.28544776119403
+Exclude GFP,net_deficit_pp,HIS7_YEAST,0.08045052292839903
+Exclude GFP,net_deficit_pp,ISDH_STAAW,-7.530120481927711
+Exclude GFP,net_deficit_pp,MAFG_MOUSE,3.598200899550225
+Exclude GFP,net_deficit_pp,MBD11_ARATH,14.27027027027027
+Exclude GFP,net_deficit_pp,MYO3_YEAST,-1.9973368841544608
+Exclude GFP,net_deficit_pp,NKX31_HUMAN,-4.051012753188297
+Exclude GFP,net_deficit_pp,NUSA_ECOLI,8.448753462603879
+Exclude GFP,net_deficit_pp,NUSG_MYCTU,-11.0803324099723
+Exclude GFP,net_deficit_pp,OBSCN_HUMAN,2.119071644803229
+Exclude GFP,net_deficit_pp,ODP2_GEOSE,-5.764966740576496
+Exclude GFP,net_deficit_pp,PABP_YEAST,8.317294473467143
+Exclude GFP,net_deficit_pp,PHOT_CHLRE,4.545454545454546
+Exclude GFP,net_deficit_pp,PIN1_HUMAN,-7.758620689655173
+Exclude GFP,net_deficit_pp,PITX2_HUMAN,-27.177700348432055
+Exclude GFP,net_deficit_pp,POLG_PESV,2.8543783260764393
+Exclude GFP,net_deficit_pp,PR40A_HUMAN,-2.1151586368977675
+Exclude GFP,net_deficit_pp,PSAE_PICP2,-8.88888888888889
+Exclude GFP,net_deficit_pp,Q6WV12_9MAXI,-0.15270089711777057
+Exclude GFP,net_deficit_pp,Q8WTC7_9CNID,2.4302347070781742
+Exclude GFP,net_deficit_pp,RAD_ANTMA,-3.0303030303030303
+Exclude GFP,net_deficit_pp,RASK_HUMAN,9.187274905716738
+Exclude GFP,net_deficit_pp,RBP1_HUMAN,-26.89075630252101
+Exclude GFP,net_deficit_pp,RCD1_ARATH,-17.120622568093385
+Exclude GFP,net_deficit_pp,RCRO_LAMBD,-14.12742382271468
+Exclude GFP,net_deficit_pp,RD23A_HUMAN,-9.95475113122172
+Exclude GFP,net_deficit_pp,RFAH_ECOLI,-35.85434173669468
+Exclude GFP,net_deficit_pp,RL20_AQUAE,-1.1764705882352942
+Exclude GFP,net_deficit_pp,RPC1_BP434,-11.469534050179211
+Exclude GFP,net_deficit_pp,SAV1_MOUSE,-27.208480565371026
+Exclude GFP,net_deficit_pp,SDA_BACSU,6.663223140495868
+Exclude GFP,net_deficit_pp,SPA_STAAU,-1.4953271028037383
+Exclude GFP,net_deficit_pp,SPG1_STRSG,5.329743225163598
+Exclude GFP,net_deficit_pp,SPG2_STRSG,-5.32994923857868
+Exclude GFP,net_deficit_pp,SPTN1_CHICK,14.65183752417795
+Exclude GFP,net_deficit_pp,SR43C_ARATH,-18.876080691642652
+Exclude GFP,net_deficit_pp,SRBS1_HUMAN,-2.388059701492537
+Exclude GFP,net_deficit_pp,TCRG1_MOUSE,-6.2645011600928076
+Exclude GFP,net_deficit_pp,THO1_YEAST,-6.521739130434782
+Exclude GFP,net_deficit_pp,TNKS2_HUMAN,-32.96398891966759
+Exclude GFP,net_deficit_pp,UBE4B_HUMAN,-2.6582278481012658
+Exclude GFP,net_deficit_pp,UBR5_HUMAN,14.763231197771587
+Exclude GFP,net_deficit_pp,VILI_CHICK,-2.0689655172413794
+Exclude GFP,net_deficit_pp,YAIA_ECOLI,-0.4357298474945534
+Exclude GFP,net_deficit_pp,YAP1_HUMAN,-3.0337985926865843
+Exclude GFP,net_deficit_pp,YNZC_BACSU,0.7037747920665387
+Exclude GFP,conditional_gap_pp,A4_HUMAN,15.333775336609524
+Exclude GFP,conditional_gap_pp,AMFR_HUMAN,-28.288070477578326
+Exclude GFP,conditional_gap_pp,BBC1_YEAST,33.24343222455299
+Exclude GFP,conditional_gap_pp,BCHB_CHLTE,33.07763619508116
+Exclude GFP,conditional_gap_pp,CAPSD_AAV2S,20.200514580183597
+Exclude GFP,conditional_gap_pp,CATR_CHLRE,2.160243407707911
+Exclude GFP,conditional_gap_pp,CBPA2_HUMAN,-0.7451564828614009
+Exclude GFP,conditional_gap_pp,CBX4_HUMAN,13.7051900967448
+Exclude GFP,conditional_gap_pp,CSN4_MOUSE,54.52088312279504
+Exclude GFP,conditional_gap_pp,CUE1_YEAST,6.136705399863295
+Exclude GFP,conditional_gap_pp,D7PM05_CLYGR,2.5394229959179295
+Exclude GFP,conditional_gap_pp,DLG4_HUMAN,9.742989492366952
+Exclude GFP,conditional_gap_pp,DNJA1_HUMAN,72.10320459604908
+Exclude GFP,conditional_gap_pp,DOCK1_MOUSE,-2.970349768482408
+Exclude GFP,conditional_gap_pp,EPHB2_HUMAN,40.69699852039738
+Exclude GFP,conditional_gap_pp,FECA_ECOLI,-6.348904443091905
+Exclude GFP,conditional_gap_pp,GRB2_HUMAN,23.31191955987773
+Exclude GFP,conditional_gap_pp,HECD1_HUMAN,41.47009838910583
+Exclude GFP,conditional_gap_pp,HIS7_YEAST,-63.050785531603935
+Exclude GFP,conditional_gap_pp,ISDH_STAAW,7.767004915571666
+Exclude GFP,conditional_gap_pp,MAFG_MOUSE,73.04828047862102
+Exclude GFP,conditional_gap_pp,MBD11_ARATH,51.78722645629986
+Exclude GFP,conditional_gap_pp,MYO3_YEAST,7.982532924839853
+Exclude GFP,conditional_gap_pp,NKX31_HUMAN,34.321274477265185
+Exclude GFP,conditional_gap_pp,NUSA_ECOLI,40.62133449512383
+Exclude GFP,conditional_gap_pp,NUSG_MYCTU,-11.1731843575419
+Exclude GFP,conditional_gap_pp,OBSCN_HUMAN,46.23267199908912
+Exclude GFP,conditional_gap_pp,ODP2_GEOSE,-21.74925446300911
+Exclude GFP,conditional_gap_pp,PABP_YEAST,9.785891339155791
+Exclude GFP,conditional_gap_pp,PIN1_HUMAN,-8.035714285714286
+Exclude GFP,conditional_gap_pp,PITX2_HUMAN,-29.068322981366464
+Exclude GFP,conditional_gap_pp,POLG_PESV,32.53714191906755
+Exclude GFP,conditional_gap_pp,PR40A_HUMAN,65.25842696629213
+Exclude GFP,conditional_gap_pp,PSAE_PICP2,-8.96358543417367
+Exclude GFP,conditional_gap_pp,Q6WV12_9MAXI,15.208757651476699
+Exclude GFP,conditional_gap_pp,Q8WTC7_9CNID,0.1677696556168666
+Exclude GFP,conditional_gap_pp,RASK_HUMAN,13.812126604612645
+Exclude GFP,conditional_gap_pp,RBP1_HUMAN,-19.376899696048632
+Exclude GFP,conditional_gap_pp,RCD1_ARATH,15.616797900262466
+Exclude GFP,conditional_gap_pp,RCRO_LAMBD,-11.60575858250277
+Exclude GFP,conditional_gap_pp,RD23A_HUMAN,-1.5438596491228056
+Exclude GFP,conditional_gap_pp,RFAH_ECOLI,-36.887608069164266
+Exclude GFP,conditional_gap_pp,RL20_AQUAE,64.27145708582835
+Exclude GFP,conditional_gap_pp,SAV1_MOUSE,15.323383084577113
+Exclude GFP,conditional_gap_pp,SDA_BACSU,87.95592048401036
+Exclude GFP,conditional_gap_pp,SPA_STAAU,13.746682883679789
+Exclude GFP,conditional_gap_pp,SPG1_STRSG,0.4667320474199779
+Exclude GFP,conditional_gap_pp,SPG2_STRSG,94.40203562340967
+Exclude GFP,conditional_gap_pp,SPTN1_CHICK,28.463720269092963
+Exclude GFP,conditional_gap_pp,SR43C_ARATH,-11.12551027020022
+Exclude GFP,conditional_gap_pp,SRBS1_HUMAN,47.2972972972973
+Exclude GFP,conditional_gap_pp,TCRG1_MOUSE,-6.945424605975065
+Exclude GFP,conditional_gap_pp,THO1_YEAST,9.909909909909908
+Exclude GFP,conditional_gap_pp,UBE4B_HUMAN,29.207940123657668
+Exclude GFP,conditional_gap_pp,UBR5_HUMAN,60.36761668731929
+Exclude GFP,conditional_gap_pp,VILI_CHICK,31.01851851851852
+Exclude GFP,conditional_gap_pp,YAIA_ECOLI,21.76965573686634
+Exclude GFP,conditional_gap_pp,YAP1_HUMAN,-4.450654258836992
+Exclude GFP,conditional_gap_pp,YNZC_BACSU,58.10341732000719
+Exclude two largest,net_deficit_pp,A4_HUMAN,12.536567962896896
+Exclude two largest,net_deficit_pp,AMFR_HUMAN,-33.90394674274845
+Exclude two largest,net_deficit_pp,BBC1_YEAST,15.178571428571429
+Exclude two largest,net_deficit_pp,BCHB_CHLTE,11.669128508124077
+Exclude two largest,net_deficit_pp,CAPSD_AAV2S,11.584971845287548
+Exclude two largest,net_deficit_pp,CATR_CHLRE,-1.9891500904159132
+Exclude two largest,net_deficit_pp,CBPA2_HUMAN,-0.7032348804500703
+Exclude two largest,net_deficit_pp,CBX4_HUMAN,-7.318894697535474
+Exclude two largest,net_deficit_pp,CSN4_MOUSE,1.8022657054582905
+Exclude two largest,net_deficit_pp,CUE1_YEAST,-6.913996627318719
+Exclude two largest,net_deficit_pp,D7PM05_CLYGR,3.456971734790375
+Exclude two largest,net_deficit_pp,DLG4_HUMAN,4.770459081836328
+Exclude two largest,net_deficit_pp,DNJA1_HUMAN,25.145631067961165
+Exclude two largest,net_deficit_pp,DOCK1_MOUSE,-12.264723740133576
+Exclude two largest,net_deficit_pp,EPHB2_HUMAN,0.5547850208044383
+Exclude two largest,net_deficit_pp,F7YBW8_MESOW,11.022044088176353
+Exclude two largest,net_deficit_pp,FECA_ECOLI,-11.603053435114504
+Exclude two largest,net_deficit_pp,GCN4_YEAST,-75.0
+Exclude two largest,net_deficit_pp,GFP_AEQVI,1.8320227538899114
+Exclude two largest,net_deficit_pp,GRB2_HUMAN,9.860264677032916
+Exclude two largest,net_deficit_pp,HECD1_HUMAN,-2.28544776119403
+Exclude two largest,net_deficit_pp,ISDH_STAAW,-7.530120481927711
+Exclude two largest,net_deficit_pp,MAFG_MOUSE,3.598200899550225
+Exclude two largest,net_deficit_pp,MBD11_ARATH,14.27027027027027
+Exclude two largest,net_deficit_pp,MYO3_YEAST,-1.9973368841544608
+Exclude two largest,net_deficit_pp,NKX31_HUMAN,-4.051012753188297
+Exclude two largest,net_deficit_pp,NUSA_ECOLI,8.448753462603879
+Exclude two largest,net_deficit_pp,NUSG_MYCTU,-11.0803324099723
+Exclude two largest,net_deficit_pp,OBSCN_HUMAN,2.119071644803229
+Exclude two largest,net_deficit_pp,ODP2_GEOSE,-5.764966740576496
+Exclude two largest,net_deficit_pp,PABP_YEAST,8.317294473467143
+Exclude two largest,net_deficit_pp,PHOT_CHLRE,4.545454545454546
+Exclude two largest,net_deficit_pp,PIN1_HUMAN,-7.758620689655173
+Exclude two largest,net_deficit_pp,PITX2_HUMAN,-27.177700348432055
+Exclude two largest,net_deficit_pp,POLG_PESV,2.8543783260764393
+Exclude two largest,net_deficit_pp,PR40A_HUMAN,-2.1151586368977675
+Exclude two largest,net_deficit_pp,PSAE_PICP2,-8.88888888888889
+Exclude two largest,net_deficit_pp,Q6WV12_9MAXI,-0.15270089711777057
+Exclude two largest,net_deficit_pp,Q8WTC7_9CNID,2.4302347070781742
+Exclude two largest,net_deficit_pp,RAD_ANTMA,-3.0303030303030303
+Exclude two largest,net_deficit_pp,RASK_HUMAN,9.187274905716738
+Exclude two largest,net_deficit_pp,RBP1_HUMAN,-26.89075630252101
+Exclude two largest,net_deficit_pp,RCD1_ARATH,-17.120622568093385
+Exclude two largest,net_deficit_pp,RCRO_LAMBD,-14.12742382271468
+Exclude two largest,net_deficit_pp,RD23A_HUMAN,-9.95475113122172
+Exclude two largest,net_deficit_pp,RFAH_ECOLI,-35.85434173669468
+Exclude two largest,net_deficit_pp,RL20_AQUAE,-1.1764705882352942
+Exclude two largest,net_deficit_pp,RPC1_BP434,-11.469534050179211
+Exclude two largest,net_deficit_pp,SAV1_MOUSE,-27.208480565371026
+Exclude two largest,net_deficit_pp,SDA_BACSU,6.663223140495868
+Exclude two largest,net_deficit_pp,SPA_STAAU,-1.4953271028037383
+Exclude two largest,net_deficit_pp,SPG2_STRSG,-5.32994923857868
+Exclude two largest,net_deficit_pp,SPTN1_CHICK,14.65183752417795
+Exclude two largest,net_deficit_pp,SR43C_ARATH,-18.876080691642652
+Exclude two largest,net_deficit_pp,SRBS1_HUMAN,-2.388059701492537
+Exclude two largest,net_deficit_pp,TCRG1_MOUSE,-6.2645011600928076
+Exclude two largest,net_deficit_pp,THO1_YEAST,-6.521739130434782
+Exclude two largest,net_deficit_pp,TNKS2_HUMAN,-32.96398891966759
+Exclude two largest,net_deficit_pp,UBE4B_HUMAN,-2.6582278481012658
+Exclude two largest,net_deficit_pp,UBR5_HUMAN,14.763231197771587
+Exclude two largest,net_deficit_pp,VILI_CHICK,-2.0689655172413794
+Exclude two largest,net_deficit_pp,YAIA_ECOLI,-0.4357298474945534
+Exclude two largest,net_deficit_pp,YAP1_HUMAN,-3.0337985926865843
+Exclude two largest,net_deficit_pp,YNZC_BACSU,0.7037747920665387
+Exclude two largest,conditional_gap_pp,A4_HUMAN,15.333775336609524
+Exclude two largest,conditional_gap_pp,AMFR_HUMAN,-28.288070477578326
+Exclude two largest,conditional_gap_pp,BBC1_YEAST,33.24343222455299
+Exclude two largest,conditional_gap_pp,BCHB_CHLTE,33.07763619508116
+Exclude two largest,conditional_gap_pp,CAPSD_AAV2S,20.200514580183597
+Exclude two largest,conditional_gap_pp,CATR_CHLRE,2.160243407707911
+Exclude two largest,conditional_gap_pp,CBPA2_HUMAN,-0.7451564828614009
+Exclude two largest,conditional_gap_pp,CBX4_HUMAN,13.7051900967448
+Exclude two largest,conditional_gap_pp,CSN4_MOUSE,54.52088312279504
+Exclude two largest,conditional_gap_pp,CUE1_YEAST,6.136705399863295
+Exclude two largest,conditional_gap_pp,D7PM05_CLYGR,2.5394229959179295
+Exclude two largest,conditional_gap_pp,DLG4_HUMAN,9.742989492366952
+Exclude two largest,conditional_gap_pp,DNJA1_HUMAN,72.10320459604908
+Exclude two largest,conditional_gap_pp,DOCK1_MOUSE,-2.970349768482408
+Exclude two largest,conditional_gap_pp,EPHB2_HUMAN,40.69699852039738
+Exclude two largest,conditional_gap_pp,FECA_ECOLI,-6.348904443091905
+Exclude two largest,conditional_gap_pp,GFP_AEQVI,1.6733297177320436
+Exclude two largest,conditional_gap_pp,GRB2_HUMAN,23.31191955987773
+Exclude two largest,conditional_gap_pp,HECD1_HUMAN,41.47009838910583
+Exclude two largest,conditional_gap_pp,ISDH_STAAW,7.767004915571666
+Exclude two largest,conditional_gap_pp,MAFG_MOUSE,73.04828047862102
+Exclude two largest,conditional_gap_pp,MBD11_ARATH,51.78722645629986
+Exclude two largest,conditional_gap_pp,MYO3_YEAST,7.982532924839853
+Exclude two largest,conditional_gap_pp,NKX31_HUMAN,34.321274477265185
+Exclude two largest,conditional_gap_pp,NUSA_ECOLI,40.62133449512383
+Exclude two largest,conditional_gap_pp,NUSG_MYCTU,-11.1731843575419
+Exclude two largest,conditional_gap_pp,OBSCN_HUMAN,46.23267199908912
+Exclude two largest,conditional_gap_pp,ODP2_GEOSE,-21.74925446300911
+Exclude two largest,conditional_gap_pp,PABP_YEAST,9.785891339155791
+Exclude two largest,conditional_gap_pp,PIN1_HUMAN,-8.035714285714286
+Exclude two largest,conditional_gap_pp,PITX2_HUMAN,-29.068322981366464
+Exclude two largest,conditional_gap_pp,POLG_PESV,32.53714191906755
+Exclude two largest,conditional_gap_pp,PR40A_HUMAN,65.25842696629213
+Exclude two largest,conditional_gap_pp,PSAE_PICP2,-8.96358543417367
+Exclude two largest,conditional_gap_pp,Q6WV12_9MAXI,15.208757651476699
+Exclude two largest,conditional_gap_pp,Q8WTC7_9CNID,0.1677696556168666
+Exclude two largest,conditional_gap_pp,RASK_HUMAN,13.812126604612645
+Exclude two largest,conditional_gap_pp,RBP1_HUMAN,-19.376899696048632
+Exclude two largest,conditional_gap_pp,RCD1_ARATH,15.616797900262466
+Exclude two largest,conditional_gap_pp,RCRO_LAMBD,-11.60575858250277
+Exclude two largest,conditional_gap_pp,RD23A_HUMAN,-1.5438596491228056
+Exclude two largest,conditional_gap_pp,RFAH_ECOLI,-36.887608069164266
+Exclude two largest,conditional_gap_pp,RL20_AQUAE,64.27145708582835
+Exclude two largest,conditional_gap_pp,SAV1_MOUSE,15.323383084577113
+Exclude two largest,conditional_gap_pp,SDA_BACSU,87.95592048401036
+Exclude two largest,conditional_gap_pp,SPA_STAAU,13.746682883679789
+Exclude two largest,conditional_gap_pp,SPG2_STRSG,94.40203562340967
+Exclude two largest,conditional_gap_pp,SPTN1_CHICK,28.463720269092963
+Exclude two largest,conditional_gap_pp,SR43C_ARATH,-11.12551027020022
+Exclude two largest,conditional_gap_pp,SRBS1_HUMAN,47.2972972972973
+Exclude two largest,conditional_gap_pp,TCRG1_MOUSE,-6.945424605975065
+Exclude two largest,conditional_gap_pp,THO1_YEAST,9.909909909909908
+Exclude two largest,conditional_gap_pp,UBE4B_HUMAN,29.207940123657668
+Exclude two largest,conditional_gap_pp,UBR5_HUMAN,60.36761668731929
+Exclude two largest,conditional_gap_pp,VILI_CHICK,31.01851851851852
+Exclude two largest,conditional_gap_pp,YAIA_ECOLI,21.76965573686634
+Exclude two largest,conditional_gap_pp,YAP1_HUMAN,-4.450654258836992
+Exclude two largest,conditional_gap_pp,YNZC_BACSU,58.10341732000719
+Exclude GFP and two largest,net_deficit_pp,A4_HUMAN,12.536567962896896
+Exclude GFP and two largest,net_deficit_pp,AMFR_HUMAN,-33.90394674274845
+Exclude GFP and two largest,net_deficit_pp,BBC1_YEAST,15.178571428571429
+Exclude GFP and two largest,net_deficit_pp,BCHB_CHLTE,11.669128508124077
+Exclude GFP and two largest,net_deficit_pp,CAPSD_AAV2S,11.584971845287548
+Exclude GFP and two largest,net_deficit_pp,CATR_CHLRE,-1.9891500904159132
+Exclude GFP and two largest,net_deficit_pp,CBPA2_HUMAN,-0.7032348804500703
+Exclude GFP and two largest,net_deficit_pp,CBX4_HUMAN,-7.318894697535474
+Exclude GFP and two largest,net_deficit_pp,CSN4_MOUSE,1.8022657054582905
+Exclude GFP and two largest,net_deficit_pp,CUE1_YEAST,-6.913996627318719
+Exclude GFP and two largest,net_deficit_pp,D7PM05_CLYGR,3.456971734790375
+Exclude GFP and two largest,net_deficit_pp,DLG4_HUMAN,4.770459081836328
+Exclude GFP and two largest,net_deficit_pp,DNJA1_HUMAN,25.145631067961165
+Exclude GFP and two largest,net_deficit_pp,DOCK1_MOUSE,-12.264723740133576
+Exclude GFP and two largest,net_deficit_pp,EPHB2_HUMAN,0.5547850208044383
+Exclude GFP and two largest,net_deficit_pp,F7YBW8_MESOW,11.022044088176353
+Exclude GFP and two largest,net_deficit_pp,FECA_ECOLI,-11.603053435114504
+Exclude GFP and two largest,net_deficit_pp,GCN4_YEAST,-75.0
+Exclude GFP and two largest,net_deficit_pp,GRB2_HUMAN,9.860264677032916
+Exclude GFP and two largest,net_deficit_pp,HECD1_HUMAN,-2.28544776119403
+Exclude GFP and two largest,net_deficit_pp,ISDH_STAAW,-7.530120481927711
+Exclude GFP and two largest,net_deficit_pp,MAFG_MOUSE,3.598200899550225
+Exclude GFP and two largest,net_deficit_pp,MBD11_ARATH,14.27027027027027
+Exclude GFP and two largest,net_deficit_pp,MYO3_YEAST,-1.9973368841544608
+Exclude GFP and two largest,net_deficit_pp,NKX31_HUMAN,-4.051012753188297
+Exclude GFP and two largest,net_deficit_pp,NUSA_ECOLI,8.448753462603879
+Exclude GFP and two largest,net_deficit_pp,NUSG_MYCTU,-11.0803324099723
+Exclude GFP and two largest,net_deficit_pp,OBSCN_HUMAN,2.119071644803229
+Exclude GFP and two largest,net_deficit_pp,ODP2_GEOSE,-5.764966740576496
+Exclude GFP and two largest,net_deficit_pp,PABP_YEAST,8.317294473467143
+Exclude GFP and two largest,net_deficit_pp,PHOT_CHLRE,4.545454545454546
+Exclude GFP and two largest,net_deficit_pp,PIN1_HUMAN,-7.758620689655173
+Exclude GFP and two largest,net_deficit_pp,PITX2_HUMAN,-27.177700348432055
+Exclude GFP and two largest,net_deficit_pp,POLG_PESV,2.8543783260764393
+Exclude GFP and two largest,net_deficit_pp,PR40A_HUMAN,-2.1151586368977675
+Exclude GFP and two largest,net_deficit_pp,PSAE_PICP2,-8.88888888888889
+Exclude GFP and two largest,net_deficit_pp,Q6WV12_9MAXI,-0.15270089711777057
+Exclude GFP and two largest,net_deficit_pp,Q8WTC7_9CNID,2.4302347070781742
+Exclude GFP and two largest,net_deficit_pp,RAD_ANTMA,-3.0303030303030303
+Exclude GFP and two largest,net_deficit_pp,RASK_HUMAN,9.187274905716738
+Exclude GFP and two largest,net_deficit_pp,RBP1_HUMAN,-26.89075630252101
+Exclude GFP and two largest,net_deficit_pp,RCD1_ARATH,-17.120622568093385
+Exclude GFP and two largest,net_deficit_pp,RCRO_LAMBD,-14.12742382271468
+Exclude GFP and two largest,net_deficit_pp,RD23A_HUMAN,-9.95475113122172
+Exclude GFP and two largest,net_deficit_pp,RFAH_ECOLI,-35.85434173669468
+Exclude GFP and two largest,net_deficit_pp,RL20_AQUAE,-1.1764705882352942
+Exclude GFP and two largest,net_deficit_pp,RPC1_BP434,-11.469534050179211
+Exclude GFP and two largest,net_deficit_pp,SAV1_MOUSE,-27.208480565371026
+Exclude GFP and two largest,net_deficit_pp,SDA_BACSU,6.663223140495868
+Exclude GFP and two largest,net_deficit_pp,SPA_STAAU,-1.4953271028037383
+Exclude GFP and two largest,net_deficit_pp,SPG2_STRSG,-5.32994923857868
+Exclude GFP and two largest,net_deficit_pp,SPTN1_CHICK,14.65183752417795
+Exclude GFP and two largest,net_deficit_pp,SR43C_ARATH,-18.876080691642652
+Exclude GFP and two largest,net_deficit_pp,SRBS1_HUMAN,-2.388059701492537
+Exclude GFP and two largest,net_deficit_pp,TCRG1_MOUSE,-6.2645011600928076
+Exclude GFP and two largest,net_deficit_pp,THO1_YEAST,-6.521739130434782
+Exclude GFP and two largest,net_deficit_pp,TNKS2_HUMAN,-32.96398891966759
+Exclude GFP and two largest,net_deficit_pp,UBE4B_HUMAN,-2.6582278481012658
+Exclude GFP and two largest,net_deficit_pp,UBR5_HUMAN,14.763231197771587
+Exclude GFP and two largest,net_deficit_pp,VILI_CHICK,-2.0689655172413794
+Exclude GFP and two largest,net_deficit_pp,YAIA_ECOLI,-0.4357298474945534
+Exclude GFP and two largest,net_deficit_pp,YAP1_HUMAN,-3.0337985926865843
+Exclude GFP and two largest,net_deficit_pp,YNZC_BACSU,0.7037747920665387
+Exclude GFP and two largest,conditional_gap_pp,A4_HUMAN,15.333775336609524
+Exclude GFP and two largest,conditional_gap_pp,AMFR_HUMAN,-28.288070477578326
+Exclude GFP and two largest,conditional_gap_pp,BBC1_YEAST,33.24343222455299
+Exclude GFP and two largest,conditional_gap_pp,BCHB_CHLTE,33.07763619508116
+Exclude GFP and two largest,conditional_gap_pp,CAPSD_AAV2S,20.200514580183597
+Exclude GFP and two largest,conditional_gap_pp,CATR_CHLRE,2.160243407707911
+Exclude GFP and two largest,conditional_gap_pp,CBPA2_HUMAN,-0.7451564828614009
+Exclude GFP and two largest,conditional_gap_pp,CBX4_HUMAN,13.7051900967448
+Exclude GFP and two largest,conditional_gap_pp,CSN4_MOUSE,54.52088312279504
+Exclude GFP and two largest,conditional_gap_pp,CUE1_YEAST,6.136705399863295
+Exclude GFP and two largest,conditional_gap_pp,D7PM05_CLYGR,2.5394229959179295
+Exclude GFP and two largest,conditional_gap_pp,DLG4_HUMAN,9.742989492366952
+Exclude GFP and two largest,conditional_gap_pp,DNJA1_HUMAN,72.10320459604908
+Exclude GFP and two largest,conditional_gap_pp,DOCK1_MOUSE,-2.970349768482408
+Exclude GFP and two largest,conditional_gap_pp,EPHB2_HUMAN,40.69699852039738
+Exclude GFP and two largest,conditional_gap_pp,FECA_ECOLI,-6.348904443091905
+Exclude GFP and two largest,conditional_gap_pp,GRB2_HUMAN,23.31191955987773
+Exclude GFP and two largest,conditional_gap_pp,HECD1_HUMAN,41.47009838910583
+Exclude GFP and two largest,conditional_gap_pp,ISDH_STAAW,7.767004915571666
+Exclude GFP and two largest,conditional_gap_pp,MAFG_MOUSE,73.04828047862102
+Exclude GFP and two largest,conditional_gap_pp,MBD11_ARATH,51.78722645629986
+Exclude GFP and two largest,conditional_gap_pp,MYO3_YEAST,7.982532924839853
+Exclude GFP and two largest,conditional_gap_pp,NKX31_HUMAN,34.321274477265185
+Exclude GFP and two largest,conditional_gap_pp,NUSA_ECOLI,40.62133449512383
+Exclude GFP and two largest,conditional_gap_pp,NUSG_MYCTU,-11.1731843575419
+Exclude GFP and two largest,conditional_gap_pp,OBSCN_HUMAN,46.23267199908912
+Exclude GFP and two largest,conditional_gap_pp,ODP2_GEOSE,-21.74925446300911
+Exclude GFP and two largest,conditional_gap_pp,PABP_YEAST,9.785891339155791
+Exclude GFP and two largest,conditional_gap_pp,PIN1_HUMAN,-8.035714285714286
+Exclude GFP and two largest,conditional_gap_pp,PITX2_HUMAN,-29.068322981366464
+Exclude GFP and two largest,conditional_gap_pp,POLG_PESV,32.53714191906755
+Exclude GFP and two largest,conditional_gap_pp,PR40A_HUMAN,65.25842696629213
+Exclude GFP and two largest,conditional_gap_pp,PSAE_PICP2,-8.96358543417367
+Exclude GFP and two largest,conditional_gap_pp,Q6WV12_9MAXI,15.208757651476699
+Exclude GFP and two largest,conditional_gap_pp,Q8WTC7_9CNID,0.1677696556168666
+Exclude GFP and two largest,conditional_gap_pp,RASK_HUMAN,13.812126604612645
+Exclude GFP and two largest,conditional_gap_pp,RBP1_HUMAN,-19.376899696048632
+Exclude GFP and two largest,conditional_gap_pp,RCD1_ARATH,15.616797900262466
+Exclude GFP and two largest,conditional_gap_pp,RCRO_LAMBD,-11.60575858250277
+Exclude GFP and two largest,conditional_gap_pp,RD23A_HUMAN,-1.5438596491228056
+Exclude GFP and two largest,conditional_gap_pp,RFAH_ECOLI,-36.887608069164266
+Exclude GFP and two largest,conditional_gap_pp,RL20_AQUAE,64.27145708582835
+Exclude GFP and two largest,conditional_gap_pp,SAV1_MOUSE,15.323383084577113
+Exclude GFP and two largest,conditional_gap_pp,SDA_BACSU,87.95592048401036
+Exclude GFP and two largest,conditional_gap_pp,SPA_STAAU,13.746682883679789
+Exclude GFP and two largest,conditional_gap_pp,SPG2_STRSG,94.40203562340967
+Exclude GFP and two largest,conditional_gap_pp,SPTN1_CHICK,28.463720269092963
+Exclude GFP and two largest,conditional_gap_pp,SR43C_ARATH,-11.12551027020022
+Exclude GFP and two largest,conditional_gap_pp,SRBS1_HUMAN,47.2972972972973
+Exclude GFP and two largest,conditional_gap_pp,TCRG1_MOUSE,-6.945424605975065
+Exclude GFP and two largest,conditional_gap_pp,THO1_YEAST,9.909909909909908
+Exclude GFP and two largest,conditional_gap_pp,UBE4B_HUMAN,29.207940123657668
+Exclude GFP and two largest,conditional_gap_pp,UBR5_HUMAN,60.36761668731929
+Exclude GFP and two largest,conditional_gap_pp,VILI_CHICK,31.01851851851852
+Exclude GFP and two largest,conditional_gap_pp,YAIA_ECOLI,21.76965573686634
+Exclude GFP and two largest,conditional_gap_pp,YAP1_HUMAN,-4.450654258836992
+Exclude GFP and two largest,conditional_gap_pp,YNZC_BACSU,58.10341732000719

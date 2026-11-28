@@ -1,0 +1,33 @@
+metric,reference_value,recomputed_value,difference,status,source_file,notes
+eligible_assays,207.0,207.0,0.0,match,outputs/tables/dataset_inventory.csv,Substitution tiers A–C
+measured_variants_all_substitution_assays_millions,2.47,2.465767,-0.004233000000000153,match,outputs/tables/dataset_inventory.csv,"Exact count 2,465,767 across 217 assays"
+measured_variants_eligible_assays_millions,2.47,2.301718,-0.16828200000000004,discrepancy: reference covers full substitution inventory,outputs/tables/dataset_inventory.csv,"Exact eligible count 2,301,718. The 10 tier D assays account for the remaining 164,049 measurements."
+overall_n,179.0,179.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+overall_median_R,45.65,45.64787630109059,-0.0021236989094077785,match,outputs/tables/rarity_exponents_protein_level.csv,
+overall_q25_R,17.78,17.780545146405938,0.0005451464059369471,match,outputs/tables/rarity_exponents_protein_level.csv,
+overall_q75_R,149.66,149.6626392724752,0.002639272475192911,match,outputs/tables/rarity_exponents_protein_level.csv,
+overall_n_ge_77,79.0,79.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+overall_pct_ge_77,44.1,44.134078212290504,0.03407821229050256,match,outputs/tables/rarity_exponents_protein_level.csv,
+Activity_n,33.0,33.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Activity_median_R,103.9,103.9420695351408,0.04206953514079714,match,outputs/tables/rarity_exponents_protein_level.csv,
+Activity_n_ge_77,22.0,22.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Binding_n,10.0,10.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Binding_median_R,113.9,113.91961516002243,0.01961516002242547,match,outputs/tables/rarity_exponents_protein_level.csv,
+Binding_n_ge_77,7.0,7.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Stability_n,66.0,66.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Stability_median_R,17.3,17.25944196879042,-0.04055803120958146,match,outputs/tables/rarity_exponents_protein_level.csv,
+Stability_n_ge_77,2.0,2.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Expression_n,11.0,11.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Expression_median_R,58.7,58.65871345353534,-0.041286546464661456,match,outputs/tables/rarity_exponents_protein_level.csv,
+Expression_n_ge_77,5.0,5.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Fitness_n,59.0,59.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+Fitness_median_R,141.8,141.781688580763,-0.01831141923702262,match,outputs/tables/rarity_exponents_protein_level.csv,
+Fitness_n_ge_77,43.0,43.0,0.0,match,outputs/tables/rarity_exponents_protein_level.csv,
+TEM_n_assays,4.0,4.0,0.0,match,outputs/tables/beta_lactamase_comparison.csv,
+TEM_R_min,106.3,106.27265704202463,-0.027342957975363902,match,outputs/tables/beta_lactamase_comparison.csv,
+TEM_R_median,123.0,122.99028377855808,-0.00971622144191997,match,outputs/tables/beta_lactamase_comparison.csv,
+TEM_R_max,128.4,128.40624049296204,0.00624049296203566,match,outputs/tables/beta_lactamase_comparison.csv,
+TEM_projected_min,55.7,55.73740753952342,0.03740753952341436,match,outputs/tables/beta_lactamase_comparison.csv,
+TEM_projected_max,67.3,67.3459303284766,0.045930328476600835,match,outputs/tables/beta_lactamase_comparison.csv,
+Axe_reference,77.0,77.0,0.0,match,outputs/tables/beta_lactamase_comparison.csv,Historical comparison benchmark
+length_Spearman_rho,0.896,0.8958553179422463,-0.0001446820577537533,match,outputs/tables/rarity_exponents_protein_level.csv,

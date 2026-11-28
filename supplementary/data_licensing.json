@@ -1,0 +1,85 @@
+[
+  {
+    "path": "data/Supplementary_Data_01_Atlas_and_Positions.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_02_Position_Data.csv",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_03_Multisubstitution.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [
+      "S12_Multimutant_validation_GFP_",
+      "S13_Multisubstitution_examples",
+      "S14_Quantitative_epistasis_exam"
+    ],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_04_Regional_Scaling.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": [
+      "S16_ProteinGym_Assay_Provenance#target_seq"
+    ]
+  },
+  {
+    "path": "data/Supplementary_Data_05_Site_Tolerance.csv",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_06_Within_Assay_Rarity_Draws.csv",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_07_Comparative_and_Calibration.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_08_Coordinates_and_Phase.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_09_Directional_Departures.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_10_Repeat_Validation.xlsx",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  },
+  {
+    "path": "data/Supplementary_Data_11_Unified_Sequence_Candidates.csv",
+    "original_contributions": "CC0-1.0",
+    "scope": "Third-party terms continue to apply; see dataset-level manifest.",
+    "datasets_held": [],
+    "source_fields_held": []
+  }
+]

@@ -1,0 +1,146 @@
+fit_scope,scope,model,n_assays,n_proteins,n_identified,n_accelerating,n_stable_acceleration,n_observed_lower,n_observed_higher,n_beta_larger,n_beta_smaller,n_cv_wins,median_cv_excess_loss
+Drop highest depth,All,Position-factorised,6,6,5,4,4,4,2,5,0,0,0.12030236055163768
+Drop highest depth,All,Linear,6,6,5,4,4,4,2,5,0,1,0.030409720223810548
+Drop highest depth,All,Pairwise,6,6,5,4,4,4,2,5,0,0,0.011602926004618343
+Drop highest depth,All,Linear + pairwise,6,6,5,4,4,4,2,5,0,2,0.005342893909003381
+Drop highest depth,All,Power,6,6,5,4,4,4,2,5,0,3,0.0054778784671291585
+Drop highest depth,Exclude GFP and CreiLOV,Position-factorised,4,4,3,2,2,2,2,3,0,0,0.05955139252446592
+Drop highest depth,Exclude GFP and CreiLOV,Linear,4,4,3,2,2,2,2,3,0,1,0.021513629549629463
+Drop highest depth,Exclude GFP and CreiLOV,Pairwise,4,4,3,2,2,2,2,3,0,0,0.030811273559886346
+Drop highest depth,Exclude GFP and CreiLOV,Linear + pairwise,4,4,3,2,2,2,2,3,0,1,0.010191188897469474
+Drop highest depth,Exclude GFP and CreiLOV,Power,4,4,3,2,2,2,2,3,0,2,0.009979121641902284
+Drop highest depth,Activity,Position-factorised,3,3,3,3,3,3,0,3,0,0,0.17081730806667203
+Drop highest depth,Activity,Linear,3,3,3,3,3,3,0,3,0,0,0.033203649067226004
+Drop highest depth,Activity,Pairwise,3,3,3,3,3,3,0,3,0,0,0.005631886264197345
+Drop highest depth,Activity,Linear + pairwise,3,3,3,3,3,3,0,3,0,1,0.0016378735333075465
+Drop highest depth,Activity,Power,3,3,3,3,3,3,0,3,0,2,0.0016721753620488264
+Drop highest depth,Binding,Position-factorised,1,1,0,0,0,0,1,0,0,0,2.4661445928016517
+Drop highest depth,Binding,Linear,1,1,0,0,0,0,1,0,0,0,0.2651336697802948
+Drop highest depth,Binding,Pairwise,1,1,0,0,0,0,1,0,0,0,0.17032738681591755
+Drop highest depth,Binding,Linear + pairwise,1,1,0,0,0,0,1,0,0,0,0.012327042319487289
+Drop highest depth,Binding,Power,1,1,0,0,0,0,1,0,0,1,0.009114095610131974
+Drop highest depth,Fitness,Position-factorised,2,2,2,1,1,1,1,2,0,0,0.05467463223320384
+Drop highest depth,Fitness,Linear,2,2,2,1,1,1,1,2,0,1,0.011724021334589002
+Drop highest depth,Fitness,Pairwise,2,2,2,1,1,1,1,2,0,0,0.030811273559886346
+Drop highest depth,Fitness,Linear + pairwise,2,2,2,1,1,1,1,2,0,1,0.010191188897469474
+Drop highest depth,Fitness,Power,2,2,2,1,1,1,1,2,0,0,0.012926926976096455
+Loose record threshold,All,Position-factorised,8,8,8,6,6,4,4,6,2,0,0.12494208892178142
+Loose record threshold,All,Linear,8,8,8,6,6,4,4,6,2,2,0.029087949907389152
+Loose record threshold,All,Pairwise,8,8,8,6,6,4,4,6,2,0,0.013130932299615091
+Loose record threshold,All,Linear + pairwise,8,8,8,6,6,4,4,6,2,4,0.007121825347086644
+Loose record threshold,All,Power,8,8,8,6,6,4,4,6,2,2,0.012367715391375492
+Loose record threshold,Exclude GFP and CreiLOV,Position-factorised,6,6,6,4,4,2,4,4,2,0,0.051139809270368417
+Loose record threshold,Exclude GFP and CreiLOV,Linear,6,6,6,4,4,2,4,4,2,2,0.017002177374848607
+Loose record threshold,Exclude GFP and CreiLOV,Pairwise,6,6,6,4,4,2,4,4,2,0,0.025456093218832507
+Loose record threshold,Exclude GFP and CreiLOV,Linear + pairwise,6,6,6,4,4,2,4,4,2,2,0.01123944858845401
+Loose record threshold,Exclude GFP and CreiLOV,Power,6,6,6,4,4,2,4,4,2,2,0.01315016350917531
+Loose record threshold,Activity,Position-factorised,5,5,5,4,4,3,2,4,1,0,0.05067434735952662
+Loose record threshold,Activity,Linear,5,5,5,4,4,3,2,4,1,2,0.022426855743303265
+Loose record threshold,Activity,Pairwise,5,5,5,4,4,3,2,4,1,0,0.005264885026088004
+Loose record threshold,Activity,Linear + pairwise,5,5,5,4,4,3,2,4,1,3,0.00704239135201937
+Loose record threshold,Activity,Power,5,5,5,4,4,3,2,4,1,0,0.005732662880207721
+Loose record threshold,Binding,Position-factorised,1,1,1,0,0,0,1,0,1,0,3.1396749682196066
+Loose record threshold,Binding,Linear,1,1,1,0,0,0,1,0,1,0,0.12596736605198022
+Loose record threshold,Binding,Pairwise,1,1,1,0,0,0,1,0,1,0,0.38323701734279003
+Loose record threshold,Binding,Linear + pairwise,1,1,1,0,0,0,1,0,1,0,0.056636902400096084
+Loose record threshold,Binding,Power,1,1,1,0,0,0,1,0,1,1,0.03443696314421193
+Loose record threshold,Fitness,Position-factorised,2,2,2,2,2,1,1,2,0,0,0.16719588081346848
+Loose record threshold,Fitness,Linear,2,2,2,2,2,1,1,2,0,0,0.07400743712759719
+Loose record threshold,Fitness,Pairwise,2,2,2,2,2,1,1,2,0,0,0.06396508518060162
+Loose record threshold,Fitness,Linear + pairwise,2,2,2,2,2,1,1,2,0,1,0.04970633991835881
+Loose record threshold,Fitness,Power,2,2,2,2,2,1,1,2,0,1,0.037753832446317206
+No dependence discount,All,Position-factorised,8,8,7,4,4,4,4,4,3,0,0.0590324519709739
+No dependence discount,All,Linear,8,8,7,4,4,4,4,4,3,3,0.027241066768470344
+No dependence discount,All,Pairwise,8,8,7,4,4,4,4,4,3,1,0.010638051345224706
+No dependence discount,All,Linear + pairwise,8,8,7,4,4,4,4,4,3,3,0.0024055069621973144
+No dependence discount,All,Power,8,8,7,4,4,4,4,4,3,1,0.005283812848668199
+No dependence discount,Exclude GFP and CreiLOV,Position-factorised,6,6,5,2,2,2,4,2,3,0,0.04672209206107251
+No dependence discount,Exclude GFP and CreiLOV,Linear,6,6,5,2,2,2,4,2,3,3,0.01897405254186234
+No dependence discount,Exclude GFP and CreiLOV,Pairwise,6,6,5,2,2,2,4,2,3,1,0.01979587913348326
+No dependence discount,Exclude GFP and CreiLOV,Linear + pairwise,6,6,5,2,2,2,4,2,3,1,0.008199571998994312
+No dependence discount,Exclude GFP and CreiLOV,Power,6,6,5,2,2,2,4,2,3,1,0.007385873752978786
+No dependence discount,Activity,Position-factorised,5,5,5,3,3,3,2,3,2,0,0.05213666403743871
+No dependence discount,Activity,Linear,5,5,5,3,3,3,2,3,2,1,0.0341588262002018
+No dependence discount,Activity,Pairwise,5,5,5,3,3,3,2,3,2,1,0.004645681504443573
+No dependence discount,Activity,Linear + pairwise,5,5,5,3,3,3,2,3,2,3,0.001748302908896493
+No dependence discount,Activity,Power,5,5,5,3,3,3,2,3,2,0,0.003114953852858143
+No dependence discount,Binding,Position-factorised,1,1,0,0,0,0,1,0,0,0,2.806115862912547
+No dependence discount,Binding,Linear,1,1,0,0,0,0,1,0,0,0,0.320442144318901
+No dependence discount,Binding,Pairwise,1,1,0,0,0,0,1,0,0,0,0.17859315055207065
+No dependence discount,Binding,Linear + pairwise,1,1,0,0,0,0,1,0,0,0,0.014315305786554794
+No dependence discount,Binding,Power,1,1,0,0,0,0,1,0,0,1,0.008603598343314783
+No dependence discount,Fitness,Position-factorised,2,2,2,1,1,1,1,1,1,0,0.05130222716818396
+No dependence discount,Fitness,Linear,2,2,2,1,1,1,1,1,1,2,0.014999860868111264
+No dependence discount,Fitness,Pairwise,2,2,2,1,1,1,1,1,1,0,0.07197923395624622
+No dependence discount,Fitness,Linear + pairwise,2,2,2,1,1,1,1,1,1,0,0.020352499431243905
+No dependence discount,Fitness,Power,2,2,2,1,1,1,1,1,1,0,0.023719044797844452
+Primary,All,Position-factorised,8,8,7,5,5,4,4,6,1,0,0.0590324519709739
+Primary,All,Linear,8,8,7,5,5,4,4,6,1,2,0.020210098571874585
+Primary,All,Pairwise,8,8,7,5,5,4,4,6,1,1,0.006260519071059218
+Primary,All,Linear + pairwise,8,8,7,5,5,4,4,6,1,3,0.0029652825573697724
+Primary,All,Power,8,8,7,5,5,4,4,6,1,2,0.005370807094312089
+Primary,Exclude GFP and CreiLOV,Position-factorised,6,6,5,3,3,2,4,4,1,0,0.04672209206107251
+Primary,Exclude GFP and CreiLOV,Linear,6,6,5,3,3,2,4,4,1,2,0.013354091151311486
+Primary,Exclude GFP and CreiLOV,Pairwise,6,6,5,3,3,2,4,4,1,1,0.011704681130501323
+Primary,Exclude GFP and CreiLOV,Linear + pairwise,6,6,5,3,3,2,4,4,1,2,0.005451017103154442
+Primary,Exclude GFP and CreiLOV,Power,6,6,5,3,3,2,4,4,1,1,0.007307948655010507
+Primary,Activity,Position-factorised,5,5,5,4,4,3,2,4,1,0,0.05213666403743871
+Primary,Activity,Linear,5,5,5,4,4,3,2,4,1,1,0.025731249504297216
+Primary,Activity,Pairwise,5,5,5,4,4,3,2,4,1,1,0.0032474384485465693
+Primary,Activity,Linear + pairwise,5,5,5,4,4,3,2,4,1,2,0.0019212727507090005
+Primary,Activity,Power,5,5,5,4,4,3,2,4,1,1,0.001713572472497653
+Primary,Binding,Position-factorised,1,1,0,0,0,0,1,0,0,0,2.806115862912547
+Primary,Binding,Linear,1,1,0,0,0,0,1,0,0,0,0.22644235400622967
+Primary,Binding,Pairwise,1,1,0,0,0,0,1,0,0,0,0.18042480818237228
+Primary,Binding,Linear + pairwise,1,1,0,0,0,0,1,0,0,0,0.014764857043259805
+Primary,Binding,Power,1,1,0,0,0,0,1,0,0,1,0.009064374290540494
+Primary,Fitness,Position-factorised,2,2,2,1,1,1,1,2,0,0,0.05130222716818396
+Primary,Fitness,Linear,2,2,2,1,1,1,1,2,0,1,0.012246892064488635
+Primary,Fitness,Pairwise,2,2,2,1,1,1,1,2,0,0,0.031394744986621495
+Primary,Fitness,Linear + pairwise,2,2,2,1,1,1,1,2,0,1,0.009394347013047678
+Primary,Fitness,Power,2,2,2,1,1,1,1,2,0,0,0.012869517013796086
+Strict record threshold,All,Position-factorised,6,6,6,5,5,4,2,6,0,0,0.06691248228108862
+Strict record threshold,All,Linear,6,6,6,5,5,4,2,6,0,2,0.021936355558183268
+Strict record threshold,All,Pairwise,6,6,6,5,5,4,2,6,0,0,0.006817841318081285
+Strict record threshold,All,Linear + pairwise,6,6,6,5,5,4,2,6,0,2,0.0021146601622446196
+Strict record threshold,All,Power,6,6,6,5,5,4,2,6,0,2,0.0016517980598437666
+Strict record threshold,Exclude GFP and CreiLOV,Position-factorised,4,4,4,3,3,2,2,4,0,0,0.044438611721066446
+Strict record threshold,Exclude GFP and CreiLOV,Linear,4,4,4,3,3,2,2,4,0,2,0.012146747343142809
+Strict record threshold,Exclude GFP and CreiLOV,Pairwise,4,4,4,3,3,2,2,4,0,0,0.010416970950734402
+Strict record threshold,Exclude GFP and CreiLOV,Linear + pairwise,4,4,4,3,3,2,2,4,0,1,0.005548602342240113
+Strict record threshold,Exclude GFP and CreiLOV,Power,4,4,4,3,3,2,2,4,0,1,0.006153041234616892
+Strict record threshold,Activity,Position-factorised,4,4,4,4,4,3,1,4,0,0,0.11729297147045968
+Strict record threshold,Activity,Linear,4,4,4,4,4,3,1,4,0,1,0.027931874074185487
+Strict record threshold,Activity,Pairwise,4,4,4,4,4,3,1,4,0,0,0.003778590196208466
+Strict record threshold,Activity,Linear + pairwise,4,4,4,4,4,3,1,4,0,1,0.001642446969434972
+Strict record threshold,Activity,Power,4,4,4,4,4,3,1,4,0,2,0.0012335627849242234
+Strict record threshold,Fitness,Position-factorised,2,2,2,1,1,1,1,2,0,0,0.06203572198982655
+Strict record threshold,Fitness,Linear,2,2,2,1,1,1,1,2,0,1,0.012146747343142809
+Strict record threshold,Fitness,Pairwise,2,2,2,1,1,1,1,2,0,0,0.03362836937179459
+Strict record threshold,Fitness,Linear + pairwise,2,2,2,1,1,1,1,2,0,1,0.010864537087388429
+Strict record threshold,Fitness,Power,2,2,2,1,1,1,1,2,0,0,0.013734521188794854
+Stronger dependence discount,All,Position-factorised,8,8,7,5,5,4,4,6,1,0,0.0590324519709739
+Stronger dependence discount,All,Linear,8,8,7,5,5,4,4,6,1,2,0.020213596444305267
+Stronger dependence discount,All,Pairwise,8,8,7,5,5,4,4,6,1,1,0.0062279984350754915
+Stronger dependence discount,All,Linear + pairwise,8,8,7,5,5,4,4,6,1,3,0.003094927006483004
+Stronger dependence discount,All,Power,8,8,7,5,5,4,4,6,1,2,0.005555011866346856
+Stronger dependence discount,Exclude GFP and CreiLOV,Position-factorised,6,6,5,3,3,2,4,4,1,0,0.04672209206107251
+Stronger dependence discount,Exclude GFP and CreiLOV,Linear,6,6,5,3,3,2,4,4,1,2,0.013288549789228714
+Stronger dependence discount,Exclude GFP and CreiLOV,Pairwise,6,6,5,3,3,2,4,4,1,1,0.011702403787248745
+Stronger dependence discount,Exclude GFP and CreiLOV,Linear + pairwise,6,6,5,3,3,2,4,4,1,2,0.005502541822425966
+Stronger dependence discount,Exclude GFP and CreiLOV,Power,6,6,5,3,3,2,4,4,1,1,0.007570592650304027
+Stronger dependence discount,Activity,Position-factorised,5,5,5,4,4,3,2,4,1,0,0.05213666403743871
+Stronger dependence discount,Activity,Linear,5,5,5,4,4,3,2,4,1,1,0.025762727108239316
+Stronger dependence discount,Activity,Pairwise,5,5,5,4,4,3,2,4,1,1,0.003245029298580886
+Stronger dependence discount,Activity,Linear + pairwise,5,5,5,4,4,3,2,4,1,2,0.0019685042241817385
+Stronger dependence discount,Activity,Power,5,5,5,4,4,3,2,4,1,1,0.0017455415967914155
+Stronger dependence discount,Binding,Position-factorised,1,1,0,0,0,0,1,0,0,0,2.806115862912547
+Stronger dependence discount,Binding,Linear,1,1,0,0,0,0,1,0,0,0,0.21374949918832756
+Stronger dependence discount,Binding,Pairwise,1,1,0,0,0,0,1,0,0,0,0.1827954920278678
+Stronger dependence discount,Binding,Linear + pairwise,1,1,0,0,0,0,1,0,0,0,0.015205918103209176
+Stronger dependence discount,Binding,Power,1,1,0,0,0,0,1,0,0,1,0.00938265487264986
+Stronger dependence discount,Fitness,Position-factorised,2,2,2,1,1,1,1,2,0,0,0.05130222716818396
+Stronger dependence discount,Fitness,Linear,2,2,2,1,1,1,1,2,0,1,0.012270285048114614
+Stronger dependence discount,Fitness,Pairwise,2,2,2,1,1,1,1,2,0,0,0.03119602580250119
+Stronger dependence discount,Fitness,Linear + pairwise,2,2,2,1,1,1,1,2,0,1,0.009280565358095502
+Stronger dependence discount,Fitness,Power,2,2,2,1,1,1,1,2,0,0,0.012911261640111478

@@ -1,0 +1,19 @@
+{
+  "version": "expanded-search-v1",
+  "development_seed_namespace": "AtlasRepeat20261127/development",
+  "held_out_seed_namespace": "AtlasRepeat20261127/holdout",
+  "approximate": {
+    "widths": [48, 128, 320, 768],
+    "cap": 48,
+    "limit": 240,
+    "matrices": ["blosum62"],
+    "masked": false
+  },
+  "minimum_exact_scan": 6,
+  "null_types": ["composition", "local64", "local256", "dipeptide"],
+  "representative_replicates": 99,
+  "cohort_replicates": 19,
+  "benchmark_replicates": 19,
+  "baseline_benchmark_max_length": 12000,
+  "policies": {"Strong": 0.05, "Permissive": 0.1, "Near-null": 0.2}
+}

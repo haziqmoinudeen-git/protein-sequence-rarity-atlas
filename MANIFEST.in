@@ -1,0 +1,3 @@
+include LICENSE LICENSE-DATA LICENSE-DOCS CITATION.cff README.md LICENSING.md THIRD_PARTY_NOTICES.md
+recursive-include LICENSES *.txt
+recursive-include src/protein_rarity *.csv *.json *.cpp

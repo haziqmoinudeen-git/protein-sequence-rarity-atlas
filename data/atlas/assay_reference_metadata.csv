@@ -1,0 +1,218 @@
+assay_id,uniprot_accession,uniprot_accession_source,publication_doi,publication_doi_source,publication_url,publication_year_correction,binding_partner,binding_construct,binding_readout,binding_interface_evidence,binding_abundance_folding_control,assay_description
+CAS9_STRP1_Spencer_2017_positive,,,10.1038/s41598-017-17081-y,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41598-017-17081-y,,,,,,,count of mutation where survival depends on expression of Cas9 and correct cleavage
+KCNH2_HUMAN_Kozek_2020,Q12809,UniProtKB exact entry name,,,,,,,,,,Voltage
+ANCSZ_Hobbs_2022,,,10.1002/pro.4411,ProteinGym assays.bib exact normalized title,https://doi.org/10.1002/pro.4411,,,,,,,successful phosphorylation of bait peptide
+SC6A4_HUMAN_Young_2021,,,10.1101/2021.04.19.440442,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2021.04.19.440442,,,,,,,Fluorescence
+SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,P12931,UniProtKB exact entry name,,,,,,,,,,Fluorescence measurement
+AICDA_HUMAN_Gajula_2014_3cycles,,,,,,,,,,,,Enzymatic activity
+ADRB2_HUMAN_Jones_2020,,,10.7554/eLife.54895,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.54895,,,,,,,"transcription (luciferase reporter, isoproterenol (beta2AR agonist)-induced)"
+LGK_LIPST_Klesmith_2015,B3VI55,UniProtKB exact entry name,,,,,,,,,,Growth
+KCNJ2_MOUSE_Coyote-Maestas_2022_function,P35561,UniProtKB exact entry name,10.7554/eLife.76903,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.76903,,,,,,,Ion conduction
+SRC_HUMAN_Ahler_2019,P12931,UniProtKB exact entry name,10.1016/j.molcel.2019.02.003,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.molcel.2019.02.003,,,,,,,growth (surrogate for phosphorylation activity)
+AMIE_PSEAE_Wrenbeck_2017,,,10.1038/ncomms15695,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/ncomms15695,,,,,,,Enzyme function
+OTC_HUMAN_Lo_2023,,,,,,,,,,,,Enzymatic activity
+PAI1_HUMAN_Huttinger_2021,,,,,,,,,,,,PAI-1 inhibition of uPA
+UBE4B_MOUSE_Starita_2013,Q9ES00,UniProtKB exact entry name,10.1073/pnas.1303309110,ProteinGym assays.bib exact normalized title,https://doi.org/10.1073/pnas.1303309110,,,,,,,Ligase activity (phage display)
+HEM3_HUMAN_Loggerenberg_2023,P08396,UniProtKB exact entry name,,,,,,,,,,activity
+Q59976_STRSQ_Romero_2015,Q59976,accession-form ProteinGym identifier,10.1073/pnas.1422285112,ProteinGym assays.bib exact normalized title,https://doi.org/10.1073/pnas.1422285112,,,,,,,Enzyme function
+S22A1_HUMAN_Yee_2023_activity,,,,,,,,,,,,uptake of cytotoxic substrate
+PPARG_HUMAN_Majithia_2016,P37231,UniProtKB exact entry name,10.1038/ng.3700,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/ng.3700,,,,,,,Expression of CD36
+CASP7_HUMAN_Roychowdhury_2020,,,,,,,,,,,,Fluorescence measurement
+Q6WV12_9MAXI_Somermeyer_2022,Q6WV12,accession-form ProteinGym identifier,10.7554/eLife.75842,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.75842,,,,,,,Fluorescence
+MET_HUMAN_Estevam_2023,P08581,UniProtKB exact entry name,10.1101/2023.08.03.551866,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2023.08.03.551866,,,,,,,Human cell line with growth linked to kinase activity in the absense of IL-3
+RNC_ECOLI_Weeks_2023,,,,,,,,,,,,Fluorescence
+CASP3_HUMAN_Roychowdhury_2020,,,,,,,,,,,,Fluorescence measurement
+RPC1_LAMBD_Li_2019_low-expression,,,,,,,,,,,,Repressor activity (FACS sorting for expression of GFP reporter)
+PTEN_HUMAN_Mighell_2018,O00633,UniProtKB exact entry name,10.1016/j.ajhg.2018.03.018,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2018.03.018,,,,,,,"growth (surrogate for enzymatic activity/hydrolysis of lipid phosphates to restore PIP2, which affects proliferation rate)"
+CCDB_ECOLI_Adkar_2012,P05703,UniProtKB exact entry name,10.1016/j.str.2011.11.021,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.str.2011.11.021,,,,,,,Protein toxicity (negative effect on cell growth)
+KCNE1_HUMAN_Muhammad_2023_function,P15382,UniProtKB exact entry name,,,,,,,,,,potassium channel function
+A0A1I9GEU1_NEIME_Kennouche_2019,A0A1I9GEU1,accession-form ProteinGym identifier,,,,,,,,,,"piliation (20D9 anti-pilus monoclonal Ab), aggregation, adhesion (human umbilical vein endothelial cells (HUVECs))"
+RASH_HUMAN_Bandaru_2017,,,10.7554/eLife.27810,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.27810,,,,,,,C-Raf binding and GEF
+RPC1_LAMBD_Li_2019_high-expression,,,,,,,,,,,,Repressor activity (FACS sorting for expression of GFP reporter)
+D7PM05_CLYGR_Somermeyer_2022,D7PM05,UniProtKB exact entry name,10.7554/eLife.75842,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.75842,,,,,,,Fluorescence
+Q8WTC7_9CNID_Somermeyer_2022,Q8WTC7,accession-form ProteinGym identifier,10.7554/eLife.75842,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.75842,,,,,,,Fluorescence
+A0A247D711_LISMN_Stadelmann_2021,A0A247D711,accession-form ProteinGym identifier,10.1101/2021.08.21.457204,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2021.08.21.457204,,,,,,,activity against SpyCas9 inducing an RFP reporter
+VKOR1_HUMAN_Chiasson_2020_activity,Q9BQB6,UniProtKB exact entry name,10.7554/eLife.58026,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.58026,,,,,,,carboxylation activity (carboxylation reporter on cell surface)
+RL40A_YEAST_Roscoe_2014,P0CH08,UniProtKB exact entry name,10.1016/j.jmb.2014.05.019,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.jmb.2014.05.019,,,,,,,E1 reactivity
+ENVZ_ECOLI_Ghose_2023,P02933,UniProtKB exact entry name,,,,,,,,,,fluorescent reporter
+GFP_AEQVI_Sarkisyan_2016,P42212,UniProtKB exact entry name,10.1038/nature17995,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/nature17995,,,,,,,Fluorescence
+PHOT_CHLRE_Chen_2023,Q8LPD9,UniProtKB exact entry name,,,,,,,,,,Fluorescence
+OXDA_RHOTO_Vanella_2023_activity,,,,,,,,,,,,fluorescent label of enzyme product
+SPIKE_SARS2_Starr_2020_binding,P0DTC2,UniProtKB exact entry name,10.1016/j.cell.2020.08.012,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2020.08.012,,ACE2,RBD,Yeast-display titration and apparent affinity,Yes,Separate display abundance assay,Yeast-display titration and apparent affinity
+CD19_HUMAN_Klesmith_2019_FMC_singles,P15391,UniProtKB exact entry name,10.1021/acs.molpharmaceut.9b00418,ProteinGym assays.bib exact normalized title,https://doi.org/10.1021/acs.molpharmaceut.9b00418,,FMC63 antibody,CD19 extracellular domain,Yeast display/FACS binding enrichment,"Yes, cryo-EM of the complex",Protease-resistance selections in study. Exact correction of imported scores unresolved,Yeast display/FACS binding enrichment
+YAP1_HUMAN_Araya_2012,P46937,UniProtKB exact entry name,10.1073/pnas.1209751109,ProteinGym assays.bib exact normalized title,https://doi.org/10.1073/pnas.1209751109,,Proline-rich ligand peptide,YAP WW domain,Phage-display peptide-binding enrichment,WW–PPxY recognition structurally established. Exact peptide complex unverified,Folding inferred from functional data. Variant-level abundance control unverified,Phage-display peptide-binding enrichment
+CP2C9_HUMAN_Amorosi_2021_activity,P11712,UniProtKB exact entry name,10.1016/j.ajhg.2021.07.001,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2021.07.001,,,,,,,"activity, binding (to fluorescent CYP probe)"
+Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,Q53Z42,accession-form ProteinGym identifier,10.1073/pnas.1915562116,targeted publication match,https://doi.org/10.1073/pnas.1915562116,,TAPBPR,MHC-I peptide-binding platform,Cell-surface TAPBPR binding signal,"Yes, structurally characterised class of complexes",Separate surface-expression assay,Cell-surface TAPBPR binding signal
+CCR5_HUMAN_Gill_2023,P51681,UniProtKB exact entry name,10.1016/j.jbc.2023.105229,targeted publication match,https://doi.org/10.1016/j.jbc.2023.105229,,CCR5 self-association examined in study,CCR5 receptor,Imported avg_score. Metadata lists affinity and surface expression,Unique interface and exact score assignment unresolved,Surface expression in study. Independence of imported score unresolved,Imported avg_score. Metadata lists affinity and surface expression
+DLG4_RAT_McLaughlin_2012,P31016,UniProtKB exact entry name,10.1038/nature11500,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/nature11500,,CRIPT peptide,PSD-95 PDZ3,Selection for peptide interaction,"Yes, PDZ3–CRIPT",Independent variant-level abundance control unverified,Selection for peptide interaction
+B2L11_HUMAN_Dutta_2010_binding-Mcl-1,,,,,,,Mcl-1,BIM BH3 peptide,Binding to yeast-displayed peptide by FACS,"Yes, BH3–Mcl-1",Display platform. Variant-level folding correction unverified,Binding to yeast-displayed peptide by FACS
+SPG1_STRSG_Olson_2014,P06654,UniProtKB exact entry name,10.1016/j.cub.2014.09.072,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cub.2014.09.072,,IgG Fc,Protein G B1 domain,mRNA-display IgG-Fc binding enrichment,"Yes, GB1–Fc",Folding contributes to enrichment. Independent variant-level folding correction unverified,mRNA-display IgG-Fc binding enrichment
+GCN4_YEAST_Staller_2018,P03069,UniProtKB exact entry name,10.1016/j.cels.2018.01.015,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cels.2018.01.015,,Transcriptional machinery. Med15 as biological context,Gcn4 acidic activation domain,Reporter induction in a synthetic transcription factor,Readout integrates transcription,Fluorescent abundance normalisation in reporter system,Reporter induction in a synthetic transcription factor
+RASK_HUMAN_Weng_2022_binding-DARPin_K55,P01116,UniProtKB exact entry name,10.1038/s41586-023-06954-0,targeted publication match,https://doi.org/10.1038/s41586-023-06954-0,,DARPin K55,KRAS,Yeast growth following protein-fragment complementation,"Yes, KRAS–DARPin K55",Separate abundance assay,Yeast growth following protein-fragment complementation
+SPIKE_SARS2_Starr_2020_expression,P0DTC2,UniProtKB exact entry name,10.1016/j.cell.2020.08.012,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2020.08.012,,,,,,,Yeast-displayed receptor-binding domain expression
+ERBB2_HUMAN_Elazar_2016,P04626,UniProtKB exact entry name,10.7554/eLife.12125,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.12125,,,,,,,Bacterial membrane insertion reporter on transmembrane segment
+CP2C9_HUMAN_Amorosi_2021_abundance,P11712,UniProtKB exact entry name,10.1016/j.ajhg.2021.07.001,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2021.07.001,,,,,,,VAMP-seq steady-state intracellular abundance
+OPSD_HUMAN_Wan_2019,,,10.1002/humu.23762,ProteinGym assays.bib exact normalized title,https://doi.org/10.1002/humu.23762,,,,,,,"Rhodopsin expression assay, exact scored endpoint to confirm"
+PRKN_HUMAN_Clausen_2023,O60260,UniProtKB exact entry name,,,,,,,,,,Fluorescent Parkin abundance/proteostasis reporter
+KCNJ2_MOUSE_Coyote-Maestas_2022_surface,P35561,UniProtKB exact entry name,10.7554/eLife.76903,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.76903,,,,,,,Cell-surface trafficking by antibody labelling and FACS
+PTEN_HUMAN_Matreyek_2021,O00633,UniProtKB exact entry name,10.1186/s13073-021-00984-x,ProteinGym assays.bib exact normalized title,https://doi.org/10.1186/s13073-021-00984-x,,,,,,,VAMP-seq steady-state intracellular abundance
+S22A1_HUMAN_Yee_2023_abundance,,,,,,,,,,,,GFP reporter of OCT1 abundance
+Q53Z42_HUMAN_McShan_2019_expression,Q53Z42,accession-form ProteinGym identifier,10.1073/pnas.1915562116,targeted publication match,https://doi.org/10.1073/pnas.1915562116,,,,,,,Cell-surface MHC-I expression
+LYAM1_HUMAN_Elazar_2016,P14151,UniProtKB exact entry name,10.7554/eLife.12125,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.12125,,,,,,,Bacterial membrane insertion reporter on transmembrane segment
+HXK4_HUMAN_Gersing_2023_abundance,P35557,UniProtKB exact entry name,,,,,,,,,,Multiplexed intracellular glucokinase abundance
+VKOR1_HUMAN_Chiasson_2020_abundance,Q9BQB6,UniProtKB exact entry name,10.7554/eLife.58026,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.58026,,,,,,,VAMP-seq GFP-fusion intracellular abundance
+GLPA_HUMAN_Elazar_2016,P02724,UniProtKB exact entry name,10.7554/eLife.12125,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.12125,,,,,,,Bacterial membrane insertion reporter on transmembrane segment
+RASK_HUMAN_Weng_2022_abundance,P01116,UniProtKB exact entry name,10.1038/s41586-023-06954-0,targeted publication match,https://doi.org/10.1038/s41586-023-06954-0,,,,,,,Yeast growth readout of protein-fragment complementation abundance
+NUD15_HUMAN_Suiter_2020,,,10.1073/pnas.1915680117,targeted publication match,https://doi.org/10.1073/pnas.1915680117,,,,,,,Processed raw field is Final NUDT15 activity Score. Attribution to abundance alone unresolved
+OXDA_RHOTO_Vanella_2023_expression,,,,,,,,,,,,"Enzyme proximity sequencing, cell-surface expression"
+TPMT_HUMAN_Matreyek_2018,P51580,UniProtKB exact entry name,10.1038/s41588-018-0122-z,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41588-018-0122-z,,,,,,,VAMP-seq steady-state intracellular abundance
+KCNE1_HUMAN_Muhammad_2023_expression,P15382,UniProtKB exact entry name,,,,,,,,,,Cell-surface trafficking by flow cytometry
+POLG_HCVJF_Qi_2014,Q99IB8,UniProtKB exact entry name,10.1371/journal.ppat.1004064,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.ppat.1004064,,,,,,,Viral replication
+A0A140D2T1_ZIKV_Sourisseau_2019,A0A140D2T1,accession-form ProteinGym identifier,10.1128/JVI.01291-19,ProteinGym assays.bib exact normalized title,https://doi.org/10.1128/JVI.01291-19,,,,,,,Viral replication
+CAR11_HUMAN_Meitlis_2020_gof,,,10.1016/j.ajhg.2020.10.015,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2020.10.015,,,,,,,Signaling (in presence of ibrutinib)
+POLG_CXB3N_Mattenberger_2021,P03313,UniProtKB exact entry name,10.7554/eLife.64256,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.64256,,,,,,,Viral replication
+SCN5A_HUMAN_Glazer_2019,,,,,,,,,,,,"drug resistance (triple-drug assay: veratridine + brevetoxin + ouabain; surrogate for sodium channel dysfunction, select against function)"
+ENV_HV1B9_DuenasDecamp_2016,Q73372,UniProtKB exact entry name,10.1371/journal.ppat.1005988,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.ppat.1005988,,,,,,,Viral replication
+CAR11_HUMAN_Meitlis_2020_lof,,,10.1016/j.ajhg.2020.10.015,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2020.10.015,,,,,,,Signaling
+A0A192B1T2_9HIV1_Haddox_2018,A0A192B1T2,accession-form ProteinGym identifier,10.7554/eLife.34420,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.34420,,,,,,,Viral replication
+RDRP_I33A0_Li_2023,,,10.1101/2023.08.27.554986,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2023.08.27.554986,,,,,,,Viral Replication
+TPOR_HUMAN_Bridgford_2020,P40238,UniProtKB exact entry name,10.1182/blood.2019002561,ProteinGym assays.bib exact normalized title,https://doi.org/10.1182/blood.2019002561,,,,,,,growth/survival (surrogate for TpoR/MPL enhanced constitutive activation)
+Q2N0S5_9HIV1_Haddox_2018,Q2N0S5,accession-form ProteinGym identifier,10.7554/eLife.34420,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.34420,,,,,,,Viral replication
+HMDH_HUMAN_Jiang_2019,P04035,UniProtKB exact entry name,,,https://hdl.handle.net/1807/98076,,,,,,,Fitness
+POLG_DEN26_Suphatrakul_2023,P29990,UniProtKB exact entry name,,,,,,,,,,Viral replication
+A4D664_9INFA_Soh_2019,A4D664,accession-form ProteinGym identifier,10.7554/eLife.45079,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.45079,,,,,,,Viral replication (avian cells: CCL141 (duck))
+ENV_HV1BR_Haddox_2016,P03377,UniProtKB exact entry name,,,,,,,,,,Viral replication
+HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,P02829,UniProtKB exact entry name,10.1093/molbev/msaa211,targeted publication match,https://doi.org/10.1093/molbev/msaa211,,,,,,,Growth (H2O2 stress)
+PA_I34A1_Wu_2015,,,10.1371/journal.pgen.1005310,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.pgen.1005310,,,,,,,Viral replication
+MTHR_HUMAN_Weile_2021,P42898,UniProtKB exact entry name,,,,,,,,,,Growth
+PPM1D_HUMAN_Miller_2022,O15297,UniProtKB exact entry name,10.1038/s41467-022-30463-9,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41467-022-30463-9,,,,,,,Fitness with GFP reporter
+A0A2Z5U3Z0_9INFA_Doud_2016,A0A2Z5U3Z0,accession-form ProteinGym identifier,10.3390/v8060155,ProteinGym assays.bib exact normalized title,https://doi.org/10.3390/v8060155,,,,,,,viral replication
+C6KNH7_9INFA_Lee_2018,C6KNH7,accession-form ProteinGym identifier,10.1073/pnas.1806133115,ProteinGym assays.bib exact normalized title,https://doi.org/10.1073/pnas.1806133115,,,,,,,Viral replication
+CAPSD_AAV2S_Sinai_2021,,,10.1101/2021.04.16.440236,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2021.04.16.440236,,,,,,,viability for AAV capsid production
+CBS_HUMAN_Sun_2020,P35520,UniProtKB exact entry name,10.1186/s13073-020-0711-1,ProteinGym assays.bib exact normalized title,https://doi.org/10.1186/s13073-020-0711-1,,,,,,,Yeast Growth
+SRC_HUMAN_Nguyen_2022,P12931,UniProtKB exact entry name,,,,,,,,,,growth enrichment
+SHOC2_HUMAN_Kwon_2022,Q9UQ13,UniProtKB exact entry name,10.1038/s41586-022-04928-2,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-022-04928-2,,,,,,,Drug resistance
+RAF1_HUMAN_Zinkus-Boltz_2019,,,10.1021/acschembio.9b00669,ProteinGym assays.bib exact normalized title,https://doi.org/10.1021/acschembio.9b00669,,,,,,,Viral Replication
+I6TAH8_I68A0_Doud_2015,I6TAH8,UniProtKB exact entry name,10.1093/molbev/msv167,ProteinGym assays.bib exact normalized title,https://doi.org/10.1093/molbev/msv167,,,,,,,
+A0A2Z5U3Z0_9INFA_Wu_2014,A0A2Z5U3Z0,accession-form ProteinGym identifier,10.1038/srep04942,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/srep04942,,,,,,,Viral replication
+HXK4_HUMAN_Gersing_2022_activity,P35557,UniProtKB exact entry name,10.1101/2022.05.04.490571,ProteinGym assays.bib exact normalized title,https://doi.org/10.1101/2022.05.04.490571,,,,,,,functional complementation to reduced growth on glucose medium
+NCAP_I34A1_Doud_2015,P03466,UniProtKB exact entry name,10.1093/molbev/msv167,ProteinGym assays.bib exact normalized title,https://doi.org/10.1093/molbev/msv167,,,,,,,
+TRPC_THEMA_Chan_2017,Q56319,UniProtKB exact entry name,10.1038/ncomms14614,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/ncomms14614,,,,,,,fitness
+GAL4_YEAST_Kitzman_2015,P04386,UniProtKB exact entry name,10.1038/nmeth.3223,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/nmeth.3223,,,,,,,"Growth (no selection, 24h)"
+P53_HUMAN_Giacomelli_2018_Null_Nutlin,,,10.1038/s41588-018-0204-y,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41588-018-0204-y,,,,,,,"drug resistance (nutlin-3, etoposide)"
+DLG4_HUMAN_Faure_2021,P78352,UniProtKB exact entry name,10.1038/s41586-022-04586-4,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-022-04586-4,,,,,,,Yeast growth
+MK01_HUMAN_Brenan_2016,P28482,UniProtKB exact entry name,10.1016/j.celrep.2016.09.061,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.celrep.2016.09.061,,,,,,,Growth
+GDIA_HUMAN_Silverstein_2021,P31150,UniProtKB exact entry name,,,,,,,,,,Yeast Growth
+TRPC_SACS2_Chan_2017,Q06121,UniProtKB exact entry name,10.1038/ncomms14614,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/ncomms14614,,,,,,,fitness
+BLAT_ECOLX_Stiffler_2015,P62593,UniProtKB exact entry name,10.1016/j.cell.2015.01.035,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2015.01.035,,,,,,,Growth (10-2500 ug/mL ampicillin)
+SERC_HUMAN_Xie_2023,Q9Y617,UniProtKB exact entry name,,,,,,,,,,Yeast growth
+HSP82_YEAST_Flynn_2019,P02829,UniProtKB exact entry name,10.7554/eLife.53810,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.53810,2020.0,,,,,,"growth, nitrogen depletion (0.0125% ammonium sulfate), hyperosmotic shock (0.8 M NaCl), alcohol stress (7.5% ethanol), sulfhydryl-oxidation (0.85 mM diamide), temperature shock (37C)"
+BLAT_ECOLX_Firnberg_2014,P62593,UniProtKB exact entry name,10.1093/molbev/msu081,ProteinGym assays.bib exact normalized title,https://doi.org/10.1093/molbev/msu081,,,,,,,Growth (0.25-1024 ug/mL ampicillin) doubling
+P84126_THETH_Chan_2017,P84126,accession-form ProteinGym identifier,10.1038/ncomms14614,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/ncomms14614,,,,,,,fitness
+TADBP_HUMAN_Bolognesi_2019,Q13148,UniProtKB exact entry name,10.1038/s41467-019-12101-z,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41467-019-12101-z,,,,,,,growth (surrogate for toxicity)
+BLAT_ECOLX_Deng_2012,P62593,UniProtKB exact entry name,10.1016/j.jmb.2012.09.014,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.jmb.2012.09.014,,,,,,,"antibiotic resistance, MIC"
+P53_HUMAN_Kotler_2018,,,10.1016/j.molcel.2018.06.012,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.molcel.2018.06.012,,,,,,,growth
+A4GRB6_PSEAI_Chen_2020,A4GRB6,accession-form ProteinGym identifier,10.7554/eLife.56707,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.56707,,,,,,,"drug resistance (128/16/2.0 ug/mL ampicillin, 4.0/0.5 ug/mL cefotaxime, 0.031 ug/mL meropenem @ 25C, 37C)"
+BLAT_ECOLX_Jacquier_2013,P62593,UniProtKB exact entry name,10.1073/pnas.1215206110,ProteinGym assays.bib exact normalized title,https://doi.org/10.1073/pnas.1215206110,,,,,,,MIC
+HSP82_YEAST_Mishra_2016,P02829,UniProtKB exact entry name,10.1016/j.celrep.2016.03.046,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.celrep.2016.03.046,,,,,,,Growth
+TPK1_HUMAN_Weile_2017,Q9H3S4,UniProtKB exact entry name,10.15252/msb.20177908,ProteinGym assays.bib exact normalized title,https://doi.org/10.15252/msb.20177908,,,,,,,Yeast growth
+PABP_YEAST_Melamed_2013,,,,,,,,,,,,"Growth (essential function), RNA binding"
+R1AB_SARS2_Flynn_2022,,,,,,,,,,,,"FRET, Growth"
+MLAC_ECOLI_MacRae_2023,P0ADV7,UniProtKB exact entry name,,,,,,,,,,cell growth in ∆mlaC and selective medium
+MSH2_HUMAN_Jia_2020,P43246,UniProtKB exact entry name,10.1016/j.ajhg.2020.12.003,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.ajhg.2020.12.003,,,,,,,"drug resistance (surrogate for protein activity, 6-thioguanine (6-TG))"
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,,,10.1038/s41588-018-0204-y,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41588-018-0204-y,,,,,,,"drug resistance (nutlin-3, etoposide)"
+KKA2_KLEPN_Melnikov_2014,P00552,UniProtKB exact entry name,,,,,,,,,,"Growth (225 ug/mL kanamycin) 1:1, 1:2, 1:4, 1:8 dilutions"
+AACC1_PSEAI_Dandage_2018,,,10.1371/journal.pgen.1007419,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.pgen.1007419,,,,,,,"Antibiotic resistance under: heat/cold resistance (32C, 37C (ref), 42C), chemical stability (chemical chaperones TMAO, glycerol), antibiotic resistance (gentamicin), or combo"
+UBC9_HUMAN_Weile_2017,P63279,UniProtKB exact entry name,10.15252/msb.20177908,ProteinGym assays.bib exact normalized title,https://doi.org/10.15252/msb.20177908,,,,,,,Yeast growth
+GRB2_HUMAN_Faure_2021,P29354,UniProtKB exact entry name,10.1038/s41586-022-04586-4,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-022-04586-4,,,,,,,Yeast growth
+P53_HUMAN_Giacomelli_2018_WT_Nutlin,,,10.1038/s41588-018-0204-y,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41588-018-0204-y,,,,,,,"drug resistance (nutlin-3, etoposide)"
+MTH3_HAEAE_RockahShmuel_2015,P20589,UniProtKB exact entry name,10.1371/journal.pcbi.1004421,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.pcbi.1004421,,,,,,,Growth
+REV_HV1H2_Fernandes_2016,,,10.1016/j.cell.2016.11.031,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2016.11.031,,,,,,,Viral replication
+CALM1_HUMAN_Weile_2017,,,10.15252/msb.20177908,ProteinGym assays.bib exact normalized title,https://doi.org/10.15252/msb.20177908,,,,,,,Yeast growth
+RL40A_YEAST_Roscoe_2013,P0CH08,UniProtKB exact entry name,10.1016/j.jmb.2013.01.032,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.jmb.2013.01.032,,,,,,,Growth (essential function)
+DYR_ECOLI_Thompson_2019,P00379,UniProtKB exact entry name,10.7554/eLife.53476,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.53476,,,,,,,"growth (turbidostat; -Lon for natural absence of Lon protease in E. coli, +Lon for exogenous protease)"
+RL40A_YEAST_Mavor_2016,P0CH08,UniProtKB exact entry name,10.7554/eLife.15802,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.15802,,,,,,,Growth
+SUMO1_HUMAN_Weile_2017,P63165,UniProtKB exact entry name,10.15252/msb.20177908,ProteinGym assays.bib exact normalized title,https://doi.org/10.15252/msb.20177908,,,,,,,Yeast growth
+DYR_ECOLI_Nguyen_2023,P00379,UniProtKB exact entry name,,,,,,,,,,cell growth in ∆DHFR bacteria
+TAT_HV1BR_Fernandes_2016,P04610,UniProtKB exact entry name,10.1016/j.cell.2016.11.031,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2016.11.031,,,,,,,Viral replication
+SYUA_HUMAN_Newberry_2020,P37840,UniProtKB exact entry name,,,,,,,,,,Growth
+IF1_ECOLI_Kelsic_2016,P02998,UniProtKB exact entry name,10.1016/j.cels.2016.11.004,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cels.2016.11.004,,,,,,,Growth
+CCDB_ECOLI_Tripathi_2016,P05703,UniProtKB exact entry name,10.1093/molbev/msw182,ProteinGym assays.bib exact normalized title,https://doi.org/10.1093/molbev/msw182,,,,,,,growth (surrogate for toxicity/activity of CCDB)
+HIS7_YEAST_Pokusaeva_2019,P06633,UniProtKB exact entry name,10.1371/journal.pgen.1008079,ProteinGym assays.bib exact normalized title,https://doi.org/10.1371/journal.pgen.1008079,,,,,,,Growth
+F7YBW8_MESOW_Aakre_2015,F7YBW8,UniProtKB exact entry name,10.1016/j.cell.2015.09.055,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.cell.2015.09.055,,,,,,,fitness
+A4_HUMAN_Seuma_2022,,,,,,,,,,,,aggregation
+ESTA_BACSU_Nutschel_2020,P37957,UniProtKB exact entry name,,,,,,,,,,thermostability
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Q9ULT8,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,O95155,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+FKBP3_HUMAN_Tsuboyama_2023_2KFV,Q00688,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SCIN_STAAR_Tsuboyama_2023_2QFF,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+ARGR_ECOLI_Tsuboyama_2023_1AOY,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+NUSG_MYCTU_Tsuboyama_2023_2MI6,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RS15_GEOSE_Tsuboyama_2023_1A32,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+VILI_CHICK_Tsuboyama_2023_1YU5,P02640,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+CSN4_MOUSE_Tsuboyama_2023_1UFM,O88544,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+ODP2_GEOSE_Tsuboyama_2023_1W4G,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+FECA_ECOLI_Tsuboyama_2023_2D1U,P13036,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+MYO3_YEAST_Tsuboyama_2023_2BTT,P36006,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+DN7A_SACS2_Tsuboyama_2023_1JIC,P61991,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+HCP_LAMBD_Tsuboyama_2023_2L6Q,P68660,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SBI_STAAM_Tsuboyama_2023_2JVG,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Q99801,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SOX30_HUMAN_Tsuboyama_2023_7JJK,O94993,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Q9H2K2,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+BBC1_YEAST_Tsuboyama_2023_1TG0,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RAD_ANTMA_Tsuboyama_2023_2CJJ,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Q9BX66,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RBP1_HUMAN_Tsuboyama_2023_2KWH,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RPC1_BP434_Tsuboyama_2023_1R69,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+UBR5_HUMAN_Tsuboyama_2023_1I2T,O95071,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+CUE1_YEAST_Tsuboyama_2023_2MYX,P38428,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Q8BUR4,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RD23A_HUMAN_Tsuboyama_2023_1IFY,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SQSTM_MOUSE_Tsuboyama_2023_2RRU,Q64337,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+VG08_BPP22_Tsuboyama_2023_2GP8,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RFAH_ECOLI_Tsuboyama_2023_2LCL,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RCD1_ARATH_Tsuboyama_2023_5OAO,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+ISDH_STAAW_Tsuboyama_2023_2LHR,Q8NW39,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RCRO_LAMBD_Tsuboyama_2023_1ORC,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+CATR_CHLRE_Tsuboyama_2023_2AMI,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SAV1_MOUSE_Tsuboyama_2023_2YSB,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+NUSA_ECOLI_Tsuboyama_2023_1WCL,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+THO1_YEAST_Tsuboyama_2023_2WQG,P40040,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+BCHB_CHLTE_Tsuboyama_2023_2KRU,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Q13526,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,P48052,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Q99697,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+VRPI_BPT7_Tsuboyama_2023_2WNM,P03704,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SPG2_STRSG_Tsuboyama_2023_5UBS,P19909,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+MBD11_ARATH_Tsuboyama_2023_6ACV,Q9LW00,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+MAFG_MOUSE_Tsuboyama_2023_1K1V,O54790,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+PSAE_PICP2_Tsuboyama_2023_1PSE,P31969,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+OTU7A_HUMAN_Tsuboyama_2023_2L2D,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+PKN1_HUMAN_Tsuboyama_2023_1URF,Q16512,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,P29323,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+ILF3_HUMAN_Tsuboyama_2023_2L33,Q12906,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SPA_STAAU_Tsuboyama_2023_1LP1,P38507,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SR43C_ARATH_Tsuboyama_2023_2N88,O22265,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+POLG_PESV_Tsuboyama_2023_2MXD,Q9QEJ5,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SPTN1_CHICK_Tsuboyama_2023_1TUD,P07751,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+YNZC_BACSU_Tsuboyama_2023_2JVD,O31818,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+SDA_BACSU_Tsuboyama_2023_1PV0,Q7WY62,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Q8CGF7,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+YAIA_ECOLI_Tsuboyama_2023_2KVT,P08366,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+RL20_AQUAE_Tsuboyama_2023_1GYZ,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+PR40A_HUMAN_Tsuboyama_2023_1UZC,O75400,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+AMFR_HUMAN_Tsuboyama_2023_4G3O,,,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+CBX4_HUMAN_Tsuboyama_2023_2K28,O00257,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,P31689,UniProtKB exact entry name,10.1038/s41586-023-06328-6,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-023-06328-6,,,,,,,Stability
+ACE2_HUMAN_Chan_2020,,,10.1126/science.abc0870,ProteinGym assays.bib exact normalized title,https://doi.org/10.1126/science.abc0870,,,,,,,Binding affinity
+BRCA1_HUMAN_Findlay_2018,,,10.1038/s41586-018-0461-z,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41586-018-0461-z,,,,,,,Growth
+BRCA2_HUMAN_Erwood_2022_HEK293T,,,10.1038/s41587-021-01201-1,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41587-021-01201-1,,,,,,,Fitness
+F7YBW8_MESOW_Ding_2023,F7YBW8,UniProtKB exact entry name,,,,,,,,,,growth enrichment
+NPC1_HUMAN_Erwood_2022_HEK293T,O15118,UniProtKB exact entry name,10.1038/s41587-021-01201-1,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41587-021-01201-1,,,,,,,Fluorescence measurement
+NPC1_HUMAN_Erwood_2022_RPE1,O15118,UniProtKB exact entry name,10.1038/s41587-021-01201-1,ProteinGym assays.bib exact normalized title,https://doi.org/10.1038/s41587-021-01201-1,,,,,,,Fluorescence measurement
+NRAM_I33A0_Jiang_2016,,,10.1016/j.jmb.2015.11.027,ProteinGym assays.bib exact normalized title,https://doi.org/10.1016/j.jmb.2015.11.027,,,,,,,
+Q837P4_ENTFA_Meier_2023,Q837P4,accession-form ProteinGym identifier,,,,,,,,,,Drug efflux
+Q837P5_ENTFA_Meier_2023,Q837P5,accession-form ProteinGym identifier,,,,,,,,,,Drug efflux
+SPG1_STRSG_Wu_2016,P06654,UniProtKB exact entry name,10.7554/eLife.16965,ProteinGym assays.bib exact normalized title,https://doi.org/10.7554/eLife.16965,,,,,,,Binding (IgG)

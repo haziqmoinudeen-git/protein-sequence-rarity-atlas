@@ -1,0 +1,41 @@
+{
+  "n_substitution_assays": 217,
+  "n_indel_assays": 66,
+  "n_total_assays": 283,
+  "n_unique_proteins": 186,
+  "n_unique_sequences": 187,
+  "n_unique_uniprot": 186,
+  "n_total_variants": 2465767,
+  "n_single_variants": 696311,
+  "n_multi_variants": 1769456,
+  "n_proteins_single": 186,
+  "n_proteins_multi": 66,
+  "n_proteins_broad_coverage": 174,
+  "n_beta_lactamase_assays": 5,
+  "n_beta_lactamase_proteins": 2,
+  "tier_counts": {
+    "B": 176,
+    "C": 29,
+    "D": 10,
+    "A": 2
+  },
+  "tier_protein_counts": {
+    "B": 153,
+    "C": 24,
+    "D": 7,
+    "A": 2
+  },
+  "n_eligible_assays": 207,
+  "n_eligible_proteins": 179,
+  "median_length": 245.0,
+  "median_region_length": 143.0,
+  "median_position_coverage_region": 1.0,
+  "median_substitution_coverage_region": 0.9438183252563959,
+  "duplicate_groups": 17,
+  "n_duplicate_assays": 17,
+  "failed_assays": [],
+  "raw_checks_n": 20,
+  "raw_checks_median_spearman": 1.0,
+  "indel_median_functional_fraction": 0.28788149661601325,
+  "indel_total_variants": 287207
+}

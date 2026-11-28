@@ -1,0 +1,18 @@
+* text=auto
+*.csv text eol=lf
+*.tsv text eol=lf
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.svg -text whitespace=-blank-at-eol
+figures/main/FIGURE_CAPTIONS.md whitespace=-blank-at-eol
+
+# Preserve frozen scientific exports byte for byte.
+supplementary/data/*.csv -text !eol whitespace=cr-at-eol
+supplementary/SUPPLEMENTARY_TABLE_TO_DATA_MAP.csv -text !eol whitespace=cr-at-eol
+data/figure_inputs/**/*.csv -text !eol whitespace=cr-at-eol
+data/manifests/*.csv -text !eol whitespace=cr-at-eol
+data/benchmarks/*.csv -text !eol whitespace=cr-at-eol
+
+# Keep legal-code files exactly as published, including terminal newlines.
+LICENSES/*.txt -text !eol whitespace=-blank-at-eof

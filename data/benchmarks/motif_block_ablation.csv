@@ -1,0 +1,61 @@
+key,split,condition,width,target_identity,indel_burden,architecture,background,target_length,replicate,seed,suite,method,mask_fraction,n_truth_pairs,n_candidates,n_matching_candidates,discovered_pairs,passed_pairs,assigned_pairs,credited,correct_credits,truth_credits,false_credits,effective_error,first_failure
+M/negative-motif/0,development,negative-motif,0,0,0,negative,motif,4000,0,16115905295024508507,motif,Four nulls,0.06725,0,346,0,0,0,0,824,0,0,824,-824,control
+M/negative-motif/0,development,negative-motif,0,0,0,negative,motif,4000,0,16115905295024508507,motif,Fifth unmasked block-128,0.06725,0,346,0,0,0,0,824,0,0,824,-824,control
+M/negative-motif/0,development,negative-motif,0,0,0,negative,motif,4000,0,16115905295024508507,motif,Fifth motif-masked block-128,0.06725,0,346,0,0,0,0,618,0,0,618,-618,control
+M/negative-motif/1,development,negative-motif,0,0,0,negative,motif,4000,1,6508943827706931196,motif,Four nulls,0.06625,0,342,0,0,0,0,1051,0,0,1051,-1051,control
+M/negative-motif/1,development,negative-motif,0,0,0,negative,motif,4000,1,6508943827706931196,motif,Fifth unmasked block-128,0.06625,0,342,0,0,0,0,1051,0,0,1051,-1051,control
+M/negative-motif/1,development,negative-motif,0,0,0,negative,motif,4000,1,6508943827706931196,motif,Fifth motif-masked block-128,0.06625,0,342,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/2,development,negative-motif,0,0,0,negative,motif,4000,2,6108519137106236964,motif,Four nulls,0.06425,0,363,0,0,0,0,1094,0,0,1094,-1094,control
+M/negative-motif/2,development,negative-motif,0,0,0,negative,motif,4000,2,6108519137106236964,motif,Fifth unmasked block-128,0.06425,0,363,0,0,0,0,1094,0,0,1094,-1094,control
+M/negative-motif/2,development,negative-motif,0,0,0,negative,motif,4000,2,6108519137106236964,motif,Fifth motif-masked block-128,0.06425,0,363,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/3,development,negative-motif,0,0,0,negative,motif,4000,3,725585381136874190,motif,Four nulls,0.065,0,351,0,0,0,0,994,0,0,994,-994,control
+M/negative-motif/3,development,negative-motif,0,0,0,negative,motif,4000,3,725585381136874190,motif,Fifth unmasked block-128,0.065,0,351,0,0,0,0,884,0,0,884,-884,control
+M/negative-motif/3,development,negative-motif,0,0,0,negative,motif,4000,3,725585381136874190,motif,Fifth motif-masked block-128,0.065,0,351,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/4,development,negative-motif,0,0,0,negative,motif,4000,4,9267517397339917115,motif,Four nulls,0.0675,0,318,0,0,0,0,1131,0,0,1131,-1131,control
+M/negative-motif/4,development,negative-motif,0,0,0,negative,motif,4000,4,9267517397339917115,motif,Fifth unmasked block-128,0.0675,0,318,0,0,0,0,1131,0,0,1131,-1131,control
+M/negative-motif/4,development,negative-motif,0,0,0,negative,motif,4000,4,9267517397339917115,motif,Fifth motif-masked block-128,0.0675,0,318,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/5,development,negative-motif,0,0,0,negative,motif,4000,5,6374825872776626353,motif,Four nulls,0.06725,0,383,0,0,0,0,921,0,0,921,-921,control
+M/negative-motif/5,development,negative-motif,0,0,0,negative,motif,4000,5,6374825872776626353,motif,Fifth unmasked block-128,0.06725,0,383,0,0,0,0,921,0,0,921,-921,control
+M/negative-motif/5,development,negative-motif,0,0,0,negative,motif,4000,5,6374825872776626353,motif,Fifth motif-masked block-128,0.06725,0,383,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/6,development,negative-motif,0,0,0,negative,motif,4000,6,13650336291252380684,motif,Four nulls,0.07075,0,332,0,0,0,0,1031,0,0,1031,-1031,control
+M/negative-motif/6,development,negative-motif,0,0,0,negative,motif,4000,6,13650336291252380684,motif,Fifth unmasked block-128,0.07075,0,332,0,0,0,0,1027,0,0,1027,-1027,control
+M/negative-motif/6,development,negative-motif,0,0,0,negative,motif,4000,6,13650336291252380684,motif,Fifth motif-masked block-128,0.07075,0,332,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/7,development,negative-motif,0,0,0,negative,motif,4000,7,3788160295251754287,motif,Four nulls,0.06675,0,374,0,0,0,0,1006,0,0,1006,-1006,control
+M/negative-motif/7,development,negative-motif,0,0,0,negative,motif,4000,7,3788160295251754287,motif,Fifth unmasked block-128,0.06675,0,374,0,0,0,0,1006,0,0,1006,-1006,control
+M/negative-motif/7,development,negative-motif,0,0,0,negative,motif,4000,7,3788160295251754287,motif,Fifth motif-masked block-128,0.06675,0,374,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/8,development,negative-motif,0,0,0,negative,motif,4000,8,18439615299791712876,motif,Four nulls,0.068,0,352,0,0,0,0,1313,0,0,1313,-1313,control
+M/negative-motif/8,development,negative-motif,0,0,0,negative,motif,4000,8,18439615299791712876,motif,Fifth unmasked block-128,0.068,0,352,0,0,0,0,1313,0,0,1313,-1313,control
+M/negative-motif/8,development,negative-motif,0,0,0,negative,motif,4000,8,18439615299791712876,motif,Fifth motif-masked block-128,0.068,0,352,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/9,development,negative-motif,0,0,0,negative,motif,4000,9,15378773981278238727,motif,Four nulls,0.0685,0,346,0,0,0,0,909,0,0,909,-909,control
+M/negative-motif/9,development,negative-motif,0,0,0,negative,motif,4000,9,15378773981278238727,motif,Fifth unmasked block-128,0.0685,0,346,0,0,0,0,909,0,0,909,-909,control
+M/negative-motif/9,development,negative-motif,0,0,0,negative,motif,4000,9,15378773981278238727,motif,Fifth motif-masked block-128,0.0685,0,346,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/10,development,negative-motif,0,0,0,negative,motif,4000,10,188327948498851095,motif,Four nulls,0.068,0,330,0,0,0,0,657,0,0,657,-657,control
+M/negative-motif/10,development,negative-motif,0,0,0,negative,motif,4000,10,188327948498851095,motif,Fifth unmasked block-128,0.068,0,330,0,0,0,0,657,0,0,657,-657,control
+M/negative-motif/10,development,negative-motif,0,0,0,negative,motif,4000,10,188327948498851095,motif,Fifth motif-masked block-128,0.068,0,330,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/11,development,negative-motif,0,0,0,negative,motif,4000,11,14360099455396754485,motif,Four nulls,0.0715,0,361,0,0,0,0,513,0,0,513,-513,control
+M/negative-motif/11,development,negative-motif,0,0,0,negative,motif,4000,11,14360099455396754485,motif,Fifth unmasked block-128,0.0715,0,361,0,0,0,0,513,0,0,513,-513,control
+M/negative-motif/11,development,negative-motif,0,0,0,negative,motif,4000,11,14360099455396754485,motif,Fifth motif-masked block-128,0.0715,0,361,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/12,development,negative-motif,0,0,0,negative,motif,4000,12,13493233435368789535,motif,Four nulls,0.07025,0,399,0,0,0,0,947,0,0,947,-947,control
+M/negative-motif/12,development,negative-motif,0,0,0,negative,motif,4000,12,13493233435368789535,motif,Fifth unmasked block-128,0.07025,0,399,0,0,0,0,947,0,0,947,-947,control
+M/negative-motif/12,development,negative-motif,0,0,0,negative,motif,4000,12,13493233435368789535,motif,Fifth motif-masked block-128,0.07025,0,399,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/13,development,negative-motif,0,0,0,negative,motif,4000,13,1394854693666831223,motif,Four nulls,0.0655,0,355,0,0,0,0,741,0,0,741,-741,control
+M/negative-motif/13,development,negative-motif,0,0,0,negative,motif,4000,13,1394854693666831223,motif,Fifth unmasked block-128,0.0655,0,355,0,0,0,0,741,0,0,741,-741,control
+M/negative-motif/13,development,negative-motif,0,0,0,negative,motif,4000,13,1394854693666831223,motif,Fifth motif-masked block-128,0.0655,0,355,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/14,development,negative-motif,0,0,0,negative,motif,4000,14,2481989413181350178,motif,Four nulls,0.068,0,375,0,0,0,0,955,0,0,955,-955,control
+M/negative-motif/14,development,negative-motif,0,0,0,negative,motif,4000,14,2481989413181350178,motif,Fifth unmasked block-128,0.068,0,375,0,0,0,0,955,0,0,955,-955,control
+M/negative-motif/14,development,negative-motif,0,0,0,negative,motif,4000,14,2481989413181350178,motif,Fifth motif-masked block-128,0.068,0,375,0,0,0,0,639,0,0,639,-639,control
+M/negative-motif/15,development,negative-motif,0,0,0,negative,motif,4000,15,1802873072807713520,motif,Four nulls,0.07175,0,390,0,0,0,0,1280,0,0,1280,-1280,control
+M/negative-motif/15,development,negative-motif,0,0,0,negative,motif,4000,15,1802873072807713520,motif,Fifth unmasked block-128,0.07175,0,390,0,0,0,0,1280,0,0,1280,-1280,control
+M/negative-motif/15,development,negative-motif,0,0,0,negative,motif,4000,15,1802873072807713520,motif,Fifth motif-masked block-128,0.07175,0,390,0,0,0,0,660,0,0,660,-660,control
+M/negative-motif/16,development,negative-motif,0,0,0,negative,motif,4000,16,14459570762009401266,motif,Four nulls,0.06925,0,339,0,0,0,0,1140,0,0,1140,-1140,control
+M/negative-motif/16,development,negative-motif,0,0,0,negative,motif,4000,16,14459570762009401266,motif,Fifth unmasked block-128,0.06925,0,339,0,0,0,0,1140,0,0,1140,-1140,control
+M/negative-motif/16,development,negative-motif,0,0,0,negative,motif,4000,16,14459570762009401266,motif,Fifth motif-masked block-128,0.06925,0,339,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/17,development,negative-motif,0,0,0,negative,motif,4000,17,13192480041510899554,motif,Four nulls,0.06725,0,352,0,0,0,0,1214,0,0,1214,-1214,control
+M/negative-motif/17,development,negative-motif,0,0,0,negative,motif,4000,17,13192480041510899554,motif,Fifth unmasked block-128,0.06725,0,352,0,0,0,0,1214,0,0,1214,-1214,control
+M/negative-motif/17,development,negative-motif,0,0,0,negative,motif,4000,17,13192480041510899554,motif,Fifth motif-masked block-128,0.06725,0,352,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/18,development,negative-motif,0,0,0,negative,motif,4000,18,4387771995653855678,motif,Four nulls,0.067,0,351,0,0,0,0,1119,0,0,1119,-1119,control
+M/negative-motif/18,development,negative-motif,0,0,0,negative,motif,4000,18,4387771995653855678,motif,Fifth unmasked block-128,0.067,0,351,0,0,0,0,1119,0,0,1119,-1119,control
+M/negative-motif/18,development,negative-motif,0,0,0,negative,motif,4000,18,4387771995653855678,motif,Fifth motif-masked block-128,0.067,0,351,0,0,0,0,0,0,0,0,0,control
+M/negative-motif/19,development,negative-motif,0,0,0,negative,motif,4000,19,14550031754525507134,motif,Four nulls,0.068,0,333,0,0,0,0,1108,0,0,1108,-1108,control
+M/negative-motif/19,development,negative-motif,0,0,0,negative,motif,4000,19,14550031754525507134,motif,Fifth unmasked block-128,0.068,0,333,0,0,0,0,1108,0,0,1108,-1108,control
+M/negative-motif/19,development,negative-motif,0,0,0,negative,motif,4000,19,14550031754525507134,motif,Fifth motif-masked block-128,0.068,0,333,0,0,0,0,664,0,0,664,-664,control

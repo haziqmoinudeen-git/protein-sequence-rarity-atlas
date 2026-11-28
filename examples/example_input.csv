@@ -1,0 +1,9 @@
+mutant,DMS_score,DMS_score_bin
+A1C,0.9,1
+A1D,0.2,0
+A1E,0.6,1
+A1F,0.1,0
+C2A,0.8,1
+C2D,0.3,0
+C2E,0.4,0
+C2F,0.7,1

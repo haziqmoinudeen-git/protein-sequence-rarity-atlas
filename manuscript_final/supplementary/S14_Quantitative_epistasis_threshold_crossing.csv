@@ -1,0 +1,1268 @@
+assay_id,null_model,margin_fold,margin_score,uncertainty_rule,both_singles_pass,classification,n,n_discordant,conditional_fraction
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.0,0.0,Cutoff margin,True,Additional restrictive departure,141,222,0.6351351351351351
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.0,0.0,Cutoff margin,True,Ambiguous,65,222,0.2927927927927928
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.0,0.0,Cutoff margin,True,Expected cumulative loss,16,222,0.07207207207207207
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.0,0.0,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin,True,Additional restrictive departure,140,222,0.6306306306306306
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin,True,Ambiguous,68,222,0.3063063063063063
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin,True,Expected cumulative loss,14,222,0.06306306306306306
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin and source spread,True,Ambiguous,221,222,0.9954954954954955
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin and source spread,True,Additional restrictive departure,1,222,0.0045045045045045045
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.1,0.04139268515822507,Cutoff margin and source spread,False,Ambiguous,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.25,0.0969100130080564,Cutoff margin,True,Additional restrictive departure,135,222,0.6081081081081081
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.25,0.0969100130080564,Cutoff margin,True,Ambiguous,76,222,0.34234234234234234
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.25,0.0969100130080564,Cutoff margin,True,Expected cumulative loss,11,222,0.04954954954954955
+GFP_AEQVI_Sarkisyan_2016,Log additive,1.25,0.0969100130080564,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.0,0.0,Cutoff margin,True,Additional restrictive departure,141,222,0.6351351351351351
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.0,0.0,Cutoff margin,True,Ambiguous,65,222,0.2927927927927928
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.0,0.0,Cutoff margin,True,Expected cumulative loss,16,222,0.07207207207207207
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.0,0.0,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.1,0.04139268515822507,Cutoff margin,True,Additional restrictive departure,140,222,0.6306306306306306
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.1,0.04139268515822507,Cutoff margin,True,Ambiguous,70,222,0.3153153153153153
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.1,0.04139268515822507,Cutoff margin,True,Expected cumulative loss,12,222,0.05405405405405406
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.1,0.04139268515822507,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.25,0.0969100130080564,Cutoff margin,True,Additional restrictive departure,135,222,0.6081081081081081
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.25,0.0969100130080564,Cutoff margin,True,Ambiguous,77,222,0.34684684684684686
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.25,0.0969100130080564,Cutoff margin,True,Expected cumulative loss,10,222,0.04504504504504504
+GFP_AEQVI_Sarkisyan_2016,Background-adjusted,1.25,0.0969100130080564,Cutoff margin,False,Additional enhancing departure,3,3,1.0
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,True,Ambiguous,26454,40492,0.6533142349105996
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,True,Additional restrictive departure,11689,40492,0.28867430603576016
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,True,Expected cumulative loss,2349,40492,0.058011459053640226
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,False,Expected retention,5570,11929,0.46692933188029173
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,False,Ambiguous,4591,11929,0.3848604241763769
+SPG1_STRSG_Olson_2014,Log additive,1.0,0.0,Cutoff margin,False,Additional enhancing departure,1768,11929,0.14821024394333138
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,True,Ambiguous,29359,40492,0.7250568013434753
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,True,Additional restrictive departure,9258,40492,0.22863775560604563
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,True,Expected cumulative loss,1875,40492,0.04630544305047911
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,False,Ambiguous,6111,11929,0.5122809958923632
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,False,Expected retention,4496,11929,0.37689663844412774
+SPG1_STRSG_Olson_2014,Log additive,1.1,0.09531017980432493,Cutoff margin,False,Additional enhancing departure,1322,11929,0.1108223656635091
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,True,Ambiguous,32802,40492,0.8100859429023017
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,True,Additional restrictive departure,6403,40492,0.15813000098784946
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,True,Expected cumulative loss,1287,40492,0.03178405610984886
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,False,Ambiguous,7768,11929,0.6511861849274876
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,False,Expected retention,3275,11929,0.274541034453852
+SPG1_STRSG_Olson_2014,Log additive,1.25,0.22314355131420976,Cutoff margin,False,Additional enhancing departure,886,11929,0.07427278061866041
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,True,Ambiguous,26454,40492,0.6533142349105996
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,True,Additional restrictive departure,11689,40492,0.28867430603576016
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,True,Expected cumulative loss,2349,40492,0.058011459053640226
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,False,Expected retention,5570,11929,0.46692933188029173
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,False,Ambiguous,4591,11929,0.3848604241763769
+SPG1_STRSG_Olson_2014,Floor-censored,1.0,0.0,Cutoff margin,False,Additional enhancing departure,1768,11929,0.14821024394333138
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,True,Ambiguous,29359,40492,0.7250568013434753
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,True,Additional restrictive departure,9258,40492,0.22863775560604563
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,True,Expected cumulative loss,1875,40492,0.04630544305047911
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,False,Ambiguous,6111,11929,0.5122809958923632
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,False,Expected retention,4496,11929,0.37689663844412774
+SPG1_STRSG_Olson_2014,Floor-censored,1.1,0.09531017980432493,Cutoff margin,False,Additional enhancing departure,1322,11929,0.1108223656635091
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,True,Ambiguous,32802,40492,0.8100859429023017
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,True,Additional restrictive departure,6403,40492,0.15813000098784946
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,True,Expected cumulative loss,1287,40492,0.03178405610984886
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,False,Ambiguous,7768,11929,0.6511861849274876
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,False,Expected retention,3275,11929,0.274541034453852
+SPG1_STRSG_Olson_2014,Floor-censored,1.25,0.22314355131420976,Cutoff margin,False,Additional enhancing departure,886,11929,0.07427278061866041
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,12,14,0.8571428571428571
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,727,727,1.0
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,10,14,0.7142857142857143
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,656,727,0.9023383768913342
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,71,727,0.09766162310866575
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,9,14,0.6428571428571429
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,4,14,0.2857142857142857
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,1,14,0.07142857142857142
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,558,727,0.7675378266850069
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,169,727,0.2324621733149931
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,12,14,0.8571428571428571
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,422,727,0.5804676753782668
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,305,727,0.4195323246217332
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,10,14,0.7142857142857143
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,2,14,0.14285714285714285
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,435,727,0.5983493810178817
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,292,727,0.4016506189821183
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,9,14,0.6428571428571429
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,4,14,0.2857142857142857
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,1,14,0.07142857142857142
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,464,727,0.6382393397524071
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,263,727,0.36176066024759285
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,128,196,0.6530612244897959
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,68,196,0.3469387755102041
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,39,60,0.65
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.0,Cutoff margin,False,Expected retention,21,60,0.35
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,99,196,0.5051020408163265
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,49,196,0.25
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,48,196,0.24489795918367346
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,37,60,0.6166666666666667
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,False,Expected retention,14,60,0.23333333333333334
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,9,60,0.15
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,104,196,0.5306122448979592
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,62,196,0.3163265306122449
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,30,196,0.15306122448979592
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,27,60,0.45
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,23,60,0.38333333333333336
+BBC1_YEAST_Tsuboyama_2023_1TG0,Additive stability change,,0.25,Cutoff margin,False,Expected retention,10,60,0.16666666666666666
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,128,196,0.6530612244897959
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,68,196,0.3469387755102041
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,26,60,0.43333333333333335
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,21,60,0.35
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,13,60,0.21666666666666667
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,99,196,0.5051020408163265
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,49,196,0.25
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,48,196,0.24489795918367346
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,24,60,0.4
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,22,60,0.36666666666666664
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,14,60,0.23333333333333334
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,104,196,0.5306122448979592
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,62,196,0.3163265306122449
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,30,196,0.15306122448979592
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,31,60,0.5166666666666667
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,19,60,0.31666666666666665
+BBC1_YEAST_Tsuboyama_2023_1TG0,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,10,60,0.16666666666666666
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,98,111,0.8828828828828829
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,13,111,0.11711711711711711
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,24,32,0.75
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.0,Cutoff margin,False,Expected retention,8,32,0.25
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,80,111,0.7207207207207207
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,29,111,0.26126126126126126
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,2,111,0.018018018018018018
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,13,32,0.40625
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,11,32,0.34375
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.1,Cutoff margin,False,Expected retention,8,32,0.25
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,66,111,0.5945945945945946
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,45,111,0.40540540540540543
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,21,32,0.65625
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.25,Cutoff margin,False,Expected retention,8,32,0.25
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,3,32,0.09375
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,98,111,0.8828828828828829
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,13,111,0.11711711711711711
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,22,32,0.6875
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,10,32,0.3125
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,80,111,0.7207207207207207
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,29,111,0.26126126126126126
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,2,111,0.018018018018018018
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,19,32,0.59375
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,13,32,0.40625
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,66,111,0.5945945945945946
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,45,111,0.40540540540540543
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,29,32,0.90625
+BCHB_CHLTE_Tsuboyama_2023_2KRU,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,3,32,0.09375
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,3,3,1.0
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,10,14,0.7142857142857143
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.0,Cutoff margin,False,Expected retention,4,14,0.2857142857142857
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,2,3,0.6666666666666666
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,1,3,0.3333333333333333
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,7,14,0.5
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,5,14,0.35714285714285715
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.1,Cutoff margin,False,Expected retention,2,14,0.14285714285714285
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,11,14,0.7857142857142857
+CATR_CHLRE_Tsuboyama_2023_2AMI,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,3,14,0.21428571428571427
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,3,3,1.0
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,10,14,0.7142857142857143
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,4,14,0.2857142857142857
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,2,3,0.6666666666666666
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,1,3,0.3333333333333333
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,7,14,0.5
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,5,14,0.35714285714285715
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,2,14,0.14285714285714285
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,11,14,0.7857142857142857
+CATR_CHLRE_Tsuboyama_2023_2AMI,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,3,14,0.21428571428571427
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,4,5,0.8
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.0,Cutoff margin,False,Expected retention,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,3,5,0.6
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,3,5,0.6
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,2,5,0.4
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,2,5,0.4
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,2,5,0.4
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,3,5,0.6
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,5,0.2
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,5,5,1.0
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,69,96,0.71875
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,27,96,0.28125
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,178,194,0.9175257731958762
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.0,Cutoff margin,False,Expected retention,16,194,0.08247422680412371
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,56,96,0.5833333333333334
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,30,96,0.3125
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,10,96,0.10416666666666667
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,145,194,0.7474226804123711
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,37,194,0.19072164948453607
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.1,Cutoff margin,False,Expected retention,12,194,0.061855670103092786
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,48,96,0.5
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,47,96,0.4895833333333333
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,1,96,0.010416666666666666
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,106,194,0.5463917525773195
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,81,194,0.4175257731958763
+CBX4_HUMAN_Tsuboyama_2023_2K28,Additive stability change,,0.25,Cutoff margin,False,Expected retention,7,194,0.03608247422680412
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,69,96,0.71875
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,27,96,0.28125
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,139,194,0.7164948453608248
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,39,194,0.20103092783505155
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,16,194,0.08247422680412371
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,56,96,0.5833333333333334
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,30,96,0.3125
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,10,96,0.10416666666666667
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,117,194,0.6030927835051546
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,65,194,0.33505154639175255
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,12,194,0.061855670103092786
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,48,96,0.5
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,47,96,0.4895833333333333
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,1,96,0.010416666666666666
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,96,194,0.4948453608247423
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,91,194,0.4690721649484536
+CBX4_HUMAN_Tsuboyama_2023_2K28,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,7,194,0.03608247422680412
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,106,120,0.8833333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,14,120,0.11666666666666667
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,79,85,0.9294117647058824
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.0,Cutoff margin,False,Expected retention,6,85,0.07058823529411765
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,85,120,0.7083333333333334
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,34,120,0.2833333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,120,0.008333333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,45,85,0.5294117647058824
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,39,85,0.4588235294117647
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,85,0.011764705882352941
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,71,120,0.5916666666666667
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,49,120,0.4083333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,70,85,0.8235294117647058
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,14,85,0.16470588235294117
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,85,0.011764705882352941
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,106,120,0.8833333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,14,120,0.11666666666666667
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,79,85,0.9294117647058824
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,6,85,0.07058823529411765
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,85,120,0.7083333333333334
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,34,120,0.2833333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,120,0.008333333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,45,85,0.5294117647058824
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,39,85,0.4588235294117647
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,85,0.011764705882352941
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,71,120,0.5916666666666667
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,49,120,0.4083333333333333
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,70,85,0.8235294117647058
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,14,85,0.16470588235294117
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,85,0.011764705882352941
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,38,48,0.7916666666666666
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,10,48,0.20833333333333334
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,85,89,0.9550561797752809
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.0,Cutoff margin,False,Expected retention,4,89,0.0449438202247191
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,27,48,0.5625
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,17,48,0.3541666666666667
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,4,48,0.08333333333333333
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,76,89,0.8539325842696629
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,11,89,0.12359550561797752
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.1,Cutoff margin,False,Expected retention,2,89,0.02247191011235955
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,31,48,0.6458333333333334
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,17,48,0.3541666666666667
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,54,89,0.6067415730337079
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,34,89,0.38202247191011235
+CUE1_YEAST_Tsuboyama_2023_2MYX,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,89,0.011235955056179775
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,38,48,0.7916666666666666
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,10,48,0.20833333333333334
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,58,89,0.651685393258427
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,27,89,0.30337078651685395
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,4,89,0.0449438202247191
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,27,48,0.5625
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,17,48,0.3541666666666667
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,4,48,0.08333333333333333
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,53,89,0.5955056179775281
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,34,89,0.38202247191011235
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,2,89,0.02247191011235955
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,31,48,0.6458333333333334
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,17,48,0.3541666666666667
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,54,89,0.6067415730337079
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,34,89,0.38202247191011235
+CUE1_YEAST_Tsuboyama_2023_2MYX,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,89,0.011235955056179775
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,254,265,0.9584905660377359
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,11,265,0.04150943396226415
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,6,6,1.0
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,239,265,0.9018867924528302
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,21,265,0.07924528301886792
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,5,265,0.018867924528301886
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,4,6,0.6666666666666666
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,2,6,0.3333333333333333
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,201,265,0.7584905660377359
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,64,265,0.24150943396226415
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,4,6,0.6666666666666666
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,2,6,0.3333333333333333
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,254,265,0.9584905660377359
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,11,265,0.04150943396226415
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,6,6,1.0
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,239,265,0.9018867924528302
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,21,265,0.07924528301886792
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,5,265,0.018867924528301886
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,4,6,0.6666666666666666
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,2,6,0.3333333333333333
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,201,265,0.7584905660377359
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,64,265,0.24150943396226415
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,4,6,0.6666666666666666
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,2,6,0.3333333333333333
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,82,92,0.8913043478260869
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,10,92,0.10869565217391304
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,247,294,0.8401360544217688
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.0,Cutoff margin,False,Expected retention,47,294,0.1598639455782313
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,59,92,0.6413043478260869
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,29,92,0.31521739130434784
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,4,92,0.043478260869565216
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,193,294,0.6564625850340136
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,68,294,0.23129251700680273
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.1,Cutoff margin,False,Expected retention,33,294,0.11224489795918367
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,63,92,0.6847826086956522
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,29,92,0.31521739130434784
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,145,294,0.4931972789115646
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,125,294,0.42517006802721086
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Additive stability change,,0.25,Cutoff margin,False,Expected retention,24,294,0.08163265306122448
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,82,92,0.8913043478260869
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,10,92,0.10869565217391304
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,210,294,0.7142857142857143
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,47,294,0.1598639455782313
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,37,294,0.12585034013605442
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,59,92,0.6413043478260869
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,29,92,0.31521739130434784
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,4,92,0.043478260869565216
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,167,294,0.5680272108843537
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,94,294,0.3197278911564626
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,33,294,0.11224489795918367
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,63,92,0.6847826086956522
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,29,92,0.31521739130434784
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,157,294,0.5340136054421769
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,113,294,0.3843537414965986
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,24,294,0.08163265306122448
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,22,25,0.88
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,3,25,0.12
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,19,21,0.9047619047619048
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.0,Cutoff margin,False,Expected retention,2,21,0.09523809523809523
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,14,25,0.56
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,8,25,0.32
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,3,25,0.12
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,14,21,0.6666666666666666
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,5,21,0.23809523809523808
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.1,Cutoff margin,False,Expected retention,2,21,0.09523809523809523
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,14,25,0.56
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,10,25,0.4
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,1,25,0.04
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,11,21,0.5238095238095238
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,10,21,0.47619047619047616
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,22,25,0.88
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,3,25,0.12
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,18,21,0.8571428571428571
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,2,21,0.09523809523809523
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,21,0.047619047619047616
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,14,25,0.56
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,8,25,0.32
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,3,25,0.12
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,13,21,0.6190476190476191
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,6,21,0.2857142857142857
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,2,21,0.09523809523809523
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,14,25,0.56
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,10,25,0.4
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,1,25,0.04
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,11,21,0.5238095238095238
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,10,21,0.47619047619047616
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,15,21,0.7142857142857143
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,6,21,0.2857142857142857
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,76,97,0.7835051546391752
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.0,Cutoff margin,False,Expected retention,21,97,0.21649484536082475
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,9,21,0.42857142857142855
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,7,21,0.3333333333333333
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,5,21,0.23809523809523808
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,52,97,0.5360824742268041
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,30,97,0.30927835051546393
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.1,Cutoff margin,False,Expected retention,15,97,0.15463917525773196
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,20,21,0.9523809523809523
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,1,21,0.047619047619047616
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,57,97,0.5876288659793815
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,29,97,0.29896907216494845
+FECA_ECOLI_Tsuboyama_2023_2D1U,Additive stability change,,0.25,Cutoff margin,False,Expected retention,11,97,0.1134020618556701
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,15,21,0.7142857142857143
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,6,21,0.2857142857142857
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,67,97,0.6907216494845361
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,21,97,0.21649484536082475
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,9,97,0.09278350515463918
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,9,21,0.42857142857142855
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,7,21,0.3333333333333333
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,5,21,0.23809523809523808
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,47,97,0.4845360824742268
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,35,97,0.36082474226804123
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,15,97,0.15463917525773196
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,20,21,0.9523809523809523
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,1,21,0.047619047619047616
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,61,97,0.6288659793814433
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,25,97,0.25773195876288657
+FECA_ECOLI_Tsuboyama_2023_2D1U,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,11,97,0.1134020618556701
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,26,38,0.6842105263157895
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,12,38,0.3157894736842105
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,84,136,0.6176470588235294
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.0,Cutoff margin,False,Expected retention,52,136,0.38235294117647056
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,18,38,0.47368421052631576
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,16,38,0.42105263157894735
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,4,38,0.10526315789473684
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,49,136,0.3602941176470588
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,46,136,0.3382352941176471
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.1,Cutoff margin,False,Expected retention,41,136,0.3014705882352941
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,30,38,0.7894736842105263
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,8,38,0.21052631578947367
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,98,136,0.7205882352941176
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,20,136,0.14705882352941177
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Additive stability change,,0.25,Cutoff margin,False,Expected retention,18,136,0.1323529411764706
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,26,38,0.6842105263157895
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,12,38,0.3157894736842105
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,83,136,0.6102941176470589
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,52,136,0.38235294117647056
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,136,0.007352941176470588
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,18,38,0.47368421052631576
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,16,38,0.42105263157894735
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,4,38,0.10526315789473684
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,49,136,0.3602941176470588
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,46,136,0.3382352941176471
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,41,136,0.3014705882352941
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,30,38,0.7894736842105263
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,8,38,0.21052631578947367
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,98,136,0.7205882352941176
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,20,136,0.14705882352941177
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,18,136,0.1323529411764706
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,81,82,0.9878048780487805
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,82,0.012195121951219513
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,113,157,0.7197452229299363
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.0,Cutoff margin,False,Expected retention,44,157,0.2802547770700637
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,58,82,0.7073170731707317
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,24,82,0.2926829268292683
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,78,157,0.4968152866242038
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,41,157,0.2611464968152866
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.1,Cutoff margin,False,Expected retention,38,157,0.24203821656050956
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,60,82,0.7317073170731707
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,22,82,0.2682926829268293
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,88,157,0.5605095541401274
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,42,157,0.267515923566879
+ISDH_STAAW_Tsuboyama_2023_2LHR,Additive stability change,,0.25,Cutoff margin,False,Expected retention,27,157,0.17197452229299362
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,81,82,0.9878048780487805
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,82,0.012195121951219513
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,111,157,0.7070063694267515
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,31,157,0.19745222929936307
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,15,157,0.09554140127388536
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,58,82,0.7073170731707317
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,24,82,0.2926829268292683
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,76,157,0.4840764331210191
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,56,157,0.35668789808917195
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,25,157,0.1592356687898089
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,60,82,0.7317073170731707
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,22,82,0.2682926829268293
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,101,157,0.643312101910828
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,41,157,0.2611464968152866
+ISDH_STAAW_Tsuboyama_2023_2LHR,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,15,157,0.09554140127388536
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,25,28,0.8928571428571429
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,3,28,0.10714285714285714
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,4,4,1.0
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,24,28,0.8571428571428571
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,28,0.07142857142857142
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,2,28,0.07142857142857142
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,2,4,0.5
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,2,4,0.5
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,16,28,0.5714285714285714
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,12,28,0.42857142857142855
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,3,4,0.75
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,1,4,0.25
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,25,28,0.8928571428571429
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,3,28,0.10714285714285714
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,4,4,1.0
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,24,28,0.8571428571428571
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,28,0.07142857142857142
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,2,28,0.07142857142857142
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,2,4,0.5
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,2,4,0.5
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,16,28,0.5714285714285714
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,12,28,0.42857142857142855
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,3,4,0.75
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,4,0.25
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,134,152,0.881578947368421
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,18,152,0.11842105263157894
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,17,20,0.85
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.0,Cutoff margin,False,Expected retention,3,20,0.15
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,118,152,0.7763157894736842
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,25,152,0.16447368421052633
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,9,152,0.05921052631578947
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,14,20,0.7
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,5,20,0.25
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,20,0.05
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,98,152,0.6447368421052632
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,54,152,0.35526315789473684
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,11,20,0.55
+MBD11_ARATH_Tsuboyama_2023_6ACV,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,9,20,0.45
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,133,152,0.875
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,18,152,0.11842105263157894
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,True,Ambiguous,1,152,0.006578947368421052
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,16,20,0.8
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,3,20,0.15
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,20,0.05
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,117,152,0.7697368421052632
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,26,152,0.17105263157894737
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,9,152,0.05921052631578947
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,14,20,0.7
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,5,20,0.25
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,20,0.05
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,97,152,0.6381578947368421
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,55,152,0.3618421052631579
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,11,20,0.55
+MBD11_ARATH_Tsuboyama_2023_6ACV,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,9,20,0.45
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,81,105,0.7714285714285715
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,24,105,0.22857142857142856
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,104,150,0.6933333333333334
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.0,Cutoff margin,False,Expected retention,46,150,0.30666666666666664
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,65,105,0.6190476190476191
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,30,105,0.2857142857142857
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,10,105,0.09523809523809523
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,75,150,0.5
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,39,150,0.26
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.1,Cutoff margin,False,Expected retention,36,150,0.24
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,61,105,0.580952380952381
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,40,105,0.38095238095238093
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,4,105,0.0380952380952381
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,76,150,0.5066666666666667
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,46,150,0.30666666666666664
+MYO3_YEAST_Tsuboyama_2023_2BTT,Additive stability change,,0.25,Cutoff margin,False,Expected retention,28,150,0.18666666666666668
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,81,105,0.7714285714285715
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,24,105,0.22857142857142856
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,86,150,0.5733333333333334
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,46,150,0.30666666666666664
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,18,150,0.12
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,65,105,0.6190476190476191
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,30,105,0.2857142857142857
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,10,105,0.09523809523809523
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,62,150,0.41333333333333333
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,52,150,0.3466666666666667
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,36,150,0.24
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,61,105,0.580952380952381
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,40,105,0.38095238095238093
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,4,105,0.0380952380952381
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,80,150,0.5333333333333333
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,42,150,0.28
+MYO3_YEAST_Tsuboyama_2023_2BTT,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,28,150,0.18666666666666668
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,5,9,0.5555555555555556
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,4,9,0.4444444444444444
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,61,63,0.9682539682539683
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.0,Cutoff margin,False,Expected retention,2,63,0.031746031746031744
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,6,9,0.6666666666666666
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,3,9,0.3333333333333333
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,32,63,0.5079365079365079
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,31,63,0.49206349206349204
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,9,9,1.0
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,54,63,0.8571428571428571
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,9,63,0.14285714285714285
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,5,9,0.5555555555555556
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,4,9,0.4444444444444444
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,61,63,0.9682539682539683
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,2,63,0.031746031746031744
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,6,9,0.6666666666666666
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,3,9,0.3333333333333333
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,32,63,0.5079365079365079
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,31,63,0.49206349206349204
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,9,9,1.0
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,54,63,0.8571428571428571
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,9,63,0.14285714285714285
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,64,66,0.9696969696969697
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,2,66,0.030303030303030304
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,3,5,0.6
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.0,Cutoff margin,False,Expected retention,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,55,66,0.8333333333333334
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,11,66,0.16666666666666666
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.1,Cutoff margin,False,Expected retention,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,1,5,0.2
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,40,66,0.6060606060606061
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,26,66,0.3939393939393939
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,4,5,0.8
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,5,0.2
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,64,66,0.9696969696969697
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,2,66,0.030303030303030304
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,3,5,0.6
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,55,66,0.8333333333333334
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,11,66,0.16666666666666666
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,2,5,0.4
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,1,5,0.2
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,40,66,0.6060606060606061
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,26,66,0.3939393939393939
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,4,5,0.8
+NUSA_ECOLI_Tsuboyama_2023_1WCL,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,5,0.2
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,40,40,1.0
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,29,40,0.725
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,11,40,0.275
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,22,40,0.55
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,18,40,0.45
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,40,40,1.0
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,29,40,0.725
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,11,40,0.275
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,22,40,0.55
+NUSG_MYCTU_Tsuboyama_2023_2MI6,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,18,40,0.45
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,55,63,0.873015873015873
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,8,63,0.12698412698412698
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,18,21,0.8571428571428571
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.0,Cutoff margin,False,Expected retention,3,21,0.14285714285714285
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,42,63,0.6666666666666666
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,21,63,0.3333333333333333
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,11,21,0.5238095238095238
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,9,21,0.42857142857142855
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,21,0.047619047619047616
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,38,63,0.6031746031746031
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,25,63,0.3968253968253968
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,17,21,0.8095238095238095
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,4,21,0.19047619047619047
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,55,63,0.873015873015873
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,8,63,0.12698412698412698
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,18,21,0.8571428571428571
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,3,21,0.14285714285714285
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,42,63,0.6666666666666666
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,21,63,0.3333333333333333
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,11,21,0.5238095238095238
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,9,21,0.42857142857142855
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,21,0.047619047619047616
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,38,63,0.6031746031746031
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,25,63,0.3968253968253968
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,17,21,0.8095238095238095
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,4,21,0.19047619047619047
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,28,42,0.6666666666666666
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,14,42,0.3333333333333333
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.0,Cutoff margin,False,Expected retention,46,68,0.6764705882352942
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,22,68,0.3235294117647059
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,34,42,0.8095238095238095
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,7,42,0.16666666666666666
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,42,0.023809523809523808
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,43,68,0.6323529411764706
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,False,Expected retention,18,68,0.2647058823529412
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,7,68,0.10294117647058823
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,40,42,0.9523809523809523
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,2,42,0.047619047619047616
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,66,68,0.9705882352941176
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,68,0.014705882352941176
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,1,68,0.014705882352941176
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,28,42,0.6666666666666666
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,14,42,0.3333333333333333
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,46,68,0.6764705882352942
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,22,68,0.3235294117647059
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,34,42,0.8095238095238095
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,7,42,0.16666666666666666
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,42,0.023809523809523808
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,43,68,0.6323529411764706
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,18,68,0.2647058823529412
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,7,68,0.10294117647058823
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,40,42,0.9523809523809523
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,2,42,0.047619047619047616
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,66,68,0.9705882352941176
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,68,0.014705882352941176
+ODP2_GEOSE_Tsuboyama_2023_1W4G,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,68,0.014705882352941176
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,6,9,0.6666666666666666
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.0,Cutoff margin,False,Expected retention,3,9,0.3333333333333333
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,5,9,0.5555555555555556
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.1,Cutoff margin,False,Expected retention,3,9,0.3333333333333333
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,1,9,0.1111111111111111
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,6,9,0.6666666666666666
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,3,9,0.3333333333333333
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,5,9,0.5555555555555556
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,3,9,0.3333333333333333
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,1,9,0.1111111111111111
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,232,234,0.9914529914529915
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.0,Cutoff margin,False,Expected retention,2,234,0.008547008547008548
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,188,234,0.8034188034188035
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,44,234,0.18803418803418803
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.1,Cutoff margin,False,Expected retention,2,234,0.008547008547008548
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,138,234,0.5897435897435898
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,95,234,0.405982905982906
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,234,0.004273504273504274
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,158,234,0.6752136752136753
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,74,234,0.3162393162393162
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,2,234,0.008547008547008548
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,136,234,0.5811965811965812
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,96,234,0.41025641025641024
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,2,234,0.008547008547008548
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,120,234,0.5128205128205128
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,113,234,0.4829059829059829
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,234,0.004273504273504274
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,279,298,0.9362416107382551
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,19,298,0.06375838926174497
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,180,180,1.0
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,238,298,0.7986577181208053
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,52,298,0.174496644295302
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,8,298,0.026845637583892617
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,123,180,0.6833333333333333
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,57,180,0.31666666666666665
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,179,298,0.6006711409395973
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,118,298,0.3959731543624161
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,1,298,0.003355704697986577
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,115,180,0.6388888888888888
+POLG_PESV_Tsuboyama_2023_2MXD,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,65,180,0.3611111111111111
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,279,298,0.9362416107382551
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,19,298,0.06375838926174497
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,178,180,0.9888888888888889
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,2,180,0.011111111111111112
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,238,298,0.7986577181208053
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,52,298,0.174496644295302
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,8,298,0.026845637583892617
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,122,180,0.6777777777777778
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,58,180,0.32222222222222224
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,179,298,0.6006711409395973
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,118,298,0.3959731543624161
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,1,298,0.003355704697986577
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,116,180,0.6444444444444445
+POLG_PESV_Tsuboyama_2023_2MXD,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,64,180,0.35555555555555557
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,32,36,0.8888888888888888
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,4,36,0.1111111111111111
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,54,54,1.0
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,27,36,0.75
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,8,36,0.2222222222222222
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,36,0.027777777777777776
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,30,54,0.5555555555555556
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,24,54,0.4444444444444444
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,18,36,0.5
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,17,36,0.4722222222222222
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,1,36,0.027777777777777776
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,41,54,0.7592592592592593
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,13,54,0.24074074074074073
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,32,36,0.8888888888888888
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,4,36,0.1111111111111111
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,33,54,0.6111111111111112
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,21,54,0.3888888888888889
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,27,36,0.75
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,8,36,0.2222222222222222
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,36,0.027777777777777776
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,40,54,0.7407407407407407
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,14,54,0.25925925925925924
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,18,36,0.5
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,17,36,0.4722222222222222
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,1,36,0.027777777777777776
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,48,54,0.8888888888888888
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,6,54,0.1111111111111111
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,31,32,0.96875
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.0,Cutoff margin,False,Expected retention,1,32,0.03125
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,24,32,0.75
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,8,32,0.25
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,18,32,0.5625
+PSAE_PICP2_Tsuboyama_2023_1PSE,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,14,32,0.4375
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,24,32,0.75
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,7,32,0.21875
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,1,32,0.03125
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,17,32,0.53125
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,15,32,0.46875
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,18,32,0.5625
+PSAE_PICP2_Tsuboyama_2023_1PSE,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,14,32,0.4375
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,2,2,1.0
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,2,2,1.0
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,1,2,0.5
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,2,3,0.6666666666666666
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,3,0.3333333333333333
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,86,99,0.8686868686868687
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.0,Cutoff margin,False,Expected retention,13,99,0.13131313131313133
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,3,0.3333333333333333
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,55,99,0.5555555555555556
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,38,99,0.3838383838383838
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.1,Cutoff margin,False,Expected retention,6,99,0.06060606060606061
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,3,3,1.0
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,83,99,0.8383838383838383
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,16,99,0.16161616161616163
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,2,3,0.6666666666666666
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,3,0.3333333333333333
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,86,99,0.8686868686868687
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,13,99,0.13131313131313133
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,3,0.3333333333333333
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,55,99,0.5555555555555556
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,38,99,0.3838383838383838
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,6,99,0.06060606060606061
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,3,3,1.0
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,83,99,0.8383838383838383
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,16,99,0.16161616161616163
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,42,45,0.9333333333333333
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.0,Cutoff margin,False,Expected retention,3,45,0.06666666666666667
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,34,45,0.7555555555555555
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,10,45,0.2222222222222222
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,45,0.022222222222222223
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,27,45,0.6
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,17,45,0.37777777777777777
+RCD1_ARATH_Tsuboyama_2023_5OAO,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,45,0.022222222222222223
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,21,45,0.4666666666666667
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,21,45,0.4666666666666667
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,3,45,0.06666666666666667
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,27,45,0.6
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,17,45,0.37777777777777777
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,45,0.022222222222222223
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,1,1,1.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,32,45,0.7111111111111111
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,12,45,0.26666666666666666
+RCD1_ARATH_Tsuboyama_2023_5OAO,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,45,0.022222222222222223
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,11,12,0.9166666666666666
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,12,0.08333333333333333
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,163,165,0.9878787878787879
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.0,Cutoff margin,False,Expected retention,2,165,0.012121212121212121
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,6,12,0.5
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,6,12,0.5
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,123,165,0.7454545454545455
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,42,165,0.2545454545454545
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,9,12,0.75
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,3,12,0.25
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,106,165,0.6424242424242425
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,59,165,0.3575757575757576
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,11,12,0.9166666666666666
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,12,0.08333333333333333
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,162,165,0.9818181818181818
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,2,165,0.012121212121212121
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,165,0.006060606060606061
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,6,12,0.5
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,6,12,0.5
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,122,165,0.7393939393939394
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,43,165,0.2606060606060606
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,9,12,0.75
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,3,12,0.25
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,107,165,0.6484848484848484
+RCRO_LAMBD_Tsuboyama_2023_1ORC,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,58,165,0.3515151515151515
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,5,8,0.625
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,3,8,0.375
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,16,30,0.5333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.0,Cutoff margin,False,Expected retention,14,30,0.4666666666666667
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,2,8,0.25
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,8,0.25
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,12,30,0.4
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,False,Expected retention,9,30,0.3
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,9,30,0.3
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,19,30,0.6333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,6,30,0.2
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Additive stability change,,0.25,Cutoff margin,False,Expected retention,5,30,0.16666666666666666
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,5,8,0.625
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,3,8,0.375
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,16,30,0.5333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,10,30,0.3333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,4,30,0.13333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,2,8,0.25
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,8,0.25
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,12,30,0.4
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,12,30,0.4
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,6,30,0.2
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,4,8,0.5
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,22,30,0.7333333333333333
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,6,30,0.2
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,2,30,0.06666666666666667
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,115,128,0.8984375
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.0,Cutoff margin,False,Expected retention,13,128,0.1015625
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,89,128,0.6953125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,34,128,0.265625
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.1,Cutoff margin,False,Expected retention,5,128,0.0390625
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,76,128,0.59375
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,51,128,0.3984375
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,128,0.0078125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,106,128,0.828125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,13,128,0.1015625
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,9,128,0.0703125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,81,128,0.6328125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,42,128,0.328125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,5,128,0.0390625
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,81,128,0.6328125
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,46,128,0.359375
+RFAH_ECOLI_Tsuboyama_2023_2LCL,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,128,0.0078125
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,3,4,0.75
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,4,0.25
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,8,8,1.0
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,5,8,0.625
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,3,8,0.375
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,7,8,0.875
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,1,8,0.125
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,3,4,0.75
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,4,0.25
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,8,8,1.0
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,5,8,0.625
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,3,8,0.375
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,2,4,0.5
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,7,8,0.875
+RL20_AQUAE_Tsuboyama_2023_1GYZ,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,8,0.125
+RPC1_BP434_Tsuboyama_2023_1R69,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,32,32,1.0
+RPC1_BP434_Tsuboyama_2023_1R69,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,28,32,0.875
+RPC1_BP434_Tsuboyama_2023_1R69,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,4,32,0.125
+RPC1_BP434_Tsuboyama_2023_1R69,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,25,32,0.78125
+RPC1_BP434_Tsuboyama_2023_1R69,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,7,32,0.21875
+RPC1_BP434_Tsuboyama_2023_1R69,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,32,32,1.0
+RPC1_BP434_Tsuboyama_2023_1R69,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,32,32,1.0
+RPC1_BP434_Tsuboyama_2023_1R69,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,32,32,1.0
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,6,7,0.8571428571428571
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,7,0.14285714285714285
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,80,84,0.9523809523809523
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.0,Cutoff margin,False,Expected retention,4,84,0.047619047619047616
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,4,7,0.5714285714285714
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,7,0.2857142857142857
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,7,0.14285714285714285
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,56,84,0.6666666666666666
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,27,84,0.32142857142857145
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,84,0.011904761904761904
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,4,7,0.5714285714285714
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,3,7,0.42857142857142855
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,47,84,0.5595238095238095
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,36,84,0.42857142857142855
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,84,0.011904761904761904
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,6,7,0.8571428571428571
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,7,0.14285714285714285
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,74,84,0.8809523809523809
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,6,84,0.07142857142857142
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,4,84,0.047619047619047616
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,4,7,0.5714285714285714
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,7,0.2857142857142857
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,7,0.14285714285714285
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,53,84,0.6309523809523809
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,30,84,0.35714285714285715
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,84,0.011904761904761904
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,4,7,0.5714285714285714
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,3,7,0.42857142857142855
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,49,84,0.5833333333333334
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,34,84,0.40476190476190477
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,84,0.011904761904761904
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,134,138,0.9710144927536232
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,4,138,0.028985507246376812
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,9,9,1.0
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,124,138,0.8985507246376812
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,13,138,0.09420289855072464
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,138,0.007246376811594203
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,7,9,0.7777777777777778
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,2,9,0.2222222222222222
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,97,138,0.7028985507246377
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,41,138,0.2971014492753623
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+SDA_BACSU_Tsuboyama_2023_1PV0,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,134,138,0.9710144927536232
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,4,138,0.028985507246376812
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,9,9,1.0
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,124,138,0.8985507246376812
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,13,138,0.09420289855072464
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,138,0.007246376811594203
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,7,9,0.7777777777777778
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,2,9,0.2222222222222222
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,97,138,0.7028985507246377
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,41,138,0.2971014492753623
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+SDA_BACSU_Tsuboyama_2023_1PV0,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,54,65,0.8307692307692308
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,11,65,0.16923076923076924
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,78,81,0.9629629629629629
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.0,Cutoff margin,False,Expected retention,3,81,0.037037037037037035
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,38,65,0.5846153846153846
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,21,65,0.3230769230769231
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,6,65,0.09230769230769231
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,59,81,0.7283950617283951
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,21,81,0.25925925925925924
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.1,Cutoff margin,False,Expected retention,1,81,0.012345679012345678
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,49,65,0.7538461538461538
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,16,65,0.24615384615384617
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,48,81,0.5925925925925926
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,32,81,0.3950617283950617
+SPA_STAAU_Tsuboyama_2023_1LP1,Additive stability change,,0.25,Cutoff margin,False,Expected retention,1,81,0.012345679012345678
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,54,65,0.8307692307692308
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,11,65,0.16923076923076924
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,77,81,0.9506172839506173
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,3,81,0.037037037037037035
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,81,0.012345679012345678
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,38,65,0.5846153846153846
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,21,65,0.3230769230769231
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,6,65,0.09230769230769231
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,59,81,0.7283950617283951
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,21,81,0.25925925925925924
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,1,81,0.012345679012345678
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,49,65,0.7538461538461538
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,16,65,0.24615384615384617
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,48,81,0.5925925925925926
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,32,81,0.3950617283950617
+SPA_STAAU_Tsuboyama_2023_1LP1,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,1,81,0.012345679012345678
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,11,22,0.5
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.0,Cutoff margin,False,Expected retention,11,22,0.5
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,10,22,0.45454545454545453
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.1,Cutoff margin,False,Expected retention,8,22,0.36363636363636365
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,4,22,0.18181818181818182
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,14,22,0.6363636363636364
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.25,Cutoff margin,False,Expected retention,7,22,0.3181818181818182
+SPG2_STRSG_Tsuboyama_2023_5UBS,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,1,22,0.045454545454545456
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,11,22,0.5
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,11,22,0.5
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,10,22,0.45454545454545453
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,8,22,0.36363636363636365
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,4,22,0.18181818181818182
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,14,22,0.6363636363636364
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,7,22,0.3181818181818182
+SPG2_STRSG_Tsuboyama_2023_5UBS,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,22,0.045454545454545456
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,325,350,0.9285714285714286
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,25,350,0.07142857142857142
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,43,47,0.9148936170212766
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.0,Cutoff margin,False,Expected retention,4,47,0.0851063829787234
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,278,350,0.7942857142857143
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,55,350,0.15714285714285714
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,17,350,0.04857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,31,47,0.6595744680851063
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,12,47,0.2553191489361702
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.1,Cutoff margin,False,Expected retention,4,47,0.0851063829787234
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,204,350,0.5828571428571429
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,136,350,0.38857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,True,Additional restrictive departure,10,350,0.02857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,27,47,0.574468085106383
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,17,47,0.3617021276595745
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Additive stability change,,0.25,Cutoff margin,False,Expected retention,3,47,0.06382978723404255
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,325,350,0.9285714285714286
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,25,350,0.07142857142857142
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,42,47,0.8936170212765957
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,4,47,0.0851063829787234
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,47,0.02127659574468085
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,278,350,0.7942857142857143
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,55,350,0.15714285714285714
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,17,350,0.04857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,30,47,0.6382978723404256
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,13,47,0.2765957446808511
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,4,47,0.0851063829787234
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,204,350,0.5828571428571429
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,136,350,0.38857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,True,Additional restrictive departure,10,350,0.02857142857142857
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,28,47,0.5957446808510638
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,16,47,0.3404255319148936
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,3,47,0.06382978723404255
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,126,133,0.9473684210526315
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.0,Cutoff margin,False,Expected retention,7,133,0.05263157894736842
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,1,2,0.5
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,1,2,0.5
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,109,133,0.8195488721804511
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,19,133,0.14285714285714285
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.1,Cutoff margin,False,Expected retention,5,133,0.03759398496240601
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,2,2,1.0
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,87,133,0.6541353383458647
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,43,133,0.3233082706766917
+SR43C_ARATH_Tsuboyama_2023_2N88,Additive stability change,,0.25,Cutoff margin,False,Expected retention,3,133,0.022556390977443608
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,123,133,0.924812030075188
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,7,133,0.05263157894736842
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,3,133,0.022556390977443608
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,1,2,0.5
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,1,2,0.5
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,108,133,0.8120300751879699
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,20,133,0.15037593984962405
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,5,133,0.03759398496240601
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,2,2,1.0
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,86,133,0.6466165413533834
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,44,133,0.3308270676691729
+SR43C_ARATH_Tsuboyama_2023_2N88,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,3,133,0.022556390977443608
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,9,9,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,7,9,0.7777777777777778
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,2,9,0.2222222222222222
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,9,9,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,6,9,0.6666666666666666
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,3,9,0.3333333333333333
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,1,1,1.0
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,7,9,0.7777777777777778
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,2,9,0.2222222222222222
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,29,29,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,20,29,0.6896551724137931
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,9,29,0.3103448275862069
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,15,29,0.5172413793103449
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,14,29,0.4827586206896552
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,29,29,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,20,29,0.6896551724137931
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,9,29,0.3103448275862069
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,2,2,1.0
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,15,29,0.5172413793103449
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,14,29,0.4827586206896552
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,39,40,0.975
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.0,Cutoff margin,False,Expected retention,1,40,0.025
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,25,40,0.625
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,15,40,0.375
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,30,40,0.75
+THO1_YEAST_Tsuboyama_2023_2WQG,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,10,40,0.25
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,31,40,0.775
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,8,40,0.2
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,1,40,0.025
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,35,40,0.875
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,5,40,0.125
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,1,1,1.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,39,40,0.975
+THO1_YEAST_Tsuboyama_2023_2WQG,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,1,40,0.025
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,119,119,1.0
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,106,119,0.8907563025210085
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,13,119,0.1092436974789916
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,85,119,0.7142857142857143
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,34,119,0.2857142857142857
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,118,119,0.9915966386554622
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,119,0.008403361344537815
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,105,119,0.8823529411764706
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,14,119,0.11764705882352941
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,85,119,0.7142857142857143
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,34,119,0.2857142857142857
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,57,61,0.9344262295081968
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,4,61,0.06557377049180328
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,120,124,0.967741935483871
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.0,Cutoff margin,False,Expected retention,4,124,0.03225806451612903
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,40,61,0.6557377049180327
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,20,61,0.32786885245901637
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,61,0.01639344262295082
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,72,124,0.5806451612903226
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,49,124,0.3951612903225806
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.1,Cutoff margin,False,Expected retention,3,124,0.024193548387096774
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,42,61,0.6885245901639344
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,19,61,0.3114754098360656
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,76,124,0.6129032258064516
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,45,124,0.3629032258064516
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Additive stability change,,0.25,Cutoff margin,False,Expected retention,3,124,0.024193548387096774
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,57,61,0.9344262295081968
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,4,61,0.06557377049180328
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,111,124,0.8951612903225806
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,9,124,0.07258064516129033
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.0,Cutoff margin,False,Expected retention,4,124,0.03225806451612903
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,40,61,0.6557377049180327
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,20,61,0.32786885245901637
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,61,0.01639344262295082
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,65,124,0.5241935483870968
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,56,124,0.45161290322580644
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.1,Cutoff margin,False,Expected retention,3,124,0.024193548387096774
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,42,61,0.6885245901639344
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,19,61,0.3114754098360656
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,83,124,0.6693548387096774
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,38,124,0.3064516129032258
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Interior stability scores,,0.25,Cutoff margin,False,Expected retention,3,124,0.024193548387096774
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,40,55,0.7272727272727273
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,15,55,0.2727272727272727
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,2,2,1.0
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,27,55,0.4909090909090909
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,27,55,0.4909090909090909
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.1,Cutoff margin,True,Additional restrictive departure,1,55,0.01818181818181818
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,1,2,0.5
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,46,55,0.8363636363636363
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,9,55,0.16363636363636364
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,2,2,1.0
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,40,55,0.7272727272727273
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,15,55,0.2727272727272727
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,2,2,1.0
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,27,55,0.4909090909090909
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,27,55,0.4909090909090909
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.1,Cutoff margin,True,Additional restrictive departure,1,55,0.01818181818181818
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,1,2,0.5
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,1,2,0.5
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,46,55,0.8363636363636363
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,9,55,0.16363636363636364
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,2,2,1.0
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,3,3,1.0
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,30,30,1.0
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,18,30,0.6
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,12,30,0.4
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,25,30,0.8333333333333334
+VILI_CHICK_Tsuboyama_2023_1YU5,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,5,30,0.16666666666666666
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,3,3,1.0
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,29,30,0.9666666666666667
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,1,30,0.03333333333333333
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,17,30,0.5666666666666667
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,13,30,0.43333333333333335
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,2,3,0.6666666666666666
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,1,3,0.3333333333333333
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,25,30,0.8333333333333334
+VILI_CHICK_Tsuboyama_2023_1YU5,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,5,30,0.16666666666666666
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,74,75,0.9866666666666667
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,1,75,0.013333333333333334
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,79,79,1.0
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,64,75,0.8533333333333334
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,11,75,0.14666666666666667
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,67,79,0.8481012658227848
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,12,79,0.1518987341772152
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,46,75,0.6133333333333333
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,29,75,0.38666666666666666
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,52,79,0.6582278481012658
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,27,79,0.34177215189873417
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,74,75,0.9866666666666667
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,1,75,0.013333333333333334
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,69,79,0.8734177215189873
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,10,79,0.12658227848101267
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,64,75,0.8533333333333334
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,11,75,0.14666666666666667
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,58,79,0.7341772151898734
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,21,79,0.26582278481012656
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,46,75,0.6133333333333333
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,29,75,0.38666666666666666
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,44,79,0.5569620253164557
+YAIA_ECOLI_Tsuboyama_2023_2KVT,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,35,79,0.4430379746835443
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.0,Cutoff margin,True,Expected cumulative loss,24,26,0.9230769230769231
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.0,Cutoff margin,True,Additional restrictive departure,2,26,0.07692307692307693
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.0,Cutoff margin,False,Additional enhancing departure,15,15,1.0
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.1,Cutoff margin,True,Expected cumulative loss,16,26,0.6153846153846154
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.1,Cutoff margin,True,Ambiguous,10,26,0.38461538461538464
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.1,Cutoff margin,False,Additional enhancing departure,11,15,0.7333333333333333
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.1,Cutoff margin,False,Ambiguous,4,15,0.26666666666666666
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.25,Cutoff margin,True,Ambiguous,16,26,0.6153846153846154
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.25,Cutoff margin,True,Expected cumulative loss,10,26,0.38461538461538464
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.25,Cutoff margin,False,Ambiguous,9,15,0.6
+YNZC_BACSU_Tsuboyama_2023_2JVD,Additive stability change,,0.25,Cutoff margin,False,Additional enhancing departure,6,15,0.4
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.0,Cutoff margin,True,Expected cumulative loss,24,26,0.9230769230769231
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.0,Cutoff margin,True,Additional restrictive departure,2,26,0.07692307692307693
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.0,Cutoff margin,False,Additional enhancing departure,13,15,0.8666666666666667
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.0,Cutoff margin,False,Ambiguous,2,15,0.13333333333333333
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.1,Cutoff margin,True,Expected cumulative loss,16,26,0.6153846153846154
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.1,Cutoff margin,True,Ambiguous,10,26,0.38461538461538464
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.1,Cutoff margin,False,Additional enhancing departure,10,15,0.6666666666666666
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.1,Cutoff margin,False,Ambiguous,5,15,0.3333333333333333
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.25,Cutoff margin,True,Ambiguous,16,26,0.6153846153846154
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.25,Cutoff margin,True,Expected cumulative loss,10,26,0.38461538461538464
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.25,Cutoff margin,False,Ambiguous,10,15,0.6666666666666666
+YNZC_BACSU_Tsuboyama_2023_2JVD,Interior stability scores,,0.25,Cutoff margin,False,Additional enhancing departure,5,15,0.3333333333333333

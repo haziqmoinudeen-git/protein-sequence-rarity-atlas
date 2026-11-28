@@ -1,0 +1,13 @@
+{
+  "title": "Functional sparsity in protein sequence space across scales of molecular organisation",
+  "upload_type": "software",
+  "description": "<p>Scientific software and computational companion for the Protein Sequence Rarity Atlas. Contains the eight principal figures, analysis workflows, and the redistributable supplementary resource.</p><p>The software is MIT. Original datasets and synthetic benchmarks are CC0 1.0, original figures and documentation are CC BY 4.0, and third-party material retains its source terms. Correspondence: haziq.moinudeen.25@ucl.ac.uk.</p>",
+  "creators": [
+    {"name": "Moinudeen, Haziq", "affiliation": "UCL Elizabeth Garrett Anderson Institute for Women's Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom"},
+    {"name": "Duygu, Alp", "affiliation": "UCL Department of Chemistry, Christopher Ingold Building, 20 Gordon Street, London WC1H 0AJ, United Kingdom"},
+    {"name": "Naeemi, Abdurrahman", "affiliation": "Independent researcher"}
+  ],
+  "license": "MIT",
+  "keywords": ["protein sequence space", "deep mutational scanning", "functional rarity", "constructive complexity", "molecular reuse"],
+  "related_identifiers": [{"identifier": "https://github.com/haziqmoinudeen-git/protein-sequence-rarity", "relation": "isDocumentedBy", "scheme": "url"}]
+}

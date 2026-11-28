@@ -1,0 +1,212 @@
+result_id,section,metric,value,unit,sample_size,ci_lower,ci_upper,p_value,source_table,figure_panel
+R1.001,Functional rarity across the ProteinGym atlas,eligible assays,207.0,assays,207.0,,,,../audit/headline_number_reconciliation.csv,1a (atlas scope)
+R1.002,Functional rarity across the ProteinGym atlas,eligible measured variants,2301718.0,measurements,207.0,,,,../audit/headline_number_reconciliation.csv,1a (atlas scope)
+R1.003,Functional rarity across the ProteinGym atlas,total measured variants,2465767.0,measurements,217.0,,,,../audit/headline_number_reconciliation.csv,1a (atlas scope)
+R1.004,Functional rarity across the ProteinGym atlas,n,179.0,proteins,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.005,Functional rarity across the ProteinGym atlas,mean_R,126.20871466365745,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.006,Functional rarity across the ProteinGym atlas,sd_R,199.77566341976924,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.007,Functional rarity across the ProteinGym atlas,q10_R,12.602752092440284,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.008,Functional rarity across the ProteinGym atlas,q25_R,17.780545146405938,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.009,Functional rarity across the ProteinGym atlas,q75_R,149.6626392724752,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.010,Functional rarity across the ProteinGym atlas,q90_R,306.43831049847165,R,179.0,,,,../statistics/overall_distribution.csv,1a
+R1.011,Functional rarity across the ProteinGym atlas,n_ge_77,79.0,proteins,179.0,,,,../statistics/overall_distribution.csv,1c
+R1.012,Functional rarity across the ProteinGym atlas,median R,45.64787630109059,R,179.0,32.10610829791702,85.77115410184007,,../statistics/overall_distribution.csv,1a
+R1.013,Functional rarity across the ProteinGym atlas,R ≥ 77,44.1340782122905,%,179.0,37.05893733245736,51.45570254438047,,../statistics/overall_distribution.csv,1c
+R2.014,Dependence on functional definitions,q10 median R,11.855920958526143,R,179.0,7.685830469552166,14.390815047182825,,../statistics/threshold_sensitivity.csv,2a
+R2.015,Dependence on functional definitions,q10 R ≥ 77,3.35195530726257,%,179.0,1.545112770787544,7.118928154541793,,../statistics/threshold_sensitivity.csv,2d
+R2.016,Dependence on functional definitions,q25 median R,35.59785197167231,R,179.0,23.78973501883319,42.22515905455944,,../statistics/threshold_sensitivity.csv,2a
+R2.017,Dependence on functional definitions,q25 R ≥ 77,25.139664804469277,%,179.0,19.35226405712253,31.971685897094897,,../statistics/threshold_sensitivity.csv,2d
+R2.018,Dependence on functional definitions,primary median R,45.64787630109059,R,179.0,32.10610829791702,85.77115410184007,,../statistics/threshold_sensitivity.csv,2a
+R2.019,Dependence on functional definitions,primary R ≥ 77,44.1340782122905,%,179.0,37.05893733245736,51.45570254438047,,../statistics/threshold_sensitivity.csv,2d
+R2.020,Dependence on functional definitions,q50 median R,82.05797942106102,R,179.0,49.28672113987248,102.72895889494691,,../statistics/threshold_sensitivity.csv,2a
+R2.021,Dependence on functional definitions,q50 R ≥ 77,51.39664804469274,%,179.0,44.12269790286192,58.61191165027193,,../statistics/threshold_sensitivity.csv,2d
+R2.022,Dependence on functional definitions,q75 median R,142.6984134845662,R,179.0,93.1010657612439,180.0879032451601,,../statistics/threshold_sensitivity.csv,2a
+R2.023,Dependence on functional definitions,q75 R ≥ 77,60.33519553072626,%,179.0,53.023873678200026,67.21223701499048,,../statistics/threshold_sensitivity.csv,2d
+R2.024,Dependence on functional definitions,Overall q25 minus q10 median change (Holm p),21.07922634142672,R,179.0,12.414573460474244,27.06083416572193,5.347232102211504e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.025,Dependence on functional definitions,Overall primary minus q10 median change (Holm p),32.32194251818876,R,179.0,23.539998249309733,63.47486292242171,5.347232102211504e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.026,Dependence on functional definitions,Overall q50 minus q10 median change (Holm p),67.09047936705946,R,179.0,38.81327269078701,86.10555747679857,5.2395036923141786e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.027,Dependence on functional definitions,Overall q75 minus q10 median change (Holm p),131.8411354667361,R,179.0,86.18202608623567,167.47586140090704,3.9901593440663624e-30,../statistics/threshold_paired_comparisons.csv,2c
+R2.028,Dependence on functional definitions,Overall primary minus q25 median change (Holm p),16.092478625084816,R,179.0,12.136904732590343,29.52940289426833,5.372991196122561e-20,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.029,Dependence on functional definitions,Overall q50 minus q25 median change (Holm p),44.31582033879339,R,179.0,25.26644246425284,58.965534728260906,5.2395036923141786e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.030,Dependence on functional definitions,Overall q75 minus q25 median change (Holm p),107.20261223258764,R,179.0,69.86414453564322,142.67893146261295,5.2395036923141786e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.031,Dependence on functional definitions,Overall q50 minus primary median change (Holm p),5.780621018504103,R,179.0,2.478969508964269,8.452153573984702,3.878730850617949e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.032,Dependence on functional definitions,Overall q75 minus primary median change (Holm p),68.51016836640892,R,179.0,43.17728246159852,99.82683951650516,2.1361011955568196e-29,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.033,Dependence on functional definitions,Overall q75 minus q50 median change (Holm p),62.04221298156236,R,179.0,43.465445305330455,75.13023096903277,5.2395036923141786e-30,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.034,Dependence on functional definitions,Activity q25 minus q10 median change (Holm p),32.82481272471576,R,33.0,25.44941297325961,39.34204254931721,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.035,Dependence on functional definitions,Activity primary minus q10 median change (Holm p),75.1174771392343,R,33.0,47.110652327635705,117.18284945612136,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.036,Dependence on functional definitions,Activity q50 minus q10 median change (Holm p),103.58992859999836,R,33.0,79.3690999829529,130.18442342568008,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.037,Dependence on functional definitions,Activity q75 minus q10 median change (Holm p),182.10563483998536,R,33.0,141.17242412450463,251.27129828570492,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,2c
+R2.038,Dependence on functional definitions,Activity primary minus q25 median change (Holm p),45.244248841886645,R,33.0,9.102891450420792,83.91326006472326,6.795860826969147e-05,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.039,Dependence on functional definitions,Activity q50 minus q25 median change (Holm p),73.71670030265072,R,33.0,48.88496298466704,91.35815976717228,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.040,Dependence on functional definitions,Activity q75 minus q25 median change (Holm p),169.8325749698972,R,33.0,116.78658794103634,214.31135360948855,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.041,Dependence on functional definitions,Activity q50 minus primary median change (Holm p),6.397027292640317,R,33.0,0.0906997690078128,30.627890538192247,8.803606033325195e-05,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.042,Dependence on functional definitions,Activity q75 minus primary median change (Holm p),120.53949127482936,R,33.0,99.6035062929072,134.82554100970972,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.043,Dependence on functional definitions,Activity q75 minus q50 median change (Holm p),99.2232463256226,R,33.0,68.49205974279414,123.76481757377982,2.3283064365386963e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.044,Dependence on functional definitions,Binding q25 minus q10 median change (Holm p),44.1176313923702,R,10.0,25.37546693839525,75.90583289786301,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.045,Dependence on functional definitions,Binding primary minus q10 median change (Holm p),86.6270793121522,R,10.0,26.49574569429525,260.94557837986747,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.046,Dependence on functional definitions,Binding q50 minus q10 median change (Holm p),141.1587697920606,R,10.0,69.70432916404323,228.96311237299204,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.047,Dependence on functional definitions,Binding q75 minus q10 median change (Holm p),286.0074409056803,R,10.0,140.21211237643692,417.147551637474,0.01953125,../statistics/threshold_paired_comparisons.csv,2c
+R2.048,Dependence on functional definitions,Binding primary minus q25 median change (Holm p),58.15138950752781,R,10.0,-7.034996362837081,180.3033693998817,0.16796875,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.049,Dependence on functional definitions,Binding q50 minus q25 median change (Holm p),97.04113839969042,R,10.0,45.436313840490094,156.38879511088723,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.050,Dependence on functional definitions,Binding q75 minus q25 median change (Holm p),234.0637402110412,R,10.0,118.55794684986756,344.5732343753691,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.051,Dependence on functional definitions,Binding q50 minus primary median change (Holm p),35.66649646116976,R,10.0,0.0,118.8479996714688,0.16796875,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.052,Dependence on functional definitions,Binding q75 minus primary median change (Holm p),118.1117937370952,R,10.0,76.22367537732235,327.0133831070996,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.053,Dependence on functional definitions,Binding q75 minus q50 median change (Holm p),120.82659445657896,R,10.0,73.12163300937746,188.1844392644819,0.01953125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.054,Dependence on functional definitions,Stability q25 minus q10 median change (Holm p),7.235665128020774,R,66.0,6.860706765924202,7.773551249383834,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.055,Dependence on functional definitions,Stability primary minus q10 median change (Holm p),13.89186553715004,R,66.0,12.045412006394963,15.2384177786336,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.056,Dependence on functional definitions,Stability q50 minus q10 median change (Holm p),21.82397627225619,R,66.0,21.19313821270871,24.574851211997863,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.057,Dependence on functional definitions,Stability q75 minus q10 median change (Holm p),39.43581654424299,R,66.0,37.28214156919291,43.539592345322205,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,2c
+R2.058,Dependence on functional definitions,Stability primary minus q25 median change (Holm p),7.20535615277119,R,66.0,4.795734593130652,9.127793860993137,8.983188924124112e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.059,Dependence on functional definitions,Stability q50 minus q25 median change (Holm p),14.92883707188225,R,66.0,14.015810148927049,16.338624124337805,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.060,Dependence on functional definitions,Stability q75 minus q25 median change (Holm p),32.36782012341679,R,66.0,30.173212697509115,35.307458466554074,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.061,Dependence on functional definitions,Stability q50 minus primary median change (Holm p),6.832534665603772,R,66.0,5.124401418858968,10.323990565639576,4.0525842317549467e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.062,Dependence on functional definitions,Stability q75 minus primary median change (Holm p),23.742018109623658,R,66.0,21.821471872174072,27.352514293575737,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.063,Dependence on functional definitions,Stability q75 minus q50 median change (Holm p),17.685518177174245,R,66.0,16.55427136611321,18.76611617685034,1.640948467627228e-11,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.064,Dependence on functional definitions,Expression q25 minus q10 median change (Holm p),31.38221895524955,R,11.0,15.430946094513864,52.8776328637548,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.065,Dependence on functional definitions,Expression primary minus q10 median change (Holm p),50.05477342737457,R,11.0,21.766568311391488,154.0640641682721,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.066,Dependence on functional definitions,Expression q50 minus q10 median change (Holm p),104.1395323836366,R,11.0,50.14358395203517,164.7007286799564,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.067,Dependence on functional definitions,Expression q75 minus q10 median change (Holm p),223.61722454381683,R,11.0,97.5104044327124,297.1510236170995,0.009765625,../statistics/threshold_paired_comparisons.csv,2c
+R2.068,Dependence on functional definitions,Expression primary minus q25 median change (Holm p),34.6238273328607,R,11.0,-2.461091692525361,111.82309581620162,0.037109375,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.069,Dependence on functional definitions,Expression q50 minus q25 median change (Holm p),72.75731342838706,R,11.0,34.7126378575213,115.9855275325724,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.070,Dependence on functional definitions,Expression q75 minus q25 median change (Holm p),192.23500558856728,R,11.0,82.07945833819852,244.2733907533447,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.071,Dependence on functional definitions,Expression q50 minus primary median change (Holm p),0.0888105246606016,R,11.0,-4.2629604300154895,56.69017206841006,0.203125,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.072,Dependence on functional definitions,Expression q75 minus primary median change (Holm p),117.90728973719456,R,11.0,76.73987649603501,196.3114173156908,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.073,Dependence on functional definitions,Expression q75 minus q50 median change (Holm p),117.90728973719456,R,11.0,46.8120609068924,132.4502949371431,0.009765625,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.074,Dependence on functional definitions,Fitness q25 minus q10 median change (Holm p),49.2002934233218,R,59.0,31.721097742883767,62.77488472230642,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.075,Dependence on functional definitions,Fitness primary minus q10 median change (Holm p),120.41200018643264,R,59.0,100.20960377534584,174.12222198064518,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.076,Dependence on functional definitions,Fitness q50 minus q10 median change (Holm p),140.6048817992041,R,59.0,106.50912629512578,199.22393011294452,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.077,Dependence on functional definitions,Fitness q75 minus q10 median change (Holm p),299.7418186846719,R,59.0,214.0433820204589,397.6675831139436,2.39009535169782e-10,../statistics/threshold_paired_comparisons.csv,2c
+R2.078,Dependence on functional definitions,Fitness primary minus q25 median change (Holm p),86.05171048671703,R,59.0,53.70547091410757,120.85411423939458,5.622652926147322e-09,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.079,Dependence on functional definitions,Fitness q50 minus q25 median change (Holm p),107.44329265671183,R,59.0,73.43327644207149,129.44475078730903,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.080,Dependence on functional definitions,Fitness q75 minus q25 median change (Holm p),266.05934552416085,R,59.0,175.3834416098797,345.1401146987656,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.081,Dependence on functional definitions,Fitness q50 minus primary median change (Holm p),0.2296054618870755,R,59.0,0.0,3.076525922303915,0.0895496734939911,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.082,Dependence on functional definitions,Fitness q75 minus primary median change (Holm p),139.38952870070787,R,59.0,107.84879941676564,182.2306852392959,2.642019240592054e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R2.083,Dependence on functional definitions,Fitness q75 minus q50 median change (Holm p),147.01145708405372,R,59.0,98.95418183132564,196.64069107461685,2.8048408585270926e-10,../statistics/threshold_paired_comparisons.csv,"2a,b (paired data)"
+R3.084,Phenotype-specific differences in functional rarity,Activity median R,103.9420695351408,R,33.0,85.63395831075741,136.6560838701672,,../tables/Table_1_category_summary.csv,3b
+R3.085,Phenotype-specific differences in functional rarity,Activity R ≥ 77,66.66666666666667,%,33.0,49.60789442780561,80.24977232077931,,../tables/Table_1_category_summary.csv,1c
+R3.086,Phenotype-specific differences in functional rarity,Activity count R ≥ 77,22.0,proteins,33.0,,,,../tables/Table_1_category_summary.csv,1c
+R3.087,Phenotype-specific differences in functional rarity,Activity median R/L,0.3105490670196127,R/residue,33.0,0.2357862954194486,0.3463014277750292,,../tables/Table_1_category_summary.csv,3c
+R3.088,Phenotype-specific differences in functional rarity,Binding median R,113.91961516002245,R,10.0,43.91315047258492,286.02189637938875,,../tables/Table_1_category_summary.csv,3b
+R3.089,Phenotype-specific differences in functional rarity,Binding R ≥ 77,70.0,%,10.0,39.67781474611453,89.22087325936991,,../tables/Table_1_category_summary.csv,1c
+R3.090,Phenotype-specific differences in functional rarity,Binding count R ≥ 77,7.0,proteins,10.0,,,,../tables/Table_1_category_summary.csv,1c
+R3.091,Phenotype-specific differences in functional rarity,Binding median R/L,0.3692511159583853,R/residue,10.0,0.1475560346914477,0.4562773729389553,,../tables/Table_1_category_summary.csv,3c
+R3.092,Phenotype-specific differences in functional rarity,Stability median R,17.25944196879042,R,66.0,15.508803763949976,18.468081002211107,,../tables/Table_1_category_summary.csv,3b
+R3.093,Phenotype-specific differences in functional rarity,Stability R ≥ 77,3.0303030303030303,%,66.0,0.8349910198653763,10.392521911709714,,../tables/Table_1_category_summary.csv,1c
+R3.094,Phenotype-specific differences in functional rarity,Stability count R ≥ 77,2.0,proteins,66.0,,,,../tables/Table_1_category_summary.csv,1c
+R3.095,Phenotype-specific differences in functional rarity,Stability median R/L,0.3112037746695111,R/residue,66.0,0.2671240672448463,0.3662593878155044,,../tables/Table_1_category_summary.csv,3c
+R3.096,Phenotype-specific differences in functional rarity,Expression median R,58.65871345353534,R,11.0,39.95490643107991,170.19014397208582,,../tables/Table_1_category_summary.csv,3b
+R3.097,Phenotype-specific differences in functional rarity,Expression R ≥ 77,45.45454545454545,%,11.0,21.271271622459764,71.9908462590678,,../tables/Table_1_category_summary.csv,1c
+R3.098,Phenotype-specific differences in functional rarity,Expression count R ≥ 77,5.0,proteins,11.0,,,,../tables/Table_1_category_summary.csv,1c
+R3.099,Phenotype-specific differences in functional rarity,Expression median R/L,0.3435994643020844,R/residue,11.0,0.1461263530003943,0.3834768544233524,,../tables/Table_1_category_summary.csv,3c
+R3.100,Phenotype-specific differences in functional rarity,Fitness median R,141.781688580763,R,59.0,120.37278989536372,207.28213310683552,,../tables/Table_1_category_summary.csv,3b
+R3.101,Phenotype-specific differences in functional rarity,Fitness R ≥ 77,72.88135593220339,%,59.0,60.40223703245484,82.56302906208195,,../tables/Table_1_category_summary.csv,1c
+R3.102,Phenotype-specific differences in functional rarity,Fitness count R ≥ 77,43.0,proteins,59.0,,,,../tables/Table_1_category_summary.csv,1c
+R3.103,Phenotype-specific differences in functional rarity,Fitness median R/L,0.3813020021676101,R/residue,59.0,0.3190990640132623,0.403510421467865,,../tables/Table_1_category_summary.csv,3c
+R3.104,Phenotype-specific differences in functional rarity,Kruskal–Wallis H,91.53789149902592,test statistic,179.0,,,6.2052173589491815e-19,../statistics/category_omnibus.csv,"3a,b"
+R3.105,Phenotype-specific differences in functional rarity,Exact Pearson chi-square,74.51788049774726,test statistic,179.0,,,1.1472616767983342e-17,../statistics/threshold_category_tests.csv,1c
+R3.106,Phenotype-specific differences in functional rarity,Activity / Binding Cliff’s delta (Holm p),-0.1636363636363637,delta,43.0,,,1.0,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.107,Phenotype-specific differences in functional rarity,Activity / Binding odds ratio (Holm p),0.8601757862797843,ratio,43.0,0.1201253011692702,4.766446146833864,1.0,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.108,Phenotype-specific differences in functional rarity,Activity / Stability Cliff’s delta (Holm p),0.8273645546372819,delta,99.0,,,9.216403236304945e-13,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.109,Phenotype-specific differences in functional rarity,Activity / Stability odds ratio (Holm p),59.81279372880849,ratio,99.0,12.184912549754255,595.238201933583,6.25361398396467e-11,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.110,Phenotype-specific differences in functional rarity,Activity / Expression Cliff’s delta (Holm p),0.0137741046831956,delta,44.0,,,1.0,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.111,Phenotype-specific differences in functional rarity,Activity / Expression odds ratio (Holm p),2.3499205732578923,ratio,44.0,0.4778639342408484,12.216196407678304,1.0,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.112,Phenotype-specific differences in functional rarity,Activity / Fitness Cliff’s delta (Holm p),-0.275808936825886,delta,92.0,,,0.1715886912608141,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.113,Phenotype-specific differences in functional rarity,Activity / Fitness odds ratio (Holm p),0.7466252644657688,ratio,92.0,0.2698971347451254,2.105831493601592,1.0,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.114,Phenotype-specific differences in functional rarity,Binding / Stability Cliff’s delta (Holm p),0.9454545454545455,delta,76.0,,,2.4757819025554158e-08,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.115,Phenotype-specific differences in functional rarity,Binding / Stability odds ratio (Holm p),63.25158651553214,ratio,76.0,8.156980494944392,885.4970188147053,1.4621243788000811e-05,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.116,Phenotype-specific differences in functional rarity,Binding / Expression Cliff’s delta (Holm p),0.1818181818181818,delta,21.0,,,1.0,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.117,Phenotype-specific differences in functional rarity,Binding / Expression odds ratio (Holm p),2.661251061970887,ratio,21.0,0.3463783311570259,25.273010132616925,1.0,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.118,Phenotype-specific differences in functional rarity,Binding / Fitness Cliff’s delta (Holm p),-0.135593220338983,delta,69.0,,,1.0,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.119,Phenotype-specific differences in functional rarity,Binding / Fitness odds ratio (Holm p),0.8700374369547834,ratio,69.0,0.1710411857620861,5.845500937887612,1.0,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.120,Phenotype-specific differences in functional rarity,Stability / Expression Cliff’s delta (Holm p),-0.884297520661157,delta,77.0,,,3.864784389727078e-07,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.121,Phenotype-specific differences in functional rarity,Stability / Expression odds ratio (Holm p),0.0410498988064253,ratio,77.0,0.0032505487420118,0.311015420079539,0.0029743260121927,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.122,Phenotype-specific differences in functional rarity,Stability / Fitness Cliff’s delta (Holm p),-0.8341037493579866,delta,125.0,,,4.1284896102125534e-18,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.123,Phenotype-specific differences in functional rarity,Stability / Fitness odds ratio (Holm p),0.0122320109163211,ratio,125.0,0.0013028733207581,0.0548192080892311,1.4872186923736858e-16,../statistics/threshold_category_tests.csv,1c (supporting)
+R3.124,Phenotype-specific differences in functional rarity,Expression / Fitness Cliff’s delta (Holm p),-0.3035439137134053,delta,70.0,,,0.5733411108775885,../statistics/category_pairwise.csv,"3a,b (supporting)"
+R3.125,Phenotype-specific differences in functional rarity,Expression / Fitness odds ratio (Holm p),0.3160453239843738,ratio,70.0,0.0660358289951185,1.4344053194766984,0.5259070422963064,../statistics/threshold_category_tests.csv,1c (supporting)
+R4.126,Independent beta-lactamase estimates,Axe benchmark,77.0,R,,,,,../audit/headline_number_reconciliation.csv,"4a,b,d"
+R4.127,Independent beta-lactamase estimates,TEM n_assays,4.0,assays,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.128,Independent beta-lactamase estimates,TEM n_proteins,1.0,proteins,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.129,Independent beta-lactamase estimates,TEM R_min,106.27265704202463,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.130,Independent beta-lactamase estimates,TEM R_median,122.99028377855808,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.131,Independent beta-lactamase estimates,TEM R_max,128.40624049296204,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.132,Independent beta-lactamase estimates,TEM R_mean,120.16486627302572,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.133,Independent beta-lactamase estimates,TEM R_sd,9.841785796104285,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.134,Independent beta-lactamase estimates,TEM projected_min,55.73740753952342,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.135,Independent beta-lactamase estimates,TEM projected_max,67.3459303284766,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.136,Independent beta-lactamase estimates,TEM projected_median,64.50539359015283,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.137,Independent beta-lactamase estimates,TEM projected_mean,63.02353126207642,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.138,Independent beta-lactamase estimates,TEM projected_sd,5.161775767187556,R,4.0,,,,../statistics/TEM_assay_summary.csv,4a
+R4.139,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 full-length R,108.23740108827,R,1.0,105.14010899456976,111.83746166934124,,../tables/Table_3_beta_lactamase.csv,4a
+R4.140,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 R at 150 residues,61.03612843323495,R,1.0,59.28953514731377,63.0662377834631,,../tables/Table_3_beta_lactamase.csv,4a
+R4.141,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 percentile_full,64.24581005586593,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.142,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 percentile_150,75.41899441340783,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.143,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 q10,15.7880375317026,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.144,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 q25,48.3899714759421,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.145,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 q50,128.37089667481547,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.146,Independent beta-lactamase estimates,A4GRB6_PSEAI_Chen_2020 q75,207.1446004194237,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.147,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 full-length R,120.37278989536372,R,1.0,115.34675083179448,126.11944984555716,,../tables/Table_3_beta_lactamase.csv,4a
+R4.148,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 R at 150 residues,63.132582112953,R,1.0,60.496547639053055,66.14656460431318,,../tables/Table_3_beta_lactamase.csv,4a
+R4.149,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 percentile_full,66.4804469273743,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.150,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 percentile_150,80.44692737430168,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.151,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 q10,16.850555633705945,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.152,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 q25,50.941621013365406,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.153,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 q50,121.26381975879688,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.154,Independent beta-lactamase estimates,BLAT_ECOLX_Deng_2012 q75,220.1996294118689,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.155,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 full-length R,125.60777766175244,R,1.0,119.61639401007818,130.81520139096966,,../tables/Table_3_beta_lactamase.csv,4a
+R4.156,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 R at 150 residues,65.87820506735267,R,1.0,62.735870984306736,68.60937135890018,,../tables/Table_3_beta_lactamase.csv,4a
+R4.157,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 percentile_full,68.15642458100558,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.158,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 percentile_150,85.47486033519553,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.159,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 q10,18.20694728405652,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.160,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 q25,48.3298063037611,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.161,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 q50,126.73694282853202,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.162,Independent beta-lactamase estimates,BLAT_ECOLX_Firnberg_2014 q75,221.51317886947385,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.163,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 full-length R,106.27265704202463,R,1.0,99.51229537639848,113.95396001631748,,../tables/Table_3_beta_lactamase.csv,4a
+R4.164,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 R at 150 residues,55.73740753952342,R,1.0,52.1917633092999,59.76606294562106,,../tables/Table_3_beta_lactamase.csv,4a
+R4.165,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 percentile_full,63.68715083798882,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.166,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 percentile_150,58.659217877094974,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.167,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 q10,22.582481088004684,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.168,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 q25,48.066424060963975,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.169,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 q50,112.83145573290346,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.170,Independent beta-lactamase estimates,BLAT_ECOLX_Jacquier_2013 q75,290.1042004993081,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.171,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 full-length R,128.40624049296204,R,1.0,122.91840823223475,134.90696705105117,,../tables/Table_3_beta_lactamase.csv,4a
+R4.172,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 R at 150 residues,67.3459303284766,R,1.0,64.46769662529795,70.75540229950236,,../tables/Table_3_beta_lactamase.csv,4a
+R4.173,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 percentile_full,69.27374301675978,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.174,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 percentile_150,87.70949720670392,percentile,1.0,,,,../tables/Table_3_beta_lactamase.csv,4c
+R4.175,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 q10,16.013423204463578,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.176,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 q25,49.40520809305839,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.177,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 q50,128.40624049296204,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R4.178,Independent beta-lactamase estimates,BLAT_ECOLX_Stiffler_2015 q75,224.230754640729,R,1.0,,,,../tables/Table_3_beta_lactamase.csv,4b
+R5.179,Protein length and positional contributions,Overall length versus R_full,0.8958553179422463,Spearman rho,179.0,0.8546470576270703,0.9234524893233688,2.9590335437469282e-64,../statistics/length_correlations.csv,5a
+R5.180,Protein length and positional contributions,Overall length versus R_per_residue,0.1469160871249847,Spearman rho,179.0,0.0012448542520124,0.2831251337741429,0.0497048917996733,../statistics/length_correlations.csv,5b
+R5.181,Protein length and positional contributions,Activity length versus R_full,0.7834879278629024,Spearman rho,33.0,0.5599394007664175,0.9102805275702216,7.005628534157786e-08,../statistics/length_correlations.csv,5a
+R5.182,Protein length and positional contributions,Activity length versus R_per_residue,0.0773794604523301,Spearman rho,33.0,-0.2929995538839842,0.4330381880215176,0.6686407104873883,../statistics/length_correlations.csv,5b
+R5.183,Protein length and positional contributions,Binding length versus R_full,0.7575757575757575,Spearman rho,10.0,0.220125786163522,1.0,0.0111434467996942,../statistics/length_correlations.csv,5a
+R5.184,Protein length and positional contributions,Binding length versus R_per_residue,0.2363636363636363,Spearman rho,10.0,-0.4907579212202216,0.8113502358490562,0.5108853175152002,../statistics/length_correlations.csv,5b
+R5.185,Protein length and positional contributions,Stability length versus R_full,0.4045146345354279,Spearman rho,66.0,0.1731949425456785,0.6001924945220806,0.0007551765551822,../statistics/length_correlations.csv,5a
+R5.186,Protein length and positional contributions,Stability length versus R_per_residue,-0.0537959529472586,Spearman rho,66.0,-0.2959619721460043,0.1967957048163091,0.6679225697686199,../statistics/length_correlations.csv,5b
+R5.187,Protein length and positional contributions,Expression length versus R_full,0.7545454545454545,Spearman rho,11.0,0.2037914691943128,0.9813084112149532,0.0072820410084291,../statistics/length_correlations.csv,5a
+R5.188,Protein length and positional contributions,Expression length versus R_per_residue,0.4454545454545455,Spearman rho,11.0,-0.1869158878504672,0.8309859154929577,0.1697326049268117,../statistics/length_correlations.csv,5b
+R5.189,Protein length and positional contributions,Fitness length versus R_full,0.8885544377811114,Spearman rho,59.0,0.7682237687471862,0.9528621829490408,6.05972179718071e-21,../statistics/length_correlations.csv,5a
+R5.190,Protein length and positional contributions,Fitness length versus R_per_residue,0.3335914786144182,Spearman rho,59.0,0.0647834054367189,0.5620119857229866,0.0098240476754628,../statistics/length_correlations.csv,5b
+R5.191,Protein length and positional contributions,TEM β-lactamase n_observed,263.0,positions,263.0,,,,../statistics/positional_concentration.csv,5c
+R5.192,Protein length and positional contributions,TEM β-lactamase sum_observed_R,106.70847114438634,R,263.0,,,,../statistics/positional_concentration.csv,5c
+R5.193,Protein length and positional contributions,TEM β-lactamase median_position_R,0.3010299956639812,R,263.0,,,,../statistics/positional_concentration.csv,5c
+R5.194,Protein length and positional contributions,TEM β-lactamase gini,0.5117638177635986,index,263.0,,,,../statistics/positional_concentration.csv,5d
+R5.195,Protein length and positional contributions,TEM β-lactamase top_10_pct_contribution_pct,29.72448164779118,%,263.0,,,,../statistics/positional_concentration.csv,5d
+R5.196,Protein length and positional contributions,TEM β-lactamase top_20_pct_contribution_pct,49.70382386498376,%,263.0,,,,../statistics/positional_concentration.csv,5d
+R5.197,Protein length and positional contributions,TEM β-lactamase top_50_pct_contribution_pct,88.26061462349772,%,263.0,,,,../statistics/positional_concentration.csv,5d
+R5.198,Protein length and positional contributions,GFP n_observed,233.0,positions,233.0,,,,../statistics/positional_concentration.csv,5c
+R5.199,Protein length and positional contributions,GFP sum_observed_R,12.54182798983843,R,233.0,,,,../statistics/positional_concentration.csv,5c
+R5.200,Protein length and positional contributions,GFP median_position_R,0.0132384176241256,R,233.0,,,,../statistics/positional_concentration.csv,5c
+R5.201,Protein length and positional contributions,GFP gini,0.6661698649715433,index,233.0,,,,../statistics/positional_concentration.csv,5d
+R5.202,Protein length and positional contributions,GFP top_10_pct_contribution_pct,53.99813000901976,%,233.0,,,,../statistics/positional_concentration.csv,5d
+R5.203,Protein length and positional contributions,GFP top_20_pct_contribution_pct,74.44366625645102,%,233.0,,,,../statistics/positional_concentration.csv,5d
+R5.204,Protein length and positional contributions,GFP top_50_pct_contribution_pct,90.401556570594,%,233.0,,,,../statistics/positional_concentration.csv,5d
+R5.205,Protein length and positional contributions,Ubiquitin n_observed,75.0,positions,75.0,,,,../statistics/positional_concentration.csv,5c
+R5.206,Protein length and positional contributions,Ubiquitin sum_observed_R,14.062583309467804,R,75.0,,,,../statistics/positional_concentration.csv,5c
+R5.207,Protein length and positional contributions,Ubiquitin median_position_R,0.0222763947111522,R,75.0,,,,../statistics/positional_concentration.csv,5c
+R5.208,Protein length and positional contributions,Ubiquitin gini,0.7255186860445122,index,75.0,,,,../statistics/positional_concentration.csv,5d
+R5.209,Protein length and positional contributions,Ubiquitin top_10_pct_contribution_pct,50.38560344486118,%,75.0,,,,../statistics/positional_concentration.csv,5d
+R5.210,Protein length and positional contributions,Ubiquitin top_20_pct_contribution_pct,72.44194269198937,%,75.0,,,,../statistics/positional_concentration.csv,5d
+R5.211,Protein length and positional contributions,Ubiquitin top_50_pct_contribution_pct,98.75866350870346,%,75.0,,,,../statistics/positional_concentration.csv,5d

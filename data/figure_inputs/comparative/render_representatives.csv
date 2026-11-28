@@ -1,0 +1,11 @@
+label,sha256,accession,description,group,organism,length,operations,cohort,verification,effective,retained_fraction
+TTN,9ac9f493ed92b65cc3c170bb4a20c9666f2de6cb99c223fe58d4027f1f24e8af,Q8WZ42,TTN,human benchmark,Homo sapiens,34350,14812,benchmark,,26569.0,0.7734788937409025
+NEB,45edf3a84438b5012eeb9b6722d0f9e8878e88b99c1e470fdb651f217ff3d30c,P20929,NEB,human benchmark,Homo sapiens,8525,3248,benchmark,,6464.0,0.7582404692082112
+AHNAK,5b01d61911c50d53bbef02befd5ad13f33b7f1c236ca798edd6a2c02d07c0aea,Q09666,AHNAK,human benchmark,Homo sapiens,5890,1730,benchmark,,4231.0,0.7183361629881154
+Red-algal Midasin,393e907c8740f48f7406af7ac9ae50f3954ae961f3b09248a476e54f71413df7,XP_005534827.1,similar to midasin Mdn1p [Cyanidioschyzon merolae strain 10D],protozoa,Cyanidioschyzon merolae strain 10D,5973,3266,giant,Sequence-matched predicted model,5412.0,0.9060773480662984
+Lokiarchaeal LamG-like,55334b9d4e6622b3a23a9ab82c305363f8b13655425e0f2462be88edacbeb6bc,WP_457917933.1,LamG-like jellyroll fold domain-containing protein [Candidatus Lokiarchaeum ossiferum],archaea,Candidatus Lokiarchaeum ossiferum,9692,5255,giant,Sequence-matched RefSeq record,9692.0,1.0
+Clam Titin-like,96dfbfc73b1062e72094e3210f120c8a94a36b3de895da3f2f4b298613e87612,XP_052812955.1,titin-like isoform X1 [Mya arenaria],invertebrate,Mya arenaria,28580,11835,giant,Sequence-matched predicted model,26014.0,0.9102169349195242
+Grape Midasin,43d1259131505a3efeac77adbe6a950a351d21685e35e20b07336f83b072055f,XP_059595419.1,midasin isoform X1 [Vitis vinifera],plant,Vitis vinifera,5487,3183,giant,Sequence-matched predicted model,4223.0,0.7696373245853836
+Turtle Titin,83773e10328d1e88cbc77d1efb964e4e2ba2b241019f755ab2e71af2723438dd,XP_089636042.1,titin isoform X1 [Pelodiscus sinensis],vertebrate_other,Pelodiscus sinensis,36880,15128,giant,Sequence-matched predicted model,28528.0,0.7735357917570499
+Butterfly Fibroin,e3b3f0bf9bf7eb0aebc7857b0a6ba68ff6c9d980f21dc26d7b5f4fd13da45a23,XP_022116696.2,fibroin heavy chain-like [Pieris rapae],invertebrate,Pieris rapae,4892,397,giant,Sequence-matched predicted model,1767.0,0.3612019623875715
+Mason bee Titin,0d0d3822204ccb021e2fa12f911545fdc5df959f032d59455ed4e5800c305a6b,XP_046141889.1,titin isoform X2 [Osmia bicornis bicornis],invertebrate,Osmia bicornis bicornis,20932,9167,giant,Sequence-matched predicted model,18728.0,0.8947066692145996

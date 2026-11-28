@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Cite this research software with its commit or release identifier. For the associated work, cite the unpublished manuscript below."
+title: Functional sparsity in protein sequence space across scales of molecular organisation
+type: software
+license: MIT
+keywords:
+  - protein sequence space
+  - deep mutational scanning
+  - functional rarity
+  - constructive complexity
+  - molecular reuse
+repository-code: https://github.com/haziqmoinudeen-git/protein-sequence-rarity
+authors:
+  - given-names: Haziq
+    family-names: Moinudeen
+    email: haziq.moinudeen.25@ucl.ac.uk
+    affiliation: UCL Elizabeth Garrett Anderson Institute for Women's Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom
+  - given-names: Alp
+    family-names: Duygu
+    affiliation: UCL Department of Chemistry, Christopher Ingold Building, 20 Gordon Street, London WC1H 0AJ, United Kingdom
+  - given-names: Abdurrahman
+    family-names: Naeemi
+    affiliation: Independent researcher
+preferred-citation:
+  type: unpublished
+  title: Functional sparsity in protein sequence space across scales of molecular organisation
+  authors:
+    - given-names: Haziq
+      family-names: Moinudeen
+    - given-names: Alp
+      family-names: Duygu
+    - given-names: Abdurrahman
+      family-names: Naeemi
+  notes: Unpublished manuscript

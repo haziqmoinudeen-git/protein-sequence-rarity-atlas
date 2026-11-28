@@ -1,0 +1,67 @@
+{
+  "Fig1_Rarity_distribution": {
+    "axes": 3,
+    "text_outside_tight_bounds": [],
+    "text_box_intersections": [],
+    "legend_text_collisions": [],
+    "png_300_dpi": true,
+    "pdf_words_in_bounds": true,
+    "pdf_vector": true,
+    "pdf_rendered": true,
+    "svg_no_raster": true,
+    "panel_count_ok": true,
+    "panel_labels_ok": true
+  },
+  "Fig2_Functional_thresholds": {
+    "axes": 8,
+    "text_outside_tight_bounds": [],
+    "text_box_intersections": [],
+    "legend_text_collisions": [],
+    "png_300_dpi": true,
+    "pdf_words_in_bounds": true,
+    "pdf_vector": true,
+    "pdf_rendered": true,
+    "svg_no_raster": true,
+    "panel_count_ok": true,
+    "panel_labels_ok": true
+  },
+  "Fig3_Assay_categories": {
+    "axes": 3,
+    "text_outside_tight_bounds": [],
+    "text_box_intersections": [],
+    "legend_text_collisions": [],
+    "png_300_dpi": true,
+    "pdf_words_in_bounds": true,
+    "pdf_vector": true,
+    "pdf_rendered": true,
+    "svg_no_raster": true,
+    "panel_count_ok": true,
+    "panel_labels_ok": true
+  },
+  "Fig4_Beta_lactamase": {
+    "axes": 4,
+    "text_outside_tight_bounds": [],
+    "text_box_intersections": [],
+    "legend_text_collisions": [],
+    "png_300_dpi": true,
+    "pdf_words_in_bounds": true,
+    "pdf_vector": true,
+    "pdf_rendered": true,
+    "svg_no_raster": true,
+    "panel_count_ok": true,
+    "panel_labels_ok": true
+  },
+  "Fig5_Length_and_constraints": {
+    "axes": 6,
+    "text_outside_tight_bounds": [],
+    "text_box_intersections": [],
+    "legend_text_collisions": [],
+    "png_300_dpi": true,
+    "pdf_words_in_bounds": true,
+    "pdf_vector": true,
+    "pdf_rendered": true,
+    "svg_no_raster": true,
+    "panel_count_ok": true,
+    "panel_labels_ok": true
+  }
+}
