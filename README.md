@@ -4,6 +4,8 @@ The computational and data resource accompanying this study. The repository brin
 
 **Haziq Moinudeen¹˒*, Alp Duygu², Abdurrahman Naeemi³**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634371.svg)](https://doi.org/10.5281/zenodo.24634371)
+
 ¹ UCL Elizabeth Garrett Anderson Institute for Women's Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom.
 
 ² UCL Department of Chemistry, Christopher Ingold Building, 20 Gordon Street, London WC1H 0AJ, United Kingdom.
